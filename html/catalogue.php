@@ -160,6 +160,6 @@ include __DIR__ . '/partials/head.php';
     </article>
 
     <script src="<?= asset('js/catalogue.js') ?>"></script>
-    <script src="<?= asset('js/theme.js') ?>"></script>
+    <script src="<?= asset('style/tufte/theme.js') ?>" data-key="pot-theme" data-cookie-domain="vjbe.net"></script>
 </body>
 </html>

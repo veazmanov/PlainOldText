@@ -1,95 +1,16 @@
 /* ./html/style/site.css
  * Site styles, loaded after tufte.css on every page (see partials/head.php).
  *
+ * Colours, dark mode, the theme toggle, the print button and the "Printed from" line all come from the
+ * tufte-css fork (style/tufte): use its --tufte-* variables, and put anything generic there rather than here.
+ *
  * Sections:
- *   0. Colours and themes     (all pages)
  *   1. Site header            (all pages)
  *   2. Catalogue              (body.page-catalogue)
  *   3. Article pages          (body.page-article)
  *
  * Page sections are scoped with :where(), so they add no specificity.
  */
-
-
-/* ===================================================================
-   0. Colours and themes
-   =================================================================== */
-
-/* Every colour is a variable here. The dark theme follows the reader's system setting, unless the toggle in
-   the top nav (theme.js) has set <html data-theme="light|dark">. Its values are repeated for the two cases. */
-:root {
-    color-scheme: light;
-    --page: #fffff8;
-    --paper: #fdfaef;
-    --paper-edge: #e7dfc9;
-    --panel: #f3eedf;
-    --panel-edge: #ddd3b9;
-    --panel-hover: #e9e2cd;
-    --ink: #1a1712;
-    --ink-soft: #4a4438;
-    --ink-muted: #6b6455;
-    --ink-faint: #a39a87;
-    --rule: #d8d2c4;
-    --accent: #8a2b1d;
-    --link: #0b5394;
-    --scan-bg: #d6d0bf;
-    --shadow-rgb: 60, 45, 10;
-    /* Scans are photographs of paper: dimmed a little on a dark page, never inverted */
-    --scan-dim: brightness(1);
-}
-
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-        color-scheme: dark;
-        --page: #1a1814;
-        --paper: #23201a;
-        --paper-edge: #3a3428;
-        --panel: #2a261f;
-        --panel-edge: #463f32;
-        --panel-hover: #353026;
-        --ink: #e8e1d1;
-        --ink-soft: #c9c0ad;
-        --ink-muted: #a39a87;
-        --ink-faint: #7a7262;
-        --rule: #3d382f;
-        --accent: #d9826f;
-        --link: #8db8e8;
-        --scan-bg: #3a352c;
-        --shadow-rgb: 0, 0, 0;
-        --scan-dim: brightness(0.85);
-    }
-}
-
-:root[data-theme="dark"] {
-    color-scheme: dark;
-    --page: #1a1814;
-    --paper: #23201a;
-    --paper-edge: #3a3428;
-    --panel: #2a261f;
-    --panel-edge: #463f32;
-    --panel-hover: #353026;
-    --ink: #e8e1d1;
-    --ink-soft: #c9c0ad;
-    --ink-muted: #a39a87;
-    --ink-faint: #7a7262;
-    --rule: #3d382f;
-    --accent: #d9826f;
-    --link: #8db8e8;
-    --scan-bg: #3a352c;
-    --shadow-rgb: 0, 0, 0;
-    --scan-dim: brightness(0.85);
-}
-
-/* tufte.css's own colours */
-html,
-body {
-    background-color: var(--page);
-    color: var(--ink);
-}
-
-hr {
-    border-top-color: var(--rule);
-}
 
 
 /* ===================================================================
@@ -105,17 +26,17 @@ hr {
 .site-logo {
     display: inline-block;
     padding: 5px;
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
-    background: var(--paper);
-    border: 1px solid var(--ink);
-    box-shadow: 0 1px 0 var(--paper-edge), 0 2px 6px rgba(var(--shadow-rgb), 0.08);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-ink);
+    box-shadow: 0 1px 0 var(--tufte-paper-edge), 0 2px 6px rgba(var(--tufte-shadow-rgb), 0.08);
 }
 
 .site-logo-name {
     display: block;
     padding: 0.55rem 1.6rem 0.6rem;
-    border: 1px solid var(--ink);
+    border: 1px solid var(--tufte-ink);
     font-size: 2.1rem;
     line-height: 1;
     font-variant: small-caps;
@@ -129,7 +50,7 @@ hr {
     font-size: 0.95rem;
     font-style: italic;
     letter-spacing: 0.03em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* Diamond ornaments flanking the name */
@@ -140,20 +61,20 @@ hr {
     margin: 0 0.7em;
     font-size: 0.4em;
     vertical-align: middle;
-    color: var(--accent);
+    color: var(--tufte-accent);
     letter-spacing: 0;
 }
 
 .site-logo:hover .site-logo-name,
 .site-logo:focus-visible .site-logo-name {
-    border-color: var(--accent);
+    border-color: var(--tufte-accent);
 }
 
 /* ---- Primary nav: a centred band between hairline rules ---- */
 .site-nav {
     margin: 1.5rem 12.5% 0 0;
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
+    border-top: 1px solid var(--tufte-rule);
+    border-bottom: 1px solid var(--tufte-rule);
 }
 
 .site-nav ul {
@@ -179,19 +100,19 @@ hr {
     text-decoration: none;
     background: none;
     text-shadow: none;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     font-size: 1rem;
     font-variant: small-caps;
     letter-spacing: 0.1em;
 }
 
 .site-nav a:hover {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 .site-nav a[aria-current="page"] {
-    color: var(--ink);
-    border-bottom-color: var(--accent);
+    color: var(--tufte-ink);
+    border-bottom-color: var(--tufte-accent);
 }
 
 @media (max-width: 760px) {
@@ -210,92 +131,6 @@ hr {
     }
 }
 
-/* ---- Light/dark toggle (theme.js); it shows the theme it switches to. Kept in the nav's markup but pinned to the
-        bottom-left corner of the window (clear of the scans, which take the right), so it can be used anywhere in a
-        text without scrolling back to the top ---- */
-.site-nav .site-nav-theme {
-    position: fixed;
-    left: max(1rem, env(safe-area-inset-left));
-    bottom: max(1rem, env(safe-area-inset-bottom));
-    z-index: 30;
-    display: flex;
-    align-items: center;
-}
-
-.site-nav .site-nav-theme[hidden] {
-    display: none;
-}
-
-.theme-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.4rem;
-    height: 2.4rem;
-    padding: 0;
-    color: var(--ink-muted);
-    line-height: 0;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
-    border-radius: 50%;
-    box-shadow: 0 6px 16px -10px rgba(var(--shadow-rgb), 0.5);
-    cursor: pointer;
-}
-
-.theme-toggle svg {
-    width: 1.05rem;
-    height: 1.05rem;
-}
-
-.theme-toggle:hover {
-    color: var(--ink);
-}
-
-.theme-icon-light {
-    display: none;
-}
-
-:root[data-theme="dark"] .theme-icon-light {
-    display: inline;
-}
-
-:root[data-theme="dark"] .theme-icon-dark {
-    display: none;
-}
-
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .theme-icon-light {
-        display: inline;
-    }
-
-    :root:not([data-theme="light"]) .theme-icon-dark {
-        display: none;
-    }
-}
-
-/* Pinned to the window, it would land on every printed page */
-@media print {
-    .site-nav .site-nav-theme {
-        display: none;
-    }
-}
-
-/* ---- The date a page was printed and its URL (topnav.php), under the masthead ---- */
-.print-stamp {
-    display: none;
-}
-
-@media print {
-    .print-stamp:not(:empty) {
-        display: block;
-        margin: 0.4rem 0 0;
-        font-size: 0.85rem;
-        font-style: italic;
-        color: var(--ink-muted);
-        overflow-wrap: anywhere;
-    }
-}
-
 /* ---- "[This is an automatically generated summary]" after a summary (summary_note() in data.php), on a line of
         its own, as inline it would stretch a justified summary's last line ---- */
 .summary-note {
@@ -305,7 +140,7 @@ hr {
     font-size: 0.7rem;
     font-style: normal;
     letter-spacing: 0.02em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* ---- The notice under the view switch that a translation is unchecked (translation_note() in data.php) ---- */
@@ -315,22 +150,7 @@ hr {
     text-indent: 0;
     font-size: 0.7rem;
     letter-spacing: 0.02em;
-    color: var(--ink-muted);
-}
-
-/* ---- Sidenote markers: an inline block, which would otherwise take its paragraph's first-line indent and
-        leave a gap before the number ---- */
-label.sidenote-number {
-    text-indent: 0;
-}
-
-/* ---- Margin-note figures (mn() in data.php): image above its caption ---- */
-.marginnote > img {
-    display: block;
-    filter: var(--scan-dim);
-    max-width: 100%;
-    height: auto;
-    margin-bottom: 0.5rem;
+    color: var(--tufte-muted);
 }
 
 /* ---- About page: embedded talk video ---- */
@@ -349,7 +169,7 @@ label.sidenote-number {
 :where(.page-catalogue) .spotlight {
     margin: 0 12.5% 2rem 0;
     padding: 0 0 0 1.25rem;
-    border-left: 3px solid var(--accent);
+    border-left: 3px solid var(--tufte-accent);
 }
 :where(.page-catalogue) .spotlight-byline {
     display: flex;
@@ -357,12 +177,12 @@ label.sidenote-number {
     gap: 0.25rem 1rem;
     margin: 0;
     font-size: 0.8rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 :where(.page-catalogue) .spotlight-label {
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--accent);
+    color: var(--tufte-accent);
 }
 :where(.page-catalogue) .spotlight-title {
     margin: 0.35rem 0 0.4rem;
@@ -371,7 +191,7 @@ label.sidenote-number {
     line-height: 1.25;
 }
 :where(.page-catalogue) .spotlight-title a {
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
 }
 :where(.page-catalogue) .spotlight-title a:hover {
@@ -382,15 +202,15 @@ label.sidenote-number {
     width: auto;
     font-size: 1.05rem;
     line-height: 1.5;
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
 }
 
 /* ---- Toolbar: a card holding search, the Filters toggle, its panel and the count ---- */
 :where(.page-catalogue) .catalogue-tools {
     margin: 0 12.5% 2.5rem 0;
     padding: 1.25rem 1.5rem 1rem;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
+    background: var(--tufte-panel);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 6px;
 }
 :where(.page-catalogue) .tools-row {
@@ -408,7 +228,7 @@ label.sidenote-number {
     font-size: 0.8rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     margin-bottom: 0.35rem;
 }
 :where(.page-catalogue) .search-field input {
@@ -417,10 +237,10 @@ label.sidenote-number {
     font: inherit;
     font-family: et-book, Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
     font-size: 1.25rem;
-    color: var(--ink);
+    color: var(--tufte-ink);
     background: transparent;
     border: 0;
-    border-bottom: 2px solid var(--ink);
+    border-bottom: 2px solid var(--tufte-ink);
     border-radius: 0;
     padding: 0.35rem 2rem 0.35rem 0;
     outline: none;
@@ -428,11 +248,11 @@ label.sidenote-number {
     appearance: none;
 }
 :where(.page-catalogue) .search-field input::placeholder {
-    color: var(--ink-faint);
+    color: var(--tufte-faint);
     font-style: italic;
 }
 :where(.page-catalogue) .search-field input:focus {
-    border-bottom-color: var(--accent);
+    border-bottom-color: var(--tufte-accent);
 }
 :where(.page-catalogue) .search-field input::-webkit-search-cancel-button {
     cursor: pointer;
@@ -443,8 +263,8 @@ label.sidenote-number {
     bottom: 0.55rem;
     font-family: inherit;
     font-size: 0.75rem;
-    color: var(--ink-muted);
-    border: 1px solid var(--panel-edge);
+    color: var(--tufte-muted);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 3px;
     padding: 0 0.35rem;
     pointer-events: none;
@@ -462,18 +282,18 @@ label.sidenote-number {
     flex: none;
     font: inherit;
     font-size: 0.9rem;
-    color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--panel-edge);
+    color: var(--tufte-ink);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 999px;
     padding: 0.4rem 0.95rem;
     cursor: pointer;
 }
 :where(.page-catalogue) .filter-toggle:hover {
-    border-color: var(--ink-muted);
+    border-color: var(--tufte-muted);
 }
 :where(.page-catalogue) .filter-toggle:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--tufte-accent);
     outline-offset: 2px;
 }
 :where(.page-catalogue) .filter-toggle::after {
@@ -498,8 +318,8 @@ label.sidenote-number {
     font-size: 0.75rem;
     line-height: 1.3em;
     text-align: center;
-    color: var(--paper);
-    background: var(--accent);
+    color: var(--tufte-paper);
+    background: var(--tufte-accent);
     border-radius: 999px;
 }
 :where(.page-catalogue) .filter-badge[hidden] {
@@ -512,7 +332,7 @@ label.sidenote-number {
     gap: 0.75rem;
     margin-top: 1rem;
     padding-top: 1rem;
-    border-top: 1px solid var(--panel-edge);
+    border-top: 1px solid var(--tufte-panel-edge);
 }
 :where(.page-catalogue) .filter-panel[hidden] {
     display: none;
@@ -528,7 +348,7 @@ label.sidenote-number {
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 :where(.page-catalogue) .sort-controls,
 :where(.page-catalogue) .category-filter {
@@ -541,34 +361,34 @@ label.sidenote-number {
     font: inherit;
     font-size: 0.85rem;
     line-height: 1.5;
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
-    background: var(--paper);
-    border: 1px solid var(--panel-edge);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 999px;
     padding: 0.2rem 0.8rem;
     cursor: pointer;
 }
 :where(.page-catalogue) .sort-link:hover,
 :where(.page-catalogue) .category-filter button:hover:not(:disabled) {
-    border-color: var(--ink-muted);
+    border-color: var(--tufte-muted);
 }
 :where(.page-catalogue) .sort-link.active,
 :where(.page-catalogue) .category-filter button[aria-pressed="true"] {
-    color: var(--paper);
-    background: var(--ink);
-    border-color: var(--ink);
+    color: var(--tufte-paper);
+    background: var(--tufte-ink);
+    border-color: var(--tufte-ink);
 }
 :where(.page-catalogue) .sort-link.active {
     pointer-events: none;
 }
 :where(.page-catalogue) .category-filter button:disabled {
-    color: var(--ink-faint);
+    color: var(--tufte-faint);
     background: transparent;
     cursor: default;
 }
 :where(.page-catalogue) .category-filter .n {
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     margin-left: 0.2rem;
 }
 :where(.page-catalogue) .category-filter button[aria-pressed="true"] .n {
@@ -578,7 +398,7 @@ label.sidenote-number {
 :where(.page-catalogue) .result-count {
     margin: 0.85rem 0 0;
     font-size: 0.85rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* ---- Card grid ---- */
@@ -606,23 +426,23 @@ label.sidenote-number {
     flex-direction: column;
     height: 100%;
     padding: 1.1rem 1.3rem 0.9rem;
-    background: var(--paper);
-    border: 1px solid var(--paper-edge);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-paper-edge);
     box-shadow:
-        0 1px 0 rgba(var(--shadow-rgb), 0.05),
-        0 10px 24px -18px rgba(var(--shadow-rgb), 0.45);
-    color: var(--ink);
+        0 1px 0 rgba(var(--tufte-shadow-rgb), 0.05),
+        0 10px 24px -18px rgba(var(--tufte-shadow-rgb), 0.45);
+    color: var(--tufte-ink);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 :where(.page-catalogue) .clip:hover,
 :where(.page-catalogue) .clip:focus-within {
     transform: translateY(-3px);
     box-shadow:
-        0 1px 0 rgba(var(--shadow-rgb), 0.05),
-        0 18px 30px -18px rgba(var(--shadow-rgb), 0.55);
+        0 1px 0 rgba(var(--tufte-shadow-rgb), 0.05),
+        0 18px 30px -18px rgba(var(--tufte-shadow-rgb), 0.55);
 }
 :where(.page-catalogue) .clip:focus-within {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--tufte-accent);
     outline-offset: 3px;
 }
 
@@ -633,13 +453,13 @@ label.sidenote-number {
     margin: 0;
     font-size: 0.72rem;
     line-height: 1.3;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     white-space: nowrap;
     overflow: hidden;
 }
 :where(.page-catalogue) .clip-pub {
     font-weight: 600;
-    color: var(--ink);
+    color: var(--tufte-ink);
     overflow: hidden;
     text-overflow: ellipsis;
 }
@@ -679,7 +499,7 @@ label.sidenote-number {
     height: 0;
     margin: 0.75rem auto 0.85rem;
     border: 0;
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid var(--tufte-ink);
 }
 
 :where(.page-catalogue) .clip-body {
@@ -701,7 +521,7 @@ label.sidenote-number {
     line-height: 0.85;
     padding: 0.08em 0.08em 0 0;
     font-weight: 700;
-    color: var(--accent);
+    color: var(--tufte-accent);
 }
 /* A card with a scan splits down the middle: text on the left, scan on the right. A fixed height and a row
    that can't outgrow it: with only a max-height, Safari lets the row grow to fit the whole text, which then
@@ -722,12 +542,12 @@ label.sidenote-number {
 }
 :where(.page-catalogue) .clip-scan {
     /* Zoomed in, so the print reads as print; card_position in data.json picks the spot */
-    background: var(--scan-bg) 15% 12% / 190% auto no-repeat;
-    filter: grayscale(0.35) contrast(1.05) var(--scan-dim);
+    background: var(--tufte-panel-edge) 15% 12% / 190% auto no-repeat;
+    filter: grayscale(0.35) contrast(1.05) var(--tufte-img-dim);
 }
 :where(.page-catalogue) .clip-body.is-summary {
     font-style: italic;
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
 }
 :where(.page-catalogue) .clip-body.is-summary::first-letter {
     float: none;
@@ -745,12 +565,12 @@ label.sidenote-number {
     gap: 1rem;
     margin: 0.75rem 0 0;
     padding-top: 0.5rem;
-    border-top: 1px solid var(--paper-edge);
+    border-top: 1px solid var(--tufte-paper-edge);
     font-size: 0.78rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 :where(.page-catalogue) .clip-foot .read-more {
-    color: var(--accent);
+    color: var(--tufte-accent);
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
@@ -763,11 +583,11 @@ label.sidenote-number {
 :where(.page-catalogue) .is-collection .clip:hover,
 :where(.page-catalogue) .is-collection .clip:focus-within {
     box-shadow:
-        4px 4px 0 -1px var(--paper),
-        4px 4px 0 0 var(--paper-edge),
-        8px 8px 0 -1px var(--paper),
-        8px 8px 0 0 var(--paper-edge),
-        0 10px 24px -18px rgba(var(--shadow-rgb), 0.45);
+        4px 4px 0 -1px var(--tufte-paper),
+        4px 4px 0 0 var(--tufte-paper-edge),
+        8px 8px 0 -1px var(--tufte-paper),
+        8px 8px 0 0 var(--tufte-paper-edge),
+        0 10px 24px -18px rgba(var(--tufte-shadow-rgb), 0.45);
 }
 
 /* Featured pieces get a double-width front-page slot */
@@ -781,7 +601,7 @@ label.sidenote-number {
     :where(.page-catalogue) .is-featured .clip-body {
         columns: 2;
         column-gap: 1.75rem;
-        column-rule: 1px solid var(--paper-edge);
+        column-rule: 1px solid var(--tufte-paper-edge);
         max-height: 13em;
     }
 }
@@ -791,7 +611,7 @@ label.sidenote-number {
     margin: 3rem 12.5% 0 0;
     text-align: center;
     font-style: italic;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* "Search the full text →" beside the count, once something is typed */
@@ -810,14 +630,14 @@ label.sidenote-number {
 :where(.page-search) .search-results > li {
     margin: 0 0 2.25rem;
     padding: 0 0 1.75rem;
-    border-bottom: 1px solid var(--rule);
+    border-bottom: 1px solid var(--tufte-rule);
 }
 :where(.page-search) .search-byline {
     margin: 0 0 0.3rem;
     font-size: 0.8rem;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 :where(.page-search) .search-title {
     margin: 0 0 0.75rem;
@@ -825,7 +645,7 @@ label.sidenote-number {
     font-style: normal;
 }
 :where(.page-search) .search-title a {
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
 }
 :where(.page-search) .search-snippet {
@@ -835,29 +655,29 @@ label.sidenote-number {
     line-height: 1.45;
 }
 :where(.page-search) .search-snippet a {
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
     text-decoration: none;
 }
 :where(.page-search) .search-snippet a:hover {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 :where(.page-search) .search-heading {
     display: block;
     margin-bottom: 0.15rem;
     font-size: 0.8rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 :where(.page-search) .search-snippet mark {
     padding: 0 0.1em;
-    background: var(--panel-hover);
-    color: var(--ink);
-    border-bottom: 2px solid var(--accent);
+    background: var(--tufte-panel-hover);
+    color: var(--tufte-ink);
+    border-bottom: 2px solid var(--tufte-accent);
 }
 :where(.page-search) .search-more summary {
     width: fit-content;
     margin: 0 0 0.9rem;
     font-size: 0.8rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     cursor: pointer;
 }
 
@@ -975,7 +795,7 @@ body:where(.page-article) > header {
     max-width: 500px;
     margin: 1.75rem 0 2.5rem;
     padding-bottom: 0.45rem;
-    border-bottom: 1px solid var(--panel-edge);
+    border-bottom: 1px solid var(--tufte-panel-edge);
 }
 
 body:where(.page-article) .site-masthead {
@@ -1012,7 +832,7 @@ body:where(.page-article) .site-logo-name::after {
 
 body:where(.page-article) .site-logo:hover .site-logo-name,
 body:where(.page-article) .site-logo:focus-visible .site-logo-name {
-    color: var(--accent);
+    color: var(--tufte-accent);
 }
 
 body:where(.page-article) > header .site-nav {
@@ -1064,7 +884,7 @@ body:where(.page-article) > article {
     text-wrap: balance;
     font-size: 1.3rem;
     line-height: 1.3;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* The "i", which opens the panel about the text, and under it the quotation mark (the citation) and the map
@@ -1091,7 +911,7 @@ body:where(.page-article) > article {
     justify-content: center;
     width: 2.25rem;
     height: 2.25rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     background: none;
     text-shadow: none;
     border: 1px solid transparent;
@@ -1100,13 +920,13 @@ body:where(.page-article) > article {
 
 :where(.page-article) .title-icon:hover,
 :where(.page-article) .title-icon[aria-expanded="true"] {
-    color: var(--ink);
-    background: var(--panel);
-    border-color: var(--panel-edge);
+    color: var(--tufte-ink);
+    background: var(--tufte-panel);
+    border-color: var(--tufte-panel-edge);
 }
 
 :where(.page-article) .title-icon:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--tufte-accent);
     outline-offset: 2px;
 }
 
@@ -1119,8 +939,8 @@ body:where(.page-article) > article {
     max-width: 500px;
     margin: 0 0 1.5rem;
     padding: 0.9rem 1.1rem 0.5rem;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
+    background: var(--tufte-panel);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 6px;
 }
 
@@ -1145,7 +965,7 @@ body:where(.page-article) > article {
     font-size: 1rem;
     font-style: italic;
     line-height: 1.5;
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
 }
 
 :where(.page-article) .info-panel .editorial-note {
@@ -1165,7 +985,7 @@ body:where(.page-article) > article {
     padding-left: 1.1rem;
     font-size: 0.9rem;
     line-height: 1.45;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) .info-panel ul.date-checks li {
@@ -1207,8 +1027,8 @@ body:where(.page-article) > article {
     line-height: 1.4;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--ink-muted);
-    border-top: 1px solid var(--panel-edge);
+    color: var(--tufte-muted);
+    border-top: 1px solid var(--tufte-panel-edge);
 }
 
 :where(.page-article) .info-tools p.info-tools-heading:not(:first-child) {
@@ -1236,7 +1056,7 @@ body:where(.page-article) > article {
     align-items: center;
     justify-content: space-between;
     padding: 0.4rem 1rem;
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
     background: none;
     text-shadow: none;
@@ -1250,7 +1070,7 @@ body:where(.page-article) > article {
 
 :where(.page-article) .info-tools .info-tool:hover,
 :where(.page-article) .info-tools .info-tool:focus-visible {
-    background: var(--panel-hover);
+    background: var(--tufte-panel-hover);
     outline: none;
 }
 
@@ -1259,8 +1079,8 @@ body:where(.page-article) > article {
     width: 0.38em;
     height: 0.38em;
     margin-right: 0.15em;
-    border-right: 1.5px solid var(--ink-muted);
-    border-bottom: 1.5px solid var(--ink-muted);
+    border-right: 1.5px solid var(--tufte-muted);
+    border-bottom: 1.5px solid var(--tufte-muted);
     transform: translateY(-0.1em) rotate(45deg);
     transition: transform 0.15s ease;
 }
@@ -1281,14 +1101,13 @@ body:where(.page-article) > article {
     line-height: 1.45;
     letter-spacing: 0;
     font-kerning: auto;
-    color: var(--ink-soft);
-    background: var(--paper);
-    border: 1px solid var(--panel-edge);
+    color: var(--tufte-ink-soft);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 4px;
 }
 
 :where(.page-article) .info-tools .source-link {
-    color: var(--link);
     overflow-wrap: anywhere;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -1306,8 +1125,8 @@ body:where(.page-article) > article {
     max-width: 500px;
     margin: 0 0 1.5rem;
     padding: 0.7rem 0.9rem 0.6rem;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
+    background: var(--tufte-panel);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 6px;
     font-size: 0.85rem;
     line-height: 1.5;
@@ -1335,16 +1154,16 @@ body:where(.page-article) > article {
     margin: 0.5rem 0 0 auto;
     font: inherit;
     font-size: 0.8rem;
-    color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--panel-edge);
+    color: var(--tufte-ink);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 999px;
     padding: 0.15rem 0.8rem;
     cursor: pointer;
 }
 
 :where(.page-article) .title-citation .cite-copy:hover {
-    border-color: var(--ink-muted);
+    border-color: var(--tufte-muted);
 }
 
 :where(.page-article) .title-citation .cite-copy[hidden] {
@@ -1356,19 +1175,19 @@ body:where(.page-article) > article {
     max-width: 500px;
     margin: 1rem 0 1.25rem;
     padding: 0.35rem 0;
-    border-top: 1px solid var(--ink);
-    border-bottom: 1px solid var(--ink);
+    border-top: 1px solid var(--tufte-ink);
+    border-bottom: 1px solid var(--tufte-ink);
     text-indent: 0;
     text-align: center;
     font-size: 0.8rem;
     line-height: 1.5;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) .dateline-pub {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 :where(.page-article) .dateline-sep {
@@ -1405,7 +1224,7 @@ body:where(.page-article) > article {
 :where(.page-article) label.editor-note-number::after,
 :where(.page-article) .editor-note::before {
     content: counter(editor-note-counter, lower-alpha);
-    color: var(--accent);
+    color: var(--tufte-accent);
     font-style: italic;
 }
 
@@ -1414,7 +1233,7 @@ body:where(.page-article) > article {
 }
 
 :where(.page-article) .editor-note {
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
     font-style: normal;
     text-align: left;
     text-indent: 0;
@@ -1447,7 +1266,7 @@ body:where(.page-article) > article {
     margin: -0.75rem 0 1.25rem;
     text-align: center;
     font-size: 0.85rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) nav.part-nav {
@@ -1457,7 +1276,7 @@ body:where(.page-article) > article {
     max-width: 500px;
     margin: 3rem 0 1rem;
     padding-top: 0.75rem;
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid var(--tufte-ink);
     font-size: 0.9rem;
 }
 
@@ -1486,14 +1305,14 @@ body:where(.page-article) > article {
 :where(.page-collection) .contents-page {
     margin-left: 0.5rem;
     font-size: 0.8rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* A letter's writer and addressee, and its page in the edition (contents_reference) */
 :where(.page-collection) p.contents-reference {
     margin-top: 0.15rem;
     font-size: 0.8rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* By date · Edition order, above the contents of a collection in date order */
@@ -1501,16 +1320,16 @@ body:where(.page-article) > article {
     margin: -0.5rem 0 1.25rem;
     text-indent: 0;
     font-size: 0.85rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-collection) .contents-order [aria-current] {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 :where(.page-collection) .contents-summary {
     font-size: 1.05rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* ---- Original scans: beside the text on wide screens (open by default: body.scans-auto),
@@ -1546,8 +1365,8 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
         overflow-y: auto;
         padding: 0 1.5rem 2rem;
         box-sizing: border-box;
-        background: var(--panel);
-        border-left: 1px solid var(--rule);
+        background: var(--tufte-panel);
+        border-left: 1px solid var(--tufte-rule);
         z-index: 10;
     }
 
@@ -1561,8 +1380,8 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
         max-width: none;
         margin: 0 -1.5rem 1rem;
         padding: 0.6rem 1.5rem;
-        background: var(--panel);
-        border-bottom: 1px solid var(--rule);
+        background: var(--tufte-panel);
+        border-bottom: 1px solid var(--tufte-rule);
         font-size: 0.85rem;
         text-indent: 0;
     }
@@ -1570,19 +1389,19 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
 
 :where(.page-article) .scan-panel-bar button {
     font: inherit;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     background: none;
     border: 0;
     cursor: pointer;
 }
 
 :where(.page-article) .scan-panel-bar button:hover {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 :where(.page-article) .scan-panel img {
     display: block;
-    filter: var(--scan-dim);
+    filter: var(--tufte-img-dim);
     width: 100%;
     margin: 0 0 1.5rem;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
@@ -1601,7 +1420,27 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
         margin: 0 0 1rem;
         text-indent: 0;
         font-size: 0.85rem;
-        color: var(--ink-muted);
+        color: var(--tufte-muted);
+    }
+}
+
+/* On paper the scans are left out, and the text always prints. (A printed page is under 1000px wide, so the
+   narrow-screen rule above would otherwise hide the text whenever the scans are open.) */
+@media print {
+    :where(.page-article) .scan-panel,
+    :where(.page-article) .scans-toggle,
+    :where(.page-article) .scans-toggle + .sep,
+    :where(.page-article) p.article-actions:has(.scans-toggle):not(:has(.commentary-link)) #marginalia-item > .sep {
+        display: none !important;
+    }
+
+    /* With nothing else in it, the row of buttons goes too */
+    :where(.page-article) p.article-actions:not(:has(.commentary-link, .marginalia-toggle)) {
+        display: none;
+    }
+
+    body:where(.page-article).show-scans article > section:not(.article-head) {
+        display: block;
     }
 }
 
@@ -1620,10 +1459,10 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--ink);
+    color: var(--tufte-ink);
     text-decoration: none;
-    background: var(--panel);
-    border: 1px solid var(--panel-edge);
+    background: var(--tufte-panel);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 999px;
     padding: 0.25rem 0.9rem;
     text-shadow: none;
@@ -1635,15 +1474,15 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
     height: 0.9em;
     border: 1.5px solid currentColor;
     border-radius: 1px;
-    box-shadow: 2px 2px 0 -0.5px var(--panel), 2px 2px 0 1px currentColor;
+    box-shadow: 2px 2px 0 -0.5px var(--tufte-panel), 2px 2px 0 1px currentColor;
 }
 
 :where(.page-article) .scans-toggle:hover {
-    border-color: var(--ink-muted);
+    border-color: var(--tufte-muted);
 }
 
 :where(.page-article) .scans-toggle:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--tufte-accent);
     outline-offset: 2px;
 }
 
@@ -1652,7 +1491,7 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
 :where(.page-article) .marginalia-toggle {
     padding: 0;
     font: inherit;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     text-decoration: underline;
     background: none;
     border: 0;
@@ -1660,11 +1499,11 @@ body:where(.page-article):not(.show-scans):not(.scans-auto) .scan-panel {
 }
 
 :where(.page-article) .marginalia-toggle:hover {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 :where(.page-article) .marginalia-toggle:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--tufte-accent);
     outline-offset: 2px;
 }
 
@@ -1681,15 +1520,15 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     font-size: 0.85rem;
     line-height: 1.5;
     letter-spacing: 0;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) .edition-switch a {
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) .edition-switch strong {
-    color: var(--ink);
+    color: var(--tufte-ink);
     font-weight: normal;
 }
 
@@ -1698,7 +1537,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     max-width: 500px;
     margin: 0 0 2.5rem;
     padding-bottom: 1rem;
-    border-bottom: 1px solid var(--rule);
+    border-bottom: 1px solid var(--tufte-rule);
 }
 
 :where(.page-article) .editorial-note p {
@@ -1706,7 +1545,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     text-align: left;
     font-size: 1.05rem;
     line-height: 1.45;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 /* ---- Scans as a PDF: embedded on wide screens, a link on narrow ones ---- */
@@ -1754,9 +1593,9 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
 /* ---- An English translation beside the text (?view=both, body.show-translation): a row per paragraph, the
         text left and the translation right on wide screens, the translation under the text on narrow ones ---- */
 :where(.page-article) .parallel-translation {
-    color: var(--ink-soft);
+    color: var(--tufte-ink-soft);
     padding-left: 1rem;
-    border-left: 2px solid var(--rule);
+    border-left: 2px solid var(--tufte-rule);
 }
 
 @media (min-width: 1000px) {
@@ -1816,7 +1655,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     line-height: 1.3;
     letter-spacing: 0.02em;
     white-space: nowrap;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 2px;
@@ -1824,7 +1663,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
 
 :where(.page-article) label.para-tool:hover,
 :where(.page-article) .para-toggle:checked + label.para-tool {
-    color: var(--ink);
+    color: var(--tufte-ink);
 }
 
 :where(.page-article) .para-toggle:focus-visible + label.para-tool {
@@ -1842,8 +1681,8 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     display: none;
     margin: 0 0 1rem;
     padding-left: 1rem;
-    border-left: 2px solid var(--rule);
-    color: var(--ink-soft);
+    border-left: 2px solid var(--tufte-rule);
+    color: var(--tufte-ink-soft);
 }
 
 :where(.page-article) .toggle-original:checked ~ .original-text,
@@ -1883,9 +1722,9 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     margin: 0.5rem 0 0 auto;
     font: inherit;
     font-size: 0.8rem;
-    color: var(--ink);
-    background: var(--paper);
-    border: 1px solid var(--panel-edge);
+    color: var(--tufte-ink);
+    background: var(--tufte-paper);
+    border: 1px solid var(--tufte-panel-edge);
     border-radius: 999px;
     padding: 0.15rem 0.8rem;
     cursor: pointer;
@@ -1946,7 +1785,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
 :where(.page-article) .page::after {
     content: "|";
     margin-right: 0.15em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     font-style: normal;
 }
 
@@ -1963,7 +1802,7 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
     font-weight: normal;
     font-style: normal;
     letter-spacing: 0.02em;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-article) .page.unprinted::before {
@@ -2035,7 +1874,7 @@ body:where(.page-article).show-translation label.margin-toggle {
 }
 
 :where(.page-commentary) p.commentary-kind a {
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     text-decoration: none;
 }
 
@@ -2049,11 +1888,11 @@ body:where(.page-article).show-translation label.margin-toggle {
     margin: -0.75rem 0 1.5rem;
     text-align: center;
     font-size: 0.85rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 :where(.page-commentary) .commentary-draft {
-    color: var(--accent);
+    color: var(--tufte-accent);
 }
 
 :where(.page-commentary) ul.commentary-list {
@@ -2081,7 +1920,7 @@ body:where(.page-article).show-translation label.margin-toggle {
         behind a button ---- */
 :where(.page-article) p.figure img {
     display: block;
-    filter: var(--scan-dim);
+    filter: var(--tufte-img-dim);
 }
 
 :where(.page-article) .figure-marker,
@@ -2097,14 +1936,14 @@ body.figures-docked p.figure img {
 body.figures-docked .figure-marker {
     display: inline-block;
     font-size: 0.85rem;
-    color: var(--ink-muted);
-    border-left: 2px solid var(--rule);
+    color: var(--tufte-muted);
+    border-left: 2px solid var(--tufte-rule);
     padding-left: 0.6rem;
 }
 
 body.figures-docked p.figure.figure-current .figure-marker {
-    color: var(--accent);
-    border-left-color: var(--accent);
+    color: var(--tufte-accent);
+    border-left-color: var(--tufte-accent);
 }
 
 body.figures-docked .figure-dock {
@@ -2130,7 +1969,7 @@ body.figures-docked .figure-dock.figure-dock-empty {
     max-height: calc(100vh - 7rem);
     width: auto;
     height: auto;
-    filter: var(--scan-dim);
+    filter: var(--tufte-img-dim);
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
 }
 
@@ -2139,16 +1978,16 @@ body.figures-docked .figure-dock.figure-dock-empty {
     margin: 0.5rem 0 0;
     font-size: 0.85rem;
     line-height: 1.3;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
 }
 
 body.figures-folded .figure-toggle {
     display: inline-block;
     font: inherit;
     font-size: 0.9rem;
-    color: var(--ink-muted);
+    color: var(--tufte-muted);
     background: none;
-    border: 1px solid var(--rule);
+    border: 1px solid var(--tufte-rule);
     border-radius: 3px;
     padding: 0.3rem 0.7rem;
     cursor: pointer;
@@ -2205,7 +2044,7 @@ body:where(.page-article).show-translation .parallel-translation .editor-note::b
     max-width: 100%;
     max-height: 70vh;
     width: auto;
-    filter: var(--scan-dim);
+    filter: var(--tufte-img-dim);
     box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
 }
 

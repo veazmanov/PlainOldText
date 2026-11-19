@@ -16,12 +16,12 @@ $has_marginalia = preg_match('/class="(?:[^"]*\s)?(?:page|sidenote|marginnote|pa
                 aria-controls="scan-panel" aria-expanded="<?= $scans_open ? 'true' : 'false' ?>"><?= $scans_open ? 'Hide scans' : 'Original scans' ?></a>
         <?php endif; ?>
         <?php if ($commentary): ?>
-            <?php if ($has_scans): ?>&middot; <?php endif; ?>
+            <?php if ($has_scans): ?><span class="sep">&middot; </span><?php endif; ?>
             <a class="commentary-link" href="<?= htmlspecialchars($commentary_link) ?>">Commentary<?= count($commentary) > 1 ? ' (' . count($commentary) . ')' : '' ?></a>
         <?php endif; ?>
         <?php if ($has_marginalia): ?>
             <span id="marginalia-item" hidden>
-                <?php if ($has_scans || $commentary): ?>&middot; <?php endif; ?>
+                <?php if ($has_scans || $commentary): ?><span class="sep">&middot; </span><?php endif; ?>
                 <button type="button" class="marginalia-toggle" id="marginalia-toggle">Hide marginalia</button>
             </span>
         <?php endif; ?>

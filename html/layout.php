@@ -27,7 +27,7 @@ include __DIR__ . '/partials/head.php';
             <?= $content ?>
         </section>
     </article>
-    <script src="<?= asset('js/theme.js') ?>"></script>
+    <script src="<?= asset('style/tufte/theme.js') ?>" data-key="pot-theme" data-cookie-domain="vjbe.net"></script>
 </body>
 
 </html>

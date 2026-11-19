@@ -89,11 +89,13 @@
         update();
     }
 
-    // The current diagram: the last whose place in the text is above the middle of the window
+    // The current diagram: the last whose place in the text is above the middle of the window. At the bottom of the
+    // page a diagram near the end can't scroll up that far, so there the last one in view counts.
     function update() {
         ticking = false;
         if (!body.classList.contains('figures-docked')) return;
-        var line = window.innerHeight / 2;
+        var atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+        var line = atBottom ? window.innerHeight : window.innerHeight / 2;
         var next = null;
         figures.forEach(function (p) {
             if (p.getBoundingClientRect().top < line) next = p;
