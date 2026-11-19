@@ -86,13 +86,17 @@
 <h1 id="talk">Verifiability and Pointability: The Two Problems with References</h1>
 <p>
     On 23 October 2026, Victor Azmanov gave a talk about Plain Old Text at the Centre for Digital Humanities.<?= sn('The talk was originally called <em>Two Problems with Footnotes</em>. Thanks to Albena Azmanova for pointing out that “references” is the better word.') ?>
-    The <a href="https://drive.vjbe.net/2026-10-22-cdh-slides-v5.pdf">slides</a> are also available.
+    The recording and the slides are linked below.
 </p>
 <figure class="about-video">
     <video controls preload="metadata" playsinline src="https://video.vjbe.net/2026-10-24-cdh.mp4#t=0.1">
         Your browser can't play this video. <a href="https://video.vjbe.net/2026-10-24-cdh.mp4">Download it instead</a>.
     </video>
 </figure>
+<ul class="links">
+    <li><a href="https://video.vjbe.net/2026-10-24-cdh.mp4">Recording of the talk (MP4)</a></li>
+    <li><a href="https://drive.vjbe.net/2026-10-22-cdh-slides-v5.pdf">Slides of the talk (PDF)</a></li>
+</ul>
 
 <h1 id="our-sources">See also</h1>
 <p>Some good archives of scanned newspaper articles:</p>

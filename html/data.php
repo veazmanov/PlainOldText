@@ -17,6 +17,98 @@ function h($s)
     return htmlspecialchars((string) $s);
 }
 
+// Links don't go inside sentences (the tufte fork's Gemini-style rule): each link in a paragraph is taken out of it,
+// leaving its words, and listed on a line of its own in a <ul class="links"> under the paragraph. A paragraph that
+// held nothing but links becomes the list. Left alone: #anchors, page markers (a.page), links in sidenotes and
+// margin notes, linked images, and the site's own paragraphs (those with a class). Uses PHP 8.4's HTML5 parser
+// where there is one.
+function gemini_links($html)
+{
+    if ($html === null || !preg_match('/<a\s/i', $html)) {
+        return $html;
+    }
+    $page = '<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><div id="gemini-root">' . $html . '</div></body></html>';
+    if (class_exists('Dom\HTMLDocument')) {
+        $doc = Dom\HTMLDocument::createFromString($page, LIBXML_NOERROR);
+    } else {
+        $doc = new DOMDocument();
+        $errors = libxml_use_internal_errors(true);
+        $doc->loadHTML('<?xml encoding="utf-8"?>' . $page);
+        libxml_clear_errors();
+        libxml_use_internal_errors($errors);
+    }
+    $root = $doc->getElementById('gemini-root');
+    $changed = false;
+
+    foreach (iterator_to_array($root->getElementsByTagName('p')) as $p) {
+        // Prose only: the site's own lines (the title icons, "Part of", "On", the tools) are paragraphs with a class
+        if ($p->getAttribute('class') !== '') {
+            continue;
+        }
+        for ($e = $p->parentNode; $e && $e !== $root; $e = $e->parentNode) {
+            if (preg_match('/(^| )(article-top|title-citation|info-tools)( |$)/', $e->getAttribute('class'))) {
+                continue 2;
+            }
+        }
+        $links = [];
+        foreach (iterator_to_array($p->getElementsByTagName('a')) as $a) {
+            $href = $a->getAttribute('href');
+            if ($href === '' || $href[0] === '#' || preg_match('/(^| )page( |$)/', $a->getAttribute('class'))
+                || $a->getElementsByTagName('img')->length) {
+                continue;
+            }
+            for ($e = $a->parentNode; $e && $e !== $p; $e = $e->parentNode) {
+                if (preg_match('/(^| )(sidenote|marginnote)( |$)/', $e->getAttribute('class'))) {
+                    continue 2;
+                }
+            }
+            $links[] = [$href, trim(preg_replace('/\s+/u', ' ', $a->textContent))];
+            while ($a->firstChild) {
+                $a->parentNode->insertBefore($a->firstChild, $a);
+            }
+            $a->parentNode->removeChild($a);
+        }
+        if (!$links) {
+            continue;
+        }
+        $changed = true;
+
+        $ul = $doc->createElement('ul');
+        $ul->setAttribute('class', 'links');
+        $only_links = trim(preg_replace('/[\s\p{P}]+/u', '', $p->textContent))
+            === preg_replace('/[\s\p{P}]+/u', '', implode('', array_column($links, 1)));
+        foreach ($links as [$href, $label]) {
+            // The words the link was on, which may be as vague as "online", so the site goes after them
+            $host = preg_replace('/^www\./', '', (string) parse_url($href, PHP_URL_HOST));
+            if ($label === '') {
+                $label = $href;
+            } elseif ($host !== '' && stripos($label, $host) === false) {
+                $label .= ' (' . $host . ')';
+            }
+            $li = $doc->createElement('li');
+            $link = $doc->createElement('a');
+            $link->setAttribute('href', $href);
+            $link->appendChild($doc->createTextNode(mb_strtoupper(mb_substr($label, 0, 1)) . mb_substr($label, 1)));
+            $li->appendChild($link);
+            $ul->appendChild($li);
+        }
+        if ($only_links) {
+            $p->parentNode->replaceChild($ul, $p);
+        } else {
+            $p->parentNode->insertBefore($ul, $p->nextSibling);
+        }
+    }
+
+    if (!$changed) {
+        return $html;
+    }
+    $out = '';
+    foreach ($root->childNodes as $child) {
+        $out .= $doc->saveHTML($child);
+    }
+    return $out;
+}
+
 // URL for a file under html/, versioned by its modification time so browsers refetch it after a deploy.
 function asset($path)
 {

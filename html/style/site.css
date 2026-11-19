@@ -340,7 +340,7 @@
 :where(.page-catalogue) .filter-group {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: baseline;
     gap: 0.4rem 1rem;
 }
 :where(.page-catalogue) .filter-label {
@@ -355,6 +355,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
+    /* Beside its label, wrapping there when the chips don't fit on one line (the authors) */
+    flex: 1 1 18rem;
 }
 :where(.page-catalogue) .sort-link,
 :where(.page-catalogue) .category-filter button {
@@ -1833,6 +1835,35 @@ html[data-marginalia="off"] .page-article :is(span.page, .sidenote, .marginnote,
 
     :where(.page-article) .page::after {
         content: none;
+    }
+}
+
+/* A folio or scan of a facsimile ([](url){.page .folio n=84v} or {.page .scan n=2} in the Markdown): the same marker,
+   labelled "f.84v" or "scan 2", and a link to that page of the facsimile from the margin rather than the sentence */
+:where(.page-article) a.page {
+    color: inherit;
+    text-decoration: none;
+}
+
+:where(.page-article) a.page:hover::before {
+    color: var(--tufte-ink);
+}
+
+:where(.page-article) .page.folio::before {
+    content: "f." attr(data-n);
+}
+
+:where(.page-article) .page.scan::before {
+    content: "scan " attr(data-n);
+}
+
+@media (max-width: 999.98px) {
+    :where(.page-article) .page.folio::before {
+        content: "[f." attr(data-n) "]";
+    }
+
+    :where(.page-article) .page.scan::before {
+        content: "[scan " attr(data-n) "]";
     }
 }
 

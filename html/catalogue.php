@@ -2,7 +2,13 @@
 $sort = $_GET['sort'] ?? 'newest';
 $query = trim($_GET['q'] ?? '');
 $category = $_GET['category'] ?? '';
+$author = $_GET['author'] ?? '';
 $category_counts = array_count_values(array_column($links, 'category'));
+// Authors for the filter, by surname ("Alexis of Piemont" by its first word), with Anonymous last
+$author_counts = array_count_values(array_merge(...array_column($links, 'authors')));
+$surname = fn($name) => $name === 'Anonymous' ? "\u{10FFFF}"
+    : (str_contains($name, ' of ') ? $name : preg_replace('/^.*\s(\S+)$/u', '$1 $0', $name));
+uksort($author_counts, fn($a, $b) => strcoll($surname($a), $surname($b)));
 usort($links, function ($a, $b) use ($sort) {
     $timeA = strtotime($a['sort_date']);
     $timeB = strtotime($b['sort_date']);
@@ -20,7 +26,7 @@ include __DIR__ . '/partials/head.php';
     <article>
         <section>
             <?php // Filters start collapsed unless one is active, so a filtered link shows why ?>
-            <?php $filters_open = $category !== '' || $sort === 'oldest'; ?>
+            <?php $filters_open = $category !== '' || $author !== '' || $sort === 'oldest'; ?>
             <?php // Typing filters the cards; Enter searches the full text (search.php) ?>
             <form class="sans catalogue-tools" role="search" action="/search" method="get">
                 <div class="tools-row">
@@ -56,6 +62,20 @@ include __DIR__ . '/partials/head.php';
                                 <button type="button" data-category="<?= htmlspecialchars($key) ?>"
                                     aria-pressed="<?= $category === $key ? 'true' : 'false' ?>" <?= $n === 0 ? 'disabled' : '' ?>>
                                     <?= htmlspecialchars($label) ?><span class="n"><?= $n ?></span>
+                                </button>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <span class="filter-label" id="author-label">Author</span>
+                        <div class="category-filter" role="group" aria-labelledby="author-label">
+                            <button type="button" data-author="" aria-pressed="<?= $author === '' ? 'true' : 'false' ?>">
+                                All<span class="n"><?= count($links) ?></span>
+                            </button>
+                            <?php foreach ($author_counts as $name => $n): ?>
+                                <button type="button" data-author="<?= htmlspecialchars($name) ?>"
+                                    aria-pressed="<?= $author === $name ? 'true' : 'false' ?>">
+                                    <?= htmlspecialchars($name) ?><span class="n"><?= $n ?></span>
                                 </button>
                             <?php endforeach; ?>
                         </div>
@@ -102,7 +122,8 @@ include __DIR__ . '/partials/head.php';
                 ?>
                     <li class="<?= !empty($article['featured']) ? 'is-featured' : '' ?><?= !empty($article['is_collection']) ? ' is-collection' : '' ?>"
                         data-search="<?= htmlspecialchars($search_text) ?>"
-                        data-category="<?= htmlspecialchars($article['category']) ?>">
+                        data-category="<?= htmlspecialchars($article['category']) ?>"
+                        data-authors="<?= htmlspecialchars(implode('|', $article['authors'])) ?>">
                         <div class="clip">
                             <p class="clip-byline sans">
                                 <span class="clip-pub"><?= htmlspecialchars($article['pub']) ?></span>

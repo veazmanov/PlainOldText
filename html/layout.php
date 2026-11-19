@@ -24,7 +24,8 @@ include __DIR__ . '/partials/head.php';
         <?php endif; ?>
 
         <section>
-            <?= $content ?>
+            <?php // Links come out of the sentences onto lines of their own (gemini_links() in data.php) ?>
+            <?= gemini_links($content) ?>
         </section>
     </article>
     <script src="<?= asset('style/tufte/theme.js') ?>" data-key="pot-theme" data-cookie-domain="vjbe.net"></script>

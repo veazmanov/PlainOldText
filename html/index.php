@@ -161,7 +161,9 @@ function get_compiled_links()
             'id' => $meta['id'],
             'card_scan' => card_scan_url($uri),
             'excerpt' => $article['excerpt'],
-            'words' => $article['words']
+            'words' => $article['words'],
+            // For the author filter; a newspaper piece (or anything else unsigned) is anonymous
+            'authors' => [$meta['author'] ?: 'Anonymous'],
         ];
         if ($meta['collection'] !== null) {
             $parts[$meta['collection']][] = $link;
@@ -175,6 +177,11 @@ function get_compiled_links()
             // The byline names the author, as the publication is the card's title
             'pub' => $c['author'] ?: $c['pub'],
             'is_collection' => true,
+            // Its author (unless only its editor) and its parts' authors, so letters by several hands show under each
+            'authors' => array_values(array_unique(array_merge(
+                $c['author'] && empty($c['author_is_editor']) ? [$c['author']] : [],
+                array_map(fn($part) => $part['author'] ?: 'Anonymous', $parts[$key])
+            ))),
             'parts' => count($parts[$key]),
             'card_scan' => null,
             'excerpt' => null,
@@ -338,7 +345,7 @@ function render_collection($key)
             . ($c['subtitle'] ? '<p class="subtitle">' . h($c['subtitle']) . '</p>' : ''),
         'dateline'    => dateline(['<span class="dateline-pub">' . h($c['author'] ?: $c['pub']) . '</span>', '<span>' . h($c['date']) . '</span>']),
         'summary'     => $c['summary'],
-        'source_note' => source_note($c, ['source', 'transcribed_from', 'copyright', 'method']) . date_checks($c),
+        'source_note' => gemini_links(source_note($c, ['source', 'transcribed_from', 'copyright', 'method']) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
         'github_url'  => $github_repo . '/blob/main/articles/collections.json',
         'map_url'     => $c['map'],
@@ -518,7 +525,7 @@ function render_article($uri, $scans_open = false)
             ? '<p class="collection-line sans">Part of <a href="/stable/' . h($collection['id']) . '"><em>' . h($collection['title']) . '</em></a></p>'
             : null,
         'summary'      => $meta['summary'],
-        'source_note'  => $source_note,
+        'source_note'  => gemini_links($source_note),
         'citation'     => chicago_citation($meta, $site_url . $slug_url . $edition_query),
         'source_url'   => $meta['source_url'],
         'markdown_url' => ($edition && $edition['md']) ? $slug_url . '/markdown' . $edition_query : null,

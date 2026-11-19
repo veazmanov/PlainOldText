@@ -1,5 +1,6 @@
 // ./html/js/catalogue.js
-// Catalogue search, the Filters toggle, category filter and sort links; keeps the query and category in the URL.
+// Catalogue search, the Filters toggle, category and author filters and sort links; keeps the query, category and
+// author in the URL.
 // Enter submits the search to the full-text search (/search).
 (function () {
     var input = document.getElementById('catalogue-search');
@@ -9,12 +10,14 @@
     var empty = document.getElementById('no-results');
     var spotlight = Array.prototype.slice.call(document.querySelectorAll('.spotlight'));
     var sortLinks = document.querySelectorAll('.sort-link');
-    var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.category-filter button'));
+    var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.category-filter button[data-category]'));
+    var authorButtons = Array.prototype.slice.call(document.querySelectorAll('.category-filter button[data-author]'));
     var filterToggle = document.getElementById('filter-toggle');
     var filterPanel = document.getElementById('filter-panel');
     var filterBadge = document.getElementById('filter-badge');
     var sort = new URLSearchParams(location.search).get('sort') || 'newest';
     var category = new URLSearchParams(location.search).get('category') || '';
+    var author = new URLSearchParams(location.search).get('author') || '';
     var total = items.length;
 
     var normalise = function (s) {
@@ -22,6 +25,7 @@
     };
     items.forEach(function (li) {
         li._haystack = normalise(li.getAttribute('data-search') || '');
+        li._authors = (li.getAttribute('data-authors') || '').split('|');
     });
 
     function apply() {
@@ -31,6 +35,7 @@
 
         items.forEach(function (li) {
             var match = (!category || li.getAttribute('data-category') === category)
+                && (!author || li._authors.indexOf(author) !== -1)
                 && terms.every(function (t) { return li._haystack.indexOf(t) !== -1; });
             li.hidden = !match;
             if (match) shown++;
@@ -39,19 +44,22 @@
         categoryButtons.forEach(function (b) {
             b.setAttribute('aria-pressed', b.getAttribute('data-category') === category ? 'true' : 'false');
         });
+        authorButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b.getAttribute('data-author') === author ? 'true' : 'false');
+        });
 
         // Badge on "Filters": how many filters differ from the default, so they show while collapsed
-        var active = (category ? 1 : 0) + (sort === 'oldest' ? 1 : 0);
+        var active = (category ? 1 : 0) + (author ? 1 : 0) + (sort === 'oldest' ? 1 : 0);
         filterBadge.textContent = active;
         filterBadge.hidden = active === 0;
         filterToggle.setAttribute('aria-label', active ? 'Filters, ' + active + ' active' : 'Filters');
 
-        count.textContent = (terms.length || category)
+        count.textContent = (terms.length || category || author)
             ? shown + ' of ' + total + ' items'
             : total + ' items';
         empty.hidden = shown !== 0;
         // "Last edited" is for browsing; it would sit between a search and its results
-        spotlight.forEach(function (a) { a.hidden = !!(terms.length || category); });
+        spotlight.forEach(function (a) { a.hidden = !!(terms.length || category || author); });
         // The cards match titles and summaries; the full-text search (Enter) looks inside the texts
         fullText.hidden = !q;
         fullText.setAttribute('href', '/search' + (q ? '?q=' + encodeURIComponent(q) : ''));
@@ -60,6 +68,7 @@
         var params = new URLSearchParams(location.search);
         if (q) params.set('q', q); else params.delete('q');
         if (category) params.set('category', category); else params.delete('category');
+        if (author) params.set('author', author); else params.delete('author');
         var qs = params.toString();
         history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
 
@@ -67,6 +76,7 @@
             var p = new URLSearchParams({ sort: a.getAttribute('data-sort') });
             if (q) p.set('q', q);
             if (category) p.set('category', category);
+            if (author) p.set('author', author);
             a.setAttribute('href', '?' + p.toString());
         });
     }
@@ -80,6 +90,13 @@
     categoryButtons.forEach(function (b) {
         b.addEventListener('click', function () {
             category = b.getAttribute('data-category');
+            apply();
+        });
+    });
+
+    authorButtons.forEach(function (b) {
+        b.addEventListener('click', function () {
+            author = b.getAttribute('data-author');
             apply();
         });
     });
