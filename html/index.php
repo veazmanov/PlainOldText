@@ -266,12 +266,13 @@ function inline_markdown($s)
 
 // The note about where a text comes from, in the panel behind the "i": labelled paragraphs ("Source: …") for those
 // of $fields that $record has. "source": the original edition; "transcribed_from": the copy actually transcribed;
+// "english_translation": what the translation here is, and the published one (collections.json);
 // "copyright": why the text is free to reproduce (data.json, collections.json); "method": how a collection's
 // parts were ordered and dated; "date_note": how a letter's sort date was arrived at; "date_to_check": what is unsure.
 function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'])
 {
     $labels = ['source' => 'Source', 'transcribed_from' => 'Transcribed from', 'copyright' => 'Copyright',
-        'method' => 'Method', 'date_note' => 'Method', 'date_to_check' => 'To check'];
+        'english_translation' => 'English translation', 'method' => 'Method', 'date_note' => 'Method', 'date_to_check' => 'To check'];
     $paras = '';
     foreach ($fields as $field) {
         if (trim((string) ($record[$field] ?? '')) !== '') {
@@ -345,7 +346,7 @@ function render_collection($key)
             . ($c['subtitle'] ? '<p class="subtitle">' . h($c['subtitle']) . '</p>' : ''),
         'dateline'    => dateline(['<span class="dateline-pub">' . h($c['author'] ?: $c['pub']) . '</span>', '<span>' . h($c['date']) . '</span>']),
         'summary'     => $c['summary'],
-        'source_note' => gemini_links(source_note($c, ['source', 'transcribed_from', 'copyright', 'method']) . date_checks($c)),
+        'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'copyright', 'method']) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
         'github_url'  => $github_repo . '/blob/main/articles/collections.json',
         'map_url'     => $c['map'],

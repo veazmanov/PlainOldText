@@ -295,6 +295,8 @@ foreach ($collections_data ?: [] as $key => $c) {
         'source'           => $c['source'] ?? '',
         'transcribed_from' => $c['transcribed_from'] ?? '',
         'copyright'        => $c['copyright'] ?? '',
+        // Optional: what the English translation here is, and where to find a published one
+        'english_translation' => $c['english_translation'] ?? '',
         // How the parts were ordered and dated, when "order" is "date" (see below)
         'method'           => $c['method'] ?? '',
         // "date": the letters in date order (their date_sort), after the parts without one (a preface); the
