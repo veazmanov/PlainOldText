@@ -179,6 +179,7 @@ include __DIR__ . '/partials/head.php';
             <p class="no-results" id="no-results" hidden>No titles or summaries match. Press Enter to search the full text.</p>
         </section>
     </article>
+    <?php include __DIR__ . '/partials/footer.php'; ?>
 
     <script src="<?= asset('js/catalogue.js') ?>"></script>
     <script src="<?= asset('style/tufte/theme.js') ?>" data-key="pot-theme" data-cookie-domain="vjbe.net"></script>

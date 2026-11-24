@@ -28,6 +28,7 @@ include __DIR__ . '/partials/head.php';
             <?= gemini_links($content) ?>
         </section>
     </article>
+    <?php include __DIR__ . '/partials/footer.php'; ?>
     <script src="<?= asset('style/tufte/theme.js') ?>" data-key="pot-theme" data-cookie-domain="vjbe.net"></script>
 </body>
 

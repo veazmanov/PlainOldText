@@ -15,6 +15,7 @@
 - [ ] from 1 Jan 2027: add page scans to the Nova Kepleriana 4 letters (https://sources.vjbe.net/stable/713cz). Max Caspar (d. 1956) is still in copyright in the EU/UK until then, and his German translations and notes share pages with the Latin. Take the images from a source whose licence allows it (check publikationen.badw.de rather than the bought De Gruyter facsimile). Could also put Caspar's German translations alongside then.
 - [ ] rebrand - Victor Azmanov's personal library
 - [ ] make the dark mode toggle visible (sticky) at all times
+- [ ] serve an OPDS feed (sources.vjbe.net/opds) so readers can use the archive from any ebook app (Readest, KOReader, etc.) without a web browser. One Atom entry per text with metadata from data.json; build an EPUB per text from main.md (+ translation.md where present) at deploy time with pandoc. Corrections then reach readers automatically.
 
 # TODO: copyright and provenance
 
