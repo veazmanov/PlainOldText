@@ -1,0 +1,24 @@
+{
+    "id": "saf2s",
+    "title": "The Hollandsche Maatschappij corrects the Academy's account of the edition",
+    "publication": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, toegang 64, inv.nr. 246",
+    "collection": "knaw-huygens-edition",
+    "category": "letter",
+    "author": "C. J. Matthes [?] and J. Bosscha, for the Directors of the Hollandsche Maatschappij der Wetenschappen",
+    "recipient": "Afdeeling Natuurkunde, KNAW",
+    "place": "Haarlem",
+    "year": "1886",
+    "month": "04",
+    "day": "24",
+    "date_written": "24 April 1886",
+    "date_sort": "1886-04-24",
+    "page": "scans 21–22",
+    "scans": [
+        "NL-HlmNHA_64_246_0021.webp",
+        "NL-HlmNHA_64_246_0022.webp"
+    ],
+    "source_url": "https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587440&miview=ldt",
+    "source": "Manuscript in the archive of the Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 64, inv.nr. 246 (dossier \"Huygens, Christiaan\", 1856–1920), scans 21–22.",
+    "transcribed_from": "the [scans](https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587440&miview=ldt) on the Noord-Hollands Archief website.",
+    "summary": "Sending the printed Liste alphabétique of Huygens's correspondence, the Directors object that the Academy's annual report for 1885 made it look as if the Maatschappij were only subsidising a KNAW edition. They had not offered money to a body founded by the State; they had taken over a work the Academy could not finance, to finish it with the help of its committee."
+}

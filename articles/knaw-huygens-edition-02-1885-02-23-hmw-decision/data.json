@@ -1,0 +1,25 @@
+{
+    "id": "vt1jy",
+    "title": "The Hollandsche Maatschappij resolves to publish the complete works of Huygens",
+    "publication": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, toegang 64, inv.nr. 246",
+    "collection": "knaw-huygens-edition",
+    "category": "letter",
+    "author": "G. F. van Tets and D. de Haan [?], for the Directors of the Hollandsche Maatschappij der Wetenschappen",
+    "recipient": "Huygens-Commissie, Leiden",
+    "place": "Haarlem",
+    "year": "1885",
+    "month": "02",
+    "day": "23",
+    "date_written": "23 Febr. 1885",
+    "date_sort": "1885-02-23",
+    "page": "scans 70–72",
+    "scans": [
+        "NL-HlmNHA_64_246_0070.webp",
+        "NL-HlmNHA_64_246_0071.webp",
+        "NL-HlmNHA_64_246_0072.webp"
+    ],
+    "source_url": "https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587489&miview=ldt",
+    "source": "Manuscript in the archive of the Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 64, inv.nr. 246 (dossier \"Huygens, Christiaan\", 1856–1920), scans 70–72.",
+    "transcribed_from": "the [scans](https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587489&miview=ldt) on the Noord-Hollands Archief website.",
+    "summary": "The founding decision of the Oeuvres complètes. The Directors resolve that the Maatschappij will publish all of Huygens's printed works and the manuscripts, letters and other papers the KNAW committee has gathered, on condition that the committee hands over its material, reads the proofs while the Maatschappij's secretary gives the imprimatur, and receives fifteen free copies like any author; a preface will tell how the edition came about and acknowledge the Academy."
+}

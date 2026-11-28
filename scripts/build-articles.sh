@@ -69,6 +69,32 @@ for input_file in commentary/*.md; do
     copy_if_changed "$input_file" "$TARGET_DIR/_commentary/$name.md"
 done
 
+# When each article was added, for "Newly added" above the catalogue (html/data.php): the time of the commit that
+# added its data.json, or for one not yet committed, the data.json's modification time. Unix times by slug.
+# git log lists the newest commits first, so the oldest commit to add a file is the one that sticks.
+declare -A added
+while read -r line; do
+    case $line in
+        @*) time=${line#@} ;;
+        "$SOURCE_DIR"/*/data.json) slug=${line#"$SOURCE_DIR"/}; added["${slug%/data.json}"]=$time ;;
+    esac
+done < <(git log --diff-filter=A --no-renames --format=@%ct --name-only -- "$SOURCE_DIR/*/data.json" 2>/dev/null)
+added_json=$(mktemp)
+{
+    printf '{'
+    sep=
+    for data_file in "$SOURCE_DIR"/*/data.json; do
+        slug=$(basename "$(dirname "$data_file")")
+        time=${added[$slug]:-$(stat -c %Y "$data_file" 2>/dev/null || stat -f %m "$data_file")}
+        printf '%s\n    "%s": %s' "$sep" "$slug" "$time"
+        sep=,
+    done
+    printf '\n}\n'
+} > "$added_json"
+chmod 644 "$added_json"
+copy_if_changed "$added_json" "$TARGET_DIR/added.json"
+rm "$added_json"
+
 # Remove what no longer has a source, then any folders left empty
 while read -r built; do
     if [ -z "${wanted["$built"]:-}" ]; then

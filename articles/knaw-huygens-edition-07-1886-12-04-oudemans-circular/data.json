@@ -1,0 +1,24 @@
+{
+    "id": "39ajx",
+    "title": "The secretary circulates the letters on the \"Huygens-zaak\"",
+    "publication": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, toegang 64, inv.nr. 246",
+    "collection": "knaw-huygens-edition",
+    "category": "letter",
+    "author": "C. A. J. A. Oudemans",
+    "recipient": "C. H. D. Buys Ballot and H. G. van de Sande Bakhuyzen",
+    "place": "Amsterdam",
+    "year": "1886",
+    "month": "12",
+    "day": "4",
+    "date_written": "4 Dec. 86",
+    "date_sort": "1886-12-04",
+    "page": "scans 15–16",
+    "scans": [
+        "NL-HlmNHA_64_246_0015.webp",
+        "NL-HlmNHA_64_246_0016.webp"
+    ],
+    "source_url": "https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587434&miview=ldt",
+    "source": "Manuscript in the archive of the Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 64, inv.nr. 246 (dossier \"Huygens, Christiaan\", 1856–1920), scans 15–16.",
+    "transcribed_from": "the [scans](https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587434&miview=ldt) on the Noord-Hollands Archief website.",
+    "summary": "The section's secretary sends two members the minutes of the extraordinary meeting of 25 September 1886 and the letters on the Huygens affair to be printed with them, asking whether the Haarlem and Leiden copies should be left out. Buys Ballot and Van de Sande Bakhuyzen answer on the same sheet, querying the date of the decision to appoint an editorial committee."
+}

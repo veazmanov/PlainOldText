@@ -1,0 +1,23 @@
+{
+    "id": "kqd6w",
+    "title": "The Huygens committee asks the Hollandsche Maatschappij to publish",
+    "publication": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, toegang 64, inv.nr. 246",
+    "collection": "knaw-huygens-edition",
+    "category": "letter",
+    "author": "D. Bierens de Haan and H. A. Lorentz, for the Huygens-Commissie",
+    "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "place": "Leiden",
+    "year": "1884",
+    "month": "12",
+    "date_written": "December 1884",
+    "date_sort": "1884-12",
+    "page": "scans 84–85",
+    "scans": [
+        "NL-HlmNHA_64_246_0084.webp",
+        "NL-HlmNHA_64_246_0085.webp"
+    ],
+    "source_url": "https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587503&miview=ldt",
+    "source": "Manuscript in the archive of the Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 64, inv.nr. 246 (dossier \"Huygens, Christiaan\", 1856–1920), scans 84–85.",
+    "transcribed_from": "the [scans](https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587503&miview=ldt) on the Noord-Hollands Archief website.",
+    "summary": "The KNAW's Huygens committee, having estimated the size of the edition, asks the Hollandsche Maatschappij der Wetenschappen at Haarlem to take the publication of Huygens's works and correspondence on its own account, while the scientific editing stays with the Academy. It sends the latest edition of Laplace's works as a model and expects printing to take six or seven years."
+}

@@ -68,7 +68,7 @@
         "author": "Johannes Kepler",
         "summary": "Kepler's treatise on gauging wine casks, prompted by watching a wine seller at Linz measure every barrel with one slanting rod. He works out the volumes of barrels and other solids of revolution by cutting them into very many thin slices, and asks why the Austrian barrel's shape suits the gauger's rod so well.",
         "source": "Kepler, Johannes. *Nova stereometria doliorum vinariorum, inprimis Austriaci, figurae omnium aptissimae; et usus in eo virgae cubicae compendiosissimus et plane singularis. Accessit stereometriae Archimedeae supplementum*. Linz: Johannes Planck, 1615.",
-        "english_translation": "The English translation here is a machine translation. For a human translation, see Kepler, Johannes, and Eberhard Knobloch. *New Solid Geometry of Wine Barrels: A Supplement to the Archimedean Solid Geometry Has Been Added*. Sciences et savoirs 4. Paris: Les Belles Lettres, 2018.",
+        "english_translation": "The English translation here is a machine translation. For a human translation, see Kepler, Johannes. *Nova stereometria doliorum vinariorum / New Solid Geometry of Wine Barrels*. Edited and translated by Eberhard Knobloch. Sciences et Savoirs: Bibliothèque de Science, Tradition et Savoirs Humanistes 4. Paris: Les Belles Lettres, 2018. 348 pp., €95 (paper), ISBN 9782251448329.",
         "transcribed_from": "the [page images](https://doi.org/10.3931/e-rara-11051) of the copy in the ETH-Bibliothek, Zürich (Rar 356: 1 q), on e-rara.",
         "copyright": "In the public domain. Kepler died in 1630; the scan carries the Public Domain Mark."
     },
@@ -93,5 +93,18 @@
         "source": "Kepler, Johannes. *Schreib Calender, Auff das Jahr nach deß Herren Christi vnsers Erlösers Geburt M. D. XCVIII* and *Practica. Auff die vier zeiten / auch andere Bedeutungen der Planeten vnd Finsternussen*. Graz: Hans Schmidt, 1597. Copy in the Steiermärkische Landesbibliothek, Graz.",
         "transcribed_from": "Johannes Kepler, *Gesammelte Werke*, vol. 11.2, *Calendaria et Prognostica*, ed. Volker Bialas and Helmuth Grössing (Munich, 1993), pp. 19–44: the facsimile of the calendar and the edited text of the Practica. The Bavarian Academy of Sciences publishes the volume [online](https://publikationen.badw.de/de/008831995) under a CC BY licence.",
         "copyright": "Kepler's text is in the public domain; he died in 1630. The photographs are cropped from the facsimiles in *Gesammelte Werke* 11.2, published by the Bavarian Academy of Sciences under a CC BY licence. The editors' notes and commentary are not reproduced."
+    },
+    "knaw-huygens-edition": {
+        "id": "rp8kw",
+        "source_url": "https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587420&miview=ldt",
+        "title": "How the Oeuvres complètes of Huygens went to Haarlem",
+        "subtitle": "Letters from the archive of the Royal Netherlands Academy of Arts and Sciences, 1884–1919",
+        "short_title": "KNAW 246",
+        "order": "date",
+        "summary": "Letters from the KNAW's dossier on Christiaan Huygens showing how the edition of his complete works was handed from the Academy's Huygens committee to the Hollandsche Maatschappij der Wetenschappen at Haarlem in 1884–85, the quarrel of 1886 over who would get the credit, and the Academy's advice of 1919 that the State subsidise the unfinished edition.",
+        "source": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 64, inv.nr. 246: 'Huygens, Christiaan', 1856, 1867, 1868, 1881–1886, 1919, 1920 (1 omslag, 252 scans).",
+        "transcribed_from": "the [scans](https://noord-hollandsarchief.nl/bronnen/archieven?mizig=435&miadt=236&miaet=918&micode=64-246&minr=22587420&miview=ldt) of the dossier on the Noord-Hollands Archief website. Each letter gives its scan numbers.",
+        "copyright": "The letters were written between 1884 and 1919 by authors who all died more than 70 years ago, so they are in the public domain. The scans are published by the Noord-Hollands Archief.",
+        "method": "The letters are listed by date. The dossier itself is not in date order: it opens with the 1919–1920 papers and works backwards, with the printed reports of the Huygens committee and the Academy's minutes in between, so each letter's scan numbers are given. Letters 1 and 3 are copies certified by J. Bosscha, secretary of the Maatschappij, and letter 2 is an unsigned copy; they were evidently gathered for the Academy's own inquiry into the affair in 1886. The 1919 advice is undated and placed after the Minister's letter it answers."
     }
 }

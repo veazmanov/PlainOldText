@@ -8,8 +8,9 @@ $github_repo = "https://github.com/veazmanov/PlainOldText";
 
 // The stable id of an article edited recently, shown as "Last edited" above the catalogue; null for none.
 $last_edited = 'pqxke';
-// The stable id of an article or collection added recently, shown as "Newly added" above the catalogue; null for none.
-$newly_added = 'c5rs5';
+// The stable id of an article or collection to show as "Newly added" above the catalogue; null to show the one
+// added last (see the end of this section), false for none.
+$newly_added = null;
 
 // Escapes text for HTML
 function h($s)
@@ -365,6 +366,22 @@ foreach ($collections as $key => $c) {
         'sort_date' => $first['sort_date'],
         'category'  => $first['category'],
     ];
+}
+
+// "Newly added", unless set above: the article or collection added last, by the times in added.json, which
+// build-articles.sh takes from git (the commit that added each data.json; for one not yet committed, its
+// modification time). A collection counts as added when its newest part was.
+if ($newly_added === null) {
+    $added_file = $articles_base . '/added.json';
+    $added = is_file($added_file) ? (json_decode(file_get_contents($added_file), true) ?: []) : [];
+    $newest = null;
+    foreach ($metadata as $slug => $meta) {
+        $time = $added[$slug] ?? null;
+        if ($time !== null && ($newest === null || $time > $newest)) {
+            $newest = $time;
+            $newly_added = $meta['collection'] !== null ? $collections[$meta['collection']]['id'] : $meta['id'];
+        }
+    }
 }
 
 // After a summary in data.json or collections.json, which are generated, not written by an editor
