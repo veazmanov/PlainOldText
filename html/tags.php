@@ -39,6 +39,7 @@ function render_tag($key)
     $title = $t['title'];
     $pub_name = $site_name;
     $body_class = 'page-collection page-tag';
+    $current_page = 'tags';
     $n = count($t['members']);
 
     $content = '<h1>' . h($t['title']) . '</h1>'
@@ -55,6 +56,7 @@ function render_tag_list()
     $title = 'Tags';
     $pub_name = $site_name;
     $body_class = 'page-collection page-tag';
+    $current_page = 'tags';
 
     $items = '';
     foreach ($tags as $key => $t) {

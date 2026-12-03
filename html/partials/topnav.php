@@ -11,7 +11,7 @@
 
 <nav class="site-nav" aria-label="Primary">
     <ul>
-        <?php foreach (['catalogue' => 'Catalogue', 'about' => 'About', 'contribute' => 'Contribute'] as $slug => $label): ?>
+        <?php foreach (['catalogue' => 'Catalogue', 'tags' => 'Tags', 'about' => 'About', 'contribute' => 'Contribute'] as $slug => $label): ?>
             <li>
                 <a href="/<?= $slug === 'catalogue' ? '' : $slug ?>"<?= $current_page === $slug ? ' aria-current="page"' : '' ?>><?= $label ?></a>
             </li>
