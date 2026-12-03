@@ -393,14 +393,17 @@ foreach ($collections as $key => $c) {
         $collections[$key]['members'] = $c['members'];
     }
     $collections[$key]['edition_members'] = $c['edition_members'];
-    // The byline, date and category are the first part's
+    // The byline and date are the first part's; the category is the one most of its parts have (a collection of
+    // letters whose first part is its folder cover is still letters)
     $first = $metadata[$c['members'][0]];
+    $part_categories = array_count_values(array_map(fn($slug) => $metadata[$slug]['category'], $c['members']));
+    arsort($part_categories);
     $collections[$key] += [
         'pub'       => $first['pub'],
         'author'    => $c['main_author'] ?: $first['author'],
         'date'      => $first['date'],
         'sort_date' => $first['sort_date'],
-        'category'  => $first['category'],
+        'category'  => array_key_first($part_categories),
     ];
 }
 
