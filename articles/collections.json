@@ -119,5 +119,18 @@
         "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026. Each letter gives the photographs it was transcribed from.",
         "copyright": "The letters were written in 1887, and their writers all died more than 70 years ago, so they are in the public domain.",
         "method": "The letters are listed by date. The folder keeps them roughly in the order of the Maatschappij's register (\"Ent.\" numbers), with the Huygens papers in a sub-folder. Where a letter gives no full date, the registration date or the date of the letter it answers is used, and noted."
+    },
+    "hmw-444-165": {
+        "id": "ber9z",
+        "source_url": "",
+        "title": "The Hollandsche Maatschappij's letters of 1885",
+        "subtitle": "Letters and minutes from the archive of the Hollandsche Maatschappij der Wetenschappen, 1884–1887",
+        "short_title": "HMW 165",
+        "order": "date",
+        "summary": "Letters from the year J. Bosscha became Secretary of the Hollandsche Maatschappij der Wetenschappen and the Directors took on the edition of Christiaan Huygens's works: Enschedé's printing quotation and the plans for printing the list of Huygens's correspondence, Van 't Hoff's proofs for the Archives néerlandaises, prize questions, requests to borrow from the library, and the exchange of the Archives with Lund, San Francisco and Córdoba. With them, a group of letters of 1886–87 photographed at the front of the same box.",
+        "source": "Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165 (correspondence of the Secretary, J. Bosscha).",
+        "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026. Each letter gives the photographs it was transcribed from.",
+        "copyright": "The letters were written between 1884 and 1887, and their writers all died more than 70 years ago, so they are in the public domain.",
+        "method": "The letters are listed by date. The folder keeps them roughly in the order of the Maatschappij's register (\"Exh.\" numbers), with the Huygens papers in a sub-folder. The letters of 1886–87 were photographed before the \"1885 Buitenland\" cover and may belong to inventory number 167; this is still to be checked. Where a letter gives no full date, the registration date or the date of the letter it answers is used, and noted."
     }
 }
