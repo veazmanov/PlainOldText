@@ -7,11 +7,13 @@ set -e
 echo "Building articles..."
 ./scripts/build-articles.sh
 
+echo "Checking articles..."
+php scripts/check.php
+
 echo "Deploying files to production..."
 deploy html oldnews
 deploy oldnews-articles-only oldnews-articles-only
 
-# Scans are uploaded separately; run scripts/sync_scans.php afterwards.
-# deploy img oldnews-photos
+# Scans are uploaded separately with ./scripts/deploy-scans.sh.
 
 echo "Done! Visit https://sources.vjbe.net"

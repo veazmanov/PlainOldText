@@ -3,7 +3,7 @@
     "title": "The death of Pieter Harting",
     "publication": "Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165",
     "collection": "hmw-444-165",
-    "category": "other",
+    "category": "document",
     "author": "the widow of P. Harting, née Goetzee",
     "recipient": "the Hollandsche Maatschappij",
     "to": [
@@ -13,6 +13,7 @@
     "year": "1885",
     "month": "12",
     "day": "03",
+    "date_written": "3 December 1885",
     "date_sort": "1885-12-03",
     "page": "photo 1",
     "scans": [

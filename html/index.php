@@ -345,7 +345,7 @@ function render_collection($key)
     foreach ($by_edition ? $c['edition_members'] : $c['members'] as $slug) {
         $part = $metadata[$slug];
         $items .= '<li><p class="contents-entry"><a href="/stable/' . h($part['id']) . '">' . h($part['title']) . '</a>'
-            . (!$c['short_title'] && $part['page'] ? ' <span class="contents-page sans">pp.&nbsp;' . h($part['page']) . '</span>' : '')
+            . (!$c['short_title'] && $part['page'] ? ' <span class="contents-page sans">' . page_reference($part['page']) . '</span>' : '')
             . '</p>'
             . ($c['short_title'] ? contents_reference($c, $part) : '')
             . ($part['summary'] ? '<p class="contents-summary">' . inline_markdown($part['summary']) . summary_note() . '</p>' : '') . '</li>';
@@ -387,13 +387,24 @@ function contents_reference($c, $part)
     // The short names of its people (people.json), or else the last word of its author and recipient
     $from = $part['from'] ? people_names($part['from'], 'short', false) : ($part['author'] ? h($surname($part['author'])) : '');
     $to = $part['to'] ? people_names($part['to'], 'short', false) : ($part['recipient'] ? h($surname($part['recipient'])) : '');
-    $page = $part['page'] ? $c['short_title'] . ', ' . (preg_match('/[–,-]/u', $part['page']) ? 'pp.' : 'p.') . '&nbsp;' . h($part['page']) : '';
+    $page = $part['page'] ? $c['short_title'] . ', ' . page_reference($part['page']) : '';
     return '<p class="contents-reference sans">'
         . implode(' &middot; ', array_filter([
             $from !== '' && $to !== '' ? $from . ' &rarr; ' . $to : '',
             $page,
         ]))
         . '</p>';
+}
+
+// An article's "page" as it is shown (HTML): page numbers get "p." or "pp." ("p.&nbsp;97", "pp.&nbsp;3–4"); anything
+// else, such as the photographs or scans of archive material ("photos 1–2", "scans 84–85"), is shown as it is
+function page_reference($page)
+{
+    $page = trim((string) $page);
+    if (!preg_match('/^[\[\]\dIVXLCDMivxlcdm.,–\-\s]+$/u', $page)) {
+        return h($page);
+    }
+    return (preg_match('/[–,-]/u', $page) ? 'pp.' : 'p.') . '&nbsp;' . h($page);
 }
 
 // "Part of <collection>" under an article's dateline, and links to the previous and next parts after its text.
@@ -533,7 +544,7 @@ function render_article($uri, $scans_open = false)
         'title'        => $article_title_html,
         'dateline'     => dateline([
             '<span class="dateline-pub">' . h($meta['pub']) . '</span>',
-            '<span>' . h($meta['date']) . ($meta['page'] ? ', p.&nbsp;' . h($meta['page']) : '') . '</span>',
+            '<span>' . h($meta['date']) . ($meta['page'] ? ', ' . page_reference($meta['page']) : '') . '</span>',
         ]),
         'context'      => ($collection
             ? '<p class="collection-line sans">Part of <a href="/stable/' . h($collection['id']) . '"><em>' . h($collection['title']) . '</em></a></p>'

@@ -3,7 +3,7 @@
     "title": "The death of Gustav Kirchhoff",
     "publication": "Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165",
     "collection": "hmw-444-165",
-    "category": "other",
+    "category": "document",
     "author": "the family of Gustav Kirchhoff (\"Die Hinterbliebenen\")",
     "recipient": "the Hollandsche Maatschappij",
     "to": [
@@ -13,6 +13,7 @@
     "year": "1887",
     "month": "10",
     "day": "17",
+    "date_written": "17. October 1887",
     "date_sort": "1887-10-17",
     "page": "photo 1",
     "scans": [

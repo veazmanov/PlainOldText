@@ -3,7 +3,7 @@
     "title": "The death of L.-G. de Koninck",
     "publication": "Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165",
     "collection": "hmw-444-165",
-    "category": "other",
+    "category": "document",
     "author": "the family of L.-G. de Koninck",
     "recipient": "the Société hollandaise des sciences",
     "to": [
@@ -13,6 +13,7 @@
     "year": "1887",
     "month": "07",
     "day": "15",
+    "date_written": "15 Juillet 1887",
     "date_sort": "1887-07-15",
     "page": "photo 1",
     "scans": [

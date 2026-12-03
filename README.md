@@ -31,7 +31,7 @@ A source in another language can have an English translation as `translation.md`
 
 - `id` — a permanent 5-character id. The article's canonical URL is `/stable/<id>`, with `/stable/<id>/scans` (scans open) and `/stable/<id>/markdown` (the plain-text source). Old `/<slug>` and `/photocopy/<slug>` URLs redirect there. Never edit an `id`, and never reuse one, even for a deleted article.
 - `title`, `summary`, `source_url` (the digitised original), `page`.
-- `category` — `newspaper`, `letter`, `book-chapter` or `journal`.
+- `category` — `newspaper`, `letter`, `book-chapter`, `journal` or `document` (anything else: an agenda, a printed notice, a folder cover).
 - `newspaper`, or `publication` for books and other sources.
 - `year`, `month`, `day` — a full date, or just `year` (e.g. for a book).
 - `scans` — page images on oldnews-photos.vjbe.net, written by `sync_scans.php`; or `scans_pdf`, the URL of a single PDF.
@@ -83,4 +83,6 @@ Images are hosted elsewhere, e.g. on drive.vjbe.net, and linked as usual: `![Cap
 - `./scripts/build-articles.sh` converts the markdown to HTML with pandoc into `oldnews-articles-only/` (gitignored), which the site reads. It ends by writing `index.json` there (`scripts/build-index.php`): every article's `data.json`, its editions and its catalogue excerpt and word count, with the collections, tags and dates added, so that a request reads one file rather than every article's. Without it the site scans the folders, as before. Rebuild after changing an article. Only changed files are rebuilt, and built files whose source is gone are removed; `--force` rebuilds everything (e.g. after upgrading pandoc).
 - To show an article you have just edited as "Last edited" above the catalogue, set `$last_edited` in `html/data.php` to its `id` (or `null` for none). "Newly added" picks itself: the article or collection added last, going by the commit that added each `data.json` (or, before it is committed, its modification time), which `build-articles.sh` records in `oldnews-articles-only/added.json`. A collection counts as added when its newest part was. To show something else, set `$newly_added` to its `id` (or `false` for none).
 - The site is always running at <http://lib.localhost/>, served by Caddy (`/opt/homebrew/etc/Caddyfile`) through Homebrew's php-fpm; `./dev` opens it.
-- `./deploy` builds the articles and uploads the site and the built articles. It relies on a separate `deploy` command on your `PATH`; scans are uploaded separately.
+- `php scripts/check.php` checks the articles: ids, categories, collections, tags, people, dates, that each scan is in `~/Nextcloud/oldnews-photos` (or `$SCANS_DIR`), Markdown tables run together onto one line, and the editor's notes and translations. Errors exit 1; warnings are only printed.
+- `./scripts/deploy-scans.sh` uploads `~/Nextcloud/oldnews-photos` to oldnews-photos.vjbe.net (new and changed files only; nothing is removed).
+- `./deploy` builds the articles, checks them (stopping on an error) and uploads the site and the built articles. It relies on a separate `deploy` command on your `PATH`; scans are uploaded separately, with `deploy-scans.sh`.

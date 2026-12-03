@@ -133,6 +133,7 @@ $categories = [
     'letter'       => 'Letters',
     'book-chapter' => 'Book chapters',
     'journal'      => 'Journals',
+    'document'     => 'Documents',
 ];
 
 // The built editions of an article, default first: [id => ['label', 'html', 'md']].

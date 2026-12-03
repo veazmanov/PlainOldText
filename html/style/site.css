@@ -2128,3 +2128,26 @@ body:where(.page-article).show-translation .parallel-translation .editor-note::b
 body:where(.page-article).show-translation .parallel-translation .figure-pair > p:first-child {
     display: none;
 }
+
+/* ---- The footer: a GitHub mark linking to the repository (partials/footer.php) ---- */
+footer.site-footer {
+    margin: 3rem 0 2rem;
+    text-align: center;
+}
+
+footer.site-footer a,
+footer.site-footer a:link,
+footer.site-footer a:visited {
+    color: var(--tufte-muted);
+    background: none;
+    text-decoration: none;
+    text-shadow: none;
+}
+
+footer.site-footer a:hover {
+    color: var(--tufte-ink);
+}
+
+footer.site-footer svg {
+    vertical-align: middle;
+}

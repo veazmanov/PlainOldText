@@ -3,7 +3,7 @@
     "title": "The death of Bernhard Studer",
     "publication": "Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165",
     "collection": "hmw-444-165",
-    "category": "other",
+    "category": "document",
     "author": "the family of Bernhard Studer (G. Studer and others)",
     "recipient": "Société hollandaise des sciences",
     "to": [
@@ -13,6 +13,7 @@
     "year": "1887",
     "month": "05",
     "day": "02",
+    "date_written": "2 Mai 1887",
     "date_sort": "1887-05-02",
     "page": "photos 1–2",
     "scans": [

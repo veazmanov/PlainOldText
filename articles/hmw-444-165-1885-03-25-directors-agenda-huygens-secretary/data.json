@@ -6,7 +6,7 @@
     "tags": [
         "oeuvres-completes"
     ],
-    "category": "other",
+    "category": "document",
     "author": "G. F. van Tets, President, and D. [Bierens] de Haan, acting Secretary, Hollandsche Maatschappij",
     "recipient": "the Directors of the Hollandsche Maatschappij",
     "from": [
@@ -20,6 +20,7 @@
     "year": "1885",
     "month": "03",
     "day": "25",
+    "date_written": "25 Maart 1885",
     "date_sort": "1885-03-25",
     "page": "photos 1–2",
     "scans": [
