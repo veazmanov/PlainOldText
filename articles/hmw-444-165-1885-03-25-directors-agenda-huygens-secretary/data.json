@@ -9,6 +9,13 @@
     "category": "other",
     "author": "G. F. van Tets, President, and D. [Bierens] de Haan, acting Secretary, Hollandsche Maatschappij",
     "recipient": "the Directors of the Hollandsche Maatschappij",
+    "from": [
+        "van-tets",
+        "bierens-de-haan"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "03",

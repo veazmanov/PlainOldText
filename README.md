@@ -41,6 +41,7 @@ A source in another language can have an English translation as `translation.md`
 - Optional: `source` — where the text comes from (the manuscript, where it was first printed), and `transcribed_from` — the copy transcribed, e.g. "the page images of the 1927 printing." Both are shown at the top of the editorial note, before the `::: {.editorial-note}` block of the `.md`, which then needs only the transcription's conventions. Markdown *italics* and links allowed.
 - Optional: `collection` — the key of the collection the article is a part of (see Collections).
 - Optional: `tags` — a list of tag keys (see Tags), e.g. `["oeuvres-completes"]`.
+- Optional: `from` and `to` — who wrote the text and who it was addressed to, as lists of keys in `articles/people.json` (see People), e.g. `"from": ["bosscha"], "to": ["treub"]`. `author` and `recipient` stay as the text gives them ("J. Bosscha (draft)"), for the dateline and the citation.
 - Optional: `notes` — editor's notes, shown as lettered sidenotes (a, b, c…) beside the text. Each has `edition` (the `.md` file name without extension), `type` (`explanatory`, `sic` for a misprint kept in the text, or `query` for a likely transcription error), `on` (the exact phrase the note follows, which must occur once in the text as a reader sees it) and `note` (Markdown *italics* and `[links](https://…)` allowed). `php scripts/check-notes.php` checks every anchor.
 - Optional: `references` — the works the editor's notes cite, e.g. "(Eisenstein, 1980, p. 691)", as a list of Chicago-style bibliography entries (Markdown *italics* and links allowed), shown under the text as References.
 
@@ -51,6 +52,10 @@ A work in several parts, such as the chapters of a book, is a collection: each p
 ## Tags
 
 A tag follows a thread that runs across collections, such as the making of the Huygens edition, through letters in several archives. An article names its tags in `"tags"` in its `data.json`; a collection's `"tags"` in `collections.json` apply to every part. `articles/tags.json` gives each tag key a `title` and a `summary`. `/tags` lists the tags and `/tags/<key>` a tag's articles in date order (a letter's `date_sort`, otherwise its date), with the collection each comes from; an article shows its tags under its dateline (`html/tags.php`). A tag missing from `tags.json` still works, titled from its key, and is logged.
+
+## People
+
+`articles/people.json` lists the people and organisations who wrote and received the texts, each under a key (`"bosscha"`), with a `name` ("J. Bosscha", as the texts give it), a `short` name for "Bosscha → Treub", a `kind` (`person` or `organisation`) and optionally a `description` and a `wikidata` id (shown as a link). Articles name them in `from` and `to`. Each has a page at `/people/<key>` with what they wrote and what was addressed to them, in date order across collections, and `/people` lists them all (`html/people.php`). An article shows "From J. Bosscha to M. Treub" (or "By David Hume") under its dateline; a collection's contents use the short names; the catalogue's author filter uses the names. A letter to an office ("the Secretary of the Société hollandaise") goes to the organisation, not to whoever held it.
 
 ## Commentary
 

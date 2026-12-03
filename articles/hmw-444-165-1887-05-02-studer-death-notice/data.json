@@ -6,6 +6,9 @@
     "category": "other",
     "author": "the family of Bernhard Studer (G. Studer and others)",
     "recipient": "Société hollandaise des sciences",
+    "to": [
+        "hmw"
+    ],
     "place": "Bern",
     "year": "1887",
     "month": "05",

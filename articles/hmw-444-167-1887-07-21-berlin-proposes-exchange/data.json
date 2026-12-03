@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "J. Hirschberg and J. Gad",
     "recipient": "the Secretary of the Société hollandaise des sciences",
+    "from": [
+        "hirschberg",
+        "gad"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Berlin",
     "year": "1887",
     "month": "07",

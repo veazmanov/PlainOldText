@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "E. N. Rahusen [?]",
     "recipient": "Directors of the Hollandsche Maatschappij",
+    "from": [
+        "rahusen"
+    ],
+    "to": [
+        "hmw"
+    ],
     "year": "1887",
     "month": "05",
     "day": "09",

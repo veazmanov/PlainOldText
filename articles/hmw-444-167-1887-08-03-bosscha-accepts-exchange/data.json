@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha",
     "recipient": "J. Gad",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "gad"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "08",

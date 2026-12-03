@@ -11,6 +11,12 @@
     "day": "9",
     "page": "107",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "9 August 1622",
     "date_sort": "1622-08-09",
     "date_note": "Taken as new style, which Danzig had adopted by then.",

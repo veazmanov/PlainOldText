@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "C. B. Spruyt",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "spruyt"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "01",

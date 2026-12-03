@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Provinciaal Genootschap van Kunsten en Wetenschappen in Noord-Brabant (van Meeuwen, president)",
     "recipient": "Bestuur van de Hollandsche Maatschappij",
+    "from": [
+        "noord-brabant-genootschap"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "'s-Hertogenbosch",
     "year": "1887",
     "month": "03",

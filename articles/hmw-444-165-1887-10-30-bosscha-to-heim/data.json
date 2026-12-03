@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, Secretary of the Hollandsche Maatschappij (draft)",
     "recipient": "Prof. Dr. A. Heim, President of the committee for the Heer monument, Zürich",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "heim"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "10",

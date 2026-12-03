@@ -1317,8 +1317,9 @@ body:where(.page-article) > article {
     color: var(--tufte-muted);
 }
 
-/* An article's tags under its dateline (tag_line() in tags.php), after "Part of" when there is one */
-:where(.page-article) p.tag-line {
+/* An article's writer and addressee and its tags under its dateline (people_line() in people.php, tag_line() in
+   tags.php), after "Part of" when there is one */
+:where(.page-article) :is(p.tag-line, p.people-line) {
     max-width: 500px;
     margin: -0.75rem 0 1.25rem;
     text-align: center;

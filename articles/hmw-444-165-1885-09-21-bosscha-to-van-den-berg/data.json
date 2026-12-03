@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "J. C. van den Berg, teacher at the Gymnasium, Gorinchem",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "van-den-berg-jc"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "09",

@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "C. H. D. Buys Ballot and C. A. J. A. Oudemans, for the Afdeeling Natuurkunde",
     "recipient": "Directors of the Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "buys-ballot",
+        "oudemans-caja"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Amsterdam",
     "year": "1886",
     "month": "09",

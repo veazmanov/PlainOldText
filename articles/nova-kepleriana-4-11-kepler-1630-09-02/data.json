@@ -11,6 +11,12 @@
     "day": "2",
     "page": "78–79",
     "recipient": "Philipp Müller",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "2 September 1630",
     "date_sort": "1630-09-02",
     "date_note": "Taken as new style, which Lauban, in Upper Lusatia, had adopted by then.",

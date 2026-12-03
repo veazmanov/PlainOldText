@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Hering [?]",
     "recipient": "Société hollandaise des sciences",
+    "from": [
+        "hering"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Frankfurt (Oder) [?]",
     "year": "1887",
     "month": "11",

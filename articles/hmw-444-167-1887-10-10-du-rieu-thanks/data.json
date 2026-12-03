@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "W. N. du Rieu",
     "recipient": "J. Bosscha",
+    "from": [
+        "du-rieu"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Leiden",
     "year": "1887",
     "month": "10",

@@ -11,6 +11,12 @@
     "day": "15",
     "page": "27–29",
     "recipient": "Johann Seussius",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "seussius"
+    ],
     "date_written": "15 July 1622",
     "date_sort": "1622-07-15",
     "date_note": "Taken as new style, which Linz, in Upper Austria, had adopted by then.",

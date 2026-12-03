@@ -240,6 +240,10 @@ foreach ($sources['articles'] as $article) {
         'collection' => $json_data['collection'] ?? null,
         // A letter's addressee, shown with its writer on its collection's contents ("Bartsch → Müller")
         'recipient'  => $json_data['recipient'] ?? null,
+        // Who wrote it and who it was addressed to, as keys of articles/people.json (see people.php); "author" and
+        // "recipient" stay as the text gives them, for the dateline and citation
+        'from'       => array_values(array_filter(array_map('strval', (array) ($json_data['from'] ?? [])))),
+        'to'         => array_values(array_filter(array_map('strval', (array) ($json_data['to'] ?? [])))),
         // The date as the letter gives it ("17/27 October 1629"), its new-style date as an ISO date, or just a
         // month or year ("1628"), which orders a collection by date, and how that date was arrived at
         'date_written' => $json_data['date_written'] ?? null,
@@ -328,6 +332,15 @@ foreach ($metadata as $slug => $meta) {
     $metadata[$slug]['tags'] = array_values(array_unique(array_merge($collections[$key]['tags'], $meta['tags'])));
 }
 
+// For listing texts by date across collections (tags, people): a letter's date_sort, otherwise the article's date,
+// as a string that sorts; undated last
+function text_date($slug)
+{
+    global $metadata;
+    $m = $metadata[$slug];
+    return $m['date_sort'] ?: ($m['sort_date'] !== '0000-00-00' ? $m['sort_date'] : '9999');
+}
+
 // Tags: threads that run across collections and single articles, such as the making of an edition. An article names
 // them in "tags" in its data.json, a collection in collections.json for all its parts; articles/tags.json gives each
 // tag a title and summary. Each tag lists its articles at /tags/<key>, in date order (tags.php). Keyed by tag key.
@@ -342,12 +355,7 @@ foreach ($tags as $key => $tag) {
     if (!isset($tags_data[$key])) {
         error_log("Plain Old Text: tag '$key' is not in tags.json");
     }
-    // By date: a letter's date_sort, otherwise the article's date; undated last
-    $when = function ($slug) use ($metadata) {
-        $m = $metadata[$slug];
-        return $m['date_sort'] ?: ($m['sort_date'] !== '0000-00-00' ? $m['sort_date'] : '9999');
-    };
-    usort($tag['members'], fn($a, $b) => [$when($a), $metadata[$a]['title']] <=> [$when($b), $metadata[$b]['title']]);
+    usort($tag['members'], fn($a, $b) => [text_date($a), $metadata[$a]['title']] <=> [text_date($b), $metadata[$b]['title']]);
     $tags[$key] = [
         'key'     => $key,
         'title'   => $tags_data[$key]['title'] ?? ucfirst(str_replace('-', ' ', $key)),
@@ -356,6 +364,40 @@ foreach ($tags as $key => $tag) {
     ];
 }
 uasort($tags, fn($a, $b) => strcasecmp($a['title'], $b['title']));
+
+// People and organisations: who wrote the texts and who received them. articles/people.json gives each a key, a
+// "name", a "short" name (for "Bosscha → Treub"), a "kind" (person or organisation) and optionally a "description"
+// and a "wikidata" id; an article names them by key in "from" and "to". Each has a page at /people/<key> listing what
+// they wrote and received, in date order (people.php). Keyed by key, with 'from' and 'to' lists of slugs.
+$people = [];
+foreach ($sources['people'] ?? [] as $key => $p) {
+    $people[$key] = [
+        'key'         => (string) $key,
+        'name'        => $p['name'] ?? $key,
+        'short'       => $p['short'] ?? ($p['name'] ?? $key),
+        'kind'        => $p['kind'] ?? 'person',
+        'description' => $p['description'] ?? '',
+        'wikidata'    => $p['wikidata'] ?? '',
+        'from'        => [],
+        'to'          => [],
+    ];
+}
+foreach ($metadata as $slug => $meta) {
+    foreach (['from', 'to'] as $role) {
+        foreach ($meta[$role] as $key) {
+            if (!isset($people[$key])) {
+                error_log("Plain Old Text: article '$slug' names '$key' in \"$role\", who is not in people.json");
+                continue;
+            }
+            $people[$key][$role][] = $slug;
+        }
+    }
+}
+foreach ($people as $key => $p) {
+    foreach (['from', 'to'] as $role) {
+        usort($people[$key][$role], fn($a, $b) => [text_date($a), $metadata[$a]['title']] <=> [text_date($b), $metadata[$b]['title']]);
+    }
+}
 
 foreach ($collections as $key => $c) {
     if (!$c['members']) {

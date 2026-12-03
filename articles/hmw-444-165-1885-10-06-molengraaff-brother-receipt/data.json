@@ -6,6 +6,9 @@
     "category": "letter",
     "author": "a brother of G. A. F. Molengraaff (signed \"Molengraaff\")",
     "recipient": "J. Bosscha [?] (\"WelEdel Geb. Heer\")",
+    "to": [
+        "bosscha"
+    ],
     "place": "Utrecht",
     "year": "1885",
     "month": "10",

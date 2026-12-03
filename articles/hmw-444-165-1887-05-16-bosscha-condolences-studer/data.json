@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, Secretary of the Société hollandaise des sciences (draft)",
     "recipient": "Prof. G. Studer, Bern",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "studer-g"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "05",

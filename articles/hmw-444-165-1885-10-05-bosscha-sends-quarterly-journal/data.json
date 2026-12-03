@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "G. A. F. Molengraaff, Utrecht",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "molengraaff"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "10",

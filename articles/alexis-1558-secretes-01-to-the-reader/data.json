@@ -5,6 +5,9 @@
     "collection": "alexis-1558-secretes",
     "category": "book-chapter",
     "author": "Alexis of Piemont",
+    "from": [
+        "alexis"
+    ],
     "full_title": "The Secretes of the Reuerende Maister Alexis of Piemount",
     "translator": "William Ward",
     "place": "London",

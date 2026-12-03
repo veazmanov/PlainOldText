@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "G. A. F. Molengraaff",
     "recipient": "J. Bosscha (\"Hooggeleerde Heer\")",
+    "from": [
+        "molengraaff"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Utrecht",
     "year": "1885",
     "month": "10",

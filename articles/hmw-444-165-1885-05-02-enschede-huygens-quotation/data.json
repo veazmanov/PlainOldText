@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "Joh. Enschedé en Zonen, printers, Haarlem",
     "recipient": "the Bestuur of the Hollandsche Maatschappij",
+    "from": [
+        "enschede"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "05",

@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Société Ouralienne d'Amateurs des Sciences Naturelles, Comité de l'Exposition, Ekaterinburg",
     "recipient": "Société Hollandaise des Sciences, Haarlem",
+    "from": [
+        "ural-society"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Ekaterinburg",
     "year": "1886",
     "month": "10",

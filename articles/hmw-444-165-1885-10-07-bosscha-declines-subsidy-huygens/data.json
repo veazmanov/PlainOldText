@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "A. A. van Bemmelen, President of the Nederlandsche Dierkundige Vereeniging, Rotterdam",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "van-bemmelen"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "10",

@@ -10,6 +10,12 @@
     "month": "8",
     "page": "108",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "August 1623",
     "date_sort": "1623-08",
     "date_note": "The month only; sorted at its start.",

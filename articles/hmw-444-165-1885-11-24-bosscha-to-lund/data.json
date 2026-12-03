@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "Dr. Tegnér, Director of the University Library, Lund",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "tegner"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "11",

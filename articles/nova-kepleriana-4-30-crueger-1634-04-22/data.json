@@ -11,6 +11,12 @@
     "day": "22",
     "page": "111",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "12/22 April 1634",
     "date_sort": "1634-04-22",
     "source_url": "https://publikationen.badw.de/de/003071295",

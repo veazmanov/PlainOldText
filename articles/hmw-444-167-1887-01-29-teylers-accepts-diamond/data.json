@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Zocher, for the Directors of Teylers Stichting",
     "recipient": "Directors of the Hollandsche Maatschappij",
+    "from": [
+        "zocher"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "01",

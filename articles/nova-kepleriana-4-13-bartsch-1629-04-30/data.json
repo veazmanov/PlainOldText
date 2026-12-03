@@ -11,6 +11,12 @@
     "day": "30",
     "page": "97",
     "recipient": "Philipp Müller",
+    "from": [
+        "bartsch"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "30 April 1629",
     "date_sort": "1629-04-30",
     "date_note": "A single date, from a place not given; taken as written. Either style puts it in the same place in the order. Bartsch was then probably at Strasbourg, which kept the old style; that would make it 10 May.",

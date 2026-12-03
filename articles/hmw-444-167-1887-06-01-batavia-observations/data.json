@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Ministerie van Waterstaat, Handel en Nijverheid (de Bosch Kemper [?])",
     "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "min-waterstaat"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "'s-Gravenhage",
     "year": "1887",
     "month": "06",

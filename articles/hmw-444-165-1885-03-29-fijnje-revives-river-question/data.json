@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "H. F. Fijnje [?] (signed on the next photo)",
     "recipient": "the acting Secretary of the Hollandsche Maatschappij, Haarlem",
+    "from": [
+        "fijnje"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Nijmegen",
     "year": "1885",
     "month": "03",

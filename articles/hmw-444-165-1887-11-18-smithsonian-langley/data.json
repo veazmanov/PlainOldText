@@ -6,6 +6,12 @@
     "category": "other",
     "author": "Smithsonian Institution (M. R. Waite, Chancellor)",
     "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "waite"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Washington, D.C.",
     "year": "1887",
     "month": "11",

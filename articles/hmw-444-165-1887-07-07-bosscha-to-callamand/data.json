@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "Callamand, librarian of the Faculties, Grenoble",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "callamand"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "07",

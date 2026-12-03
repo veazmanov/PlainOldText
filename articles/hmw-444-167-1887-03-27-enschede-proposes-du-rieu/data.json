@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "A. J. Enschedé [?]",
     "recipient": "the President of the Hollandsche Maatschappij",
+    "from": [
+        "enschede-aj"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "03",

@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "Prof. D. Bierens de Haan, Leiden",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "bierens-de-haan"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "10",

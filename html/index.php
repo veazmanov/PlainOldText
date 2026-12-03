@@ -7,6 +7,7 @@ require_once('notes.php');
 require_once('search.php');
 require_once('commentary.php');
 require_once('tags.php');
+require_once('people.php');
 
 $request_uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
@@ -58,6 +59,21 @@ if (preg_match('#^tags/([a-z0-9-]+)$#', $clean_uri, $m)) {
         exit;
     }
     render_tag($m[1]);
+    exit;
+}
+
+// 2d. People and organisations: who wrote and received the texts (people.php)
+if ($clean_uri === "people") {
+    render_people_list();
+    exit;
+}
+if (preg_match('#^people/([a-z0-9-]+)$#', $clean_uri, $m)) {
+    if (!isset($people[$m[1]])) {
+        http_response_code(404);
+        render_404();
+        exit;
+    }
+    render_person($m[1]);
     exit;
 }
 
@@ -166,7 +182,7 @@ function render_markdown($slug)
 // The catalogue cards: one per article, except that the parts of a collection share one card.
 function get_compiled_links()
 {
-    global $metadata, $collections;
+    global $metadata, $collections, $people;
     $links = [];
     $parts = [];
 
@@ -178,8 +194,11 @@ function get_compiled_links()
             'card_scan' => card_scan_url($uri),
             'excerpt' => $article['excerpt'],
             'words' => $article['words'],
-            // For the author filter; a newspaper piece (or anything else unsigned) is anonymous
-            'authors' => [$meta['author'] ?: 'Anonymous'],
+            // For the author filter: the people it is from (people.json), or else its author as the text gives it; a
+            // newspaper piece (or anything else unsigned) is anonymous
+            'authors' => $meta['from']
+                ? array_map(fn($key) => $people[$key]['name'] ?? $key, $meta['from'])
+                : [$meta['author'] ?: 'Anonymous'],
         ];
         if ($meta['collection'] !== null) {
             $parts[$meta['collection']][] = $link;
@@ -196,7 +215,7 @@ function get_compiled_links()
             // Its author (unless only its editor) and its parts' authors, so letters by several hands show under each
             'authors' => array_values(array_unique(array_merge(
                 $c['author'] && empty($c['author_is_editor']) ? [$c['author']] : [],
-                array_map(fn($part) => $part['author'] ?: 'Anonymous', $parts[$key])
+                array_merge(...array_column($parts[$key], 'authors'))
             ))),
             'parts' => count($parts[$key]),
             'card_scan' => null,
@@ -365,10 +384,13 @@ function date_checks($c)
 function contents_reference($c, $part)
 {
     $surname = fn($name) => preg_replace('/^.*\s/', '', trim($name));
+    // The short names of its people (people.json), or else the last word of its author and recipient
+    $from = $part['from'] ? people_names($part['from'], 'short', false) : ($part['author'] ? h($surname($part['author'])) : '');
+    $to = $part['to'] ? people_names($part['to'], 'short', false) : ($part['recipient'] ? h($surname($part['recipient'])) : '');
     $page = $part['page'] ? $c['short_title'] . ', ' . (preg_match('/[–,-]/u', $part['page']) ? 'pp.' : 'p.') . '&nbsp;' . h($part['page']) : '';
     return '<p class="contents-reference sans">'
         . implode(' &middot; ', array_filter([
-            $part['recipient'] && $part['author'] ? h($surname($part['author'])) . ' &rarr; ' . h($surname($part['recipient'])) : '',
+            $from !== '' && $to !== '' ? $from . ' &rarr; ' . $to : '',
             $page,
         ]))
         . '</p>';
@@ -515,7 +537,7 @@ function render_article($uri, $scans_open = false)
         ]),
         'context'      => ($collection
             ? '<p class="collection-line sans">Part of <a href="/stable/' . h($collection['id']) . '"><em>' . h($collection['title']) . '</em></a></p>'
-            : '') . tag_line($meta['tags']) ?: null,
+            : '') . people_line($meta) . tag_line($meta['tags']) ?: null,
         'summary'      => $meta['summary'],
         'source_note'  => gemini_links($source_note),
         'citation'     => chicago_citation($meta, $site_url . $slug_url . $edition_query),

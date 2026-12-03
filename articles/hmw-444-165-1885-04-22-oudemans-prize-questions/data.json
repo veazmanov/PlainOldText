@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "C. A. J. A. Oudemans [?] (signature read tentatively)",
     "recipient": "the Secretary of the Hollandsche Maatschappij (\"Hooggeachte Heer\")",
+    "from": [
+        "oudemans-caja"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Amsterdam",
     "year": "1885",
     "month": "04",

@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "M. Treub",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "treub"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",

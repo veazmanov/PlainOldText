@@ -11,6 +11,12 @@
     "day": "8",
     "page": "97",
     "recipient": "Philipp Müller",
+    "from": [
+        "bartsch"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "29 July/8 August 1629",
     "date_sort": "1629-08-08",
     "source_url": "https://publikationen.badw.de/de/003071295",

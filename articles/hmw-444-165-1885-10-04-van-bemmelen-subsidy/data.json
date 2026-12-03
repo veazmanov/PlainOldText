@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "A. A. van Bemmelen, Nederlandsche Dierkundige Vereeniging",
     "recipient": "J. Bosscha (\"Amice\")",
+    "from": [
+        "van-bemmelen"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Rotterdam",
     "year": "1885",
     "month": "10",

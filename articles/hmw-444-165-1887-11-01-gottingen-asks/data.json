@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Hermann Sauppe, beständiger Secretär, Königliche Gesellschaft der Wissenschaften zu Göttingen",
     "recipient": "Hollandsche Maatschappij der Wetenschappen, Haarlem",
+    "from": [
+        "sauppe"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Göttingen",
     "year": "1887",
     "month": "11",

@@ -6,6 +6,9 @@
     "category": "other",
     "author": "the widow of P. Harting, née Goetzee",
     "recipient": "the Hollandsche Maatschappij",
+    "to": [
+        "hmw"
+    ],
     "place": "Amersfoort",
     "year": "1885",
     "month": "12",

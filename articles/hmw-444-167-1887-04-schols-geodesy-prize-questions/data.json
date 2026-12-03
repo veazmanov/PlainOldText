@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Ch. M. Schols",
     "recipient": "J. Bosscha",
+    "from": [
+        "schols"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Delft",
     "year": "1887",
     "month": "04",

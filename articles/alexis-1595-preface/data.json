@@ -4,6 +4,9 @@
     "publication": "The Secrets of Alexis",
     "category": "book-chapter",
     "author": "Alexis of Piemont",
+    "from": [
+        "alexis"
+    ],
     "full_title": "The Secrets of the Reuerend Maister Alexis of Piemont",
     "translator": "William Ward",
     "place": "London",

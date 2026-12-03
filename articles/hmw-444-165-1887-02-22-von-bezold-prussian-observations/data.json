@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Dr. von Bezold, Director, Königlich Preussisches Meteorologisches Institut, Berlin",
     "recipient": "Société des sciences, Haarlem",
+    "from": [
+        "von-bezold"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Berlin",
     "year": "1887",
     "month": "02",

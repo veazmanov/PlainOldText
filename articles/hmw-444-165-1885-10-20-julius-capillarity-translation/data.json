@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "V. A. Julius",
     "recipient": "J. Bosscha (\"Hooggeleerde Heer\")",
+    "from": [
+        "julius"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Breda",
     "year": "1885",
     "month": "10",

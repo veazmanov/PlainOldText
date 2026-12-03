@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "M. Treub",
     "recipient": "J. Bosscha",
+    "from": [
+        "treub"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Voorschoten",
     "year": "1887",
     "month": "06",

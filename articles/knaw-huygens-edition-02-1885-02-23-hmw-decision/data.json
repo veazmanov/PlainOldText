@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "G. F. van Tets and D. de Haan [?], for the Directors of the Hollandsche Maatschappij der Wetenschappen",
     "recipient": "Huygens-Commissie, Leiden",
+    "from": [
+        "van-tets",
+        "bierens-de-haan"
+    ],
+    "to": [
+        "huygens-commissie"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "02",

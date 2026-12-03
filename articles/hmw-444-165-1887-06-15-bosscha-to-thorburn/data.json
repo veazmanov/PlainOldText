@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "J. Thorburn, Librarian of the Geological and Natural History Survey of Canada",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "thorburn"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",

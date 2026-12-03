@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Physiologische Gesellschaft zu Berlin",
     "recipient": "J. Bosscha [?]",
+    "from": [
+        "physiologische-gesellschaft"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Berlin",
     "year": "1887",
     "month": "09",

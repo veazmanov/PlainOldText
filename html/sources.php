@@ -8,7 +8,7 @@
 // [
 //   'articles'    => [['slug', 'data' (its data.json), 'editions' => [name => has .md], 'translation' => bool,
 //                      'excerpt', 'words'], …] in folder order,
-//   'collections' => collections.json, 'tags' => tags.json, 'added' => added.json,
+//   'collections' => collections.json, 'tags' => tags.json, 'people' => people.json, 'added' => added.json,
 // ]
 // Articles are a list, not keyed by slug, because PHP turns a numeric key such as "1846" into an integer.
 function load_sources($base)
@@ -54,6 +54,7 @@ function scan_sources($base)
         'articles'    => $articles,
         'collections' => $read_json("$base/collections.json"),
         'tags'        => $read_json("$base/tags.json"),
+        'people'      => $read_json("$base/people.json"),
         'added'       => $read_json("$base/added.json"),
     ];
 }

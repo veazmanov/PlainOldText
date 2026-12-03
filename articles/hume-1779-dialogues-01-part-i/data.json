@@ -5,6 +5,9 @@
     "collection": "hume-1779-dialogues",
     "category": "book-chapter",
     "author": "David Hume",
+    "from": [
+        "hume"
+    ],
     "full_title": "Dialogues Concerning Natural Religion",
     "place": "London",
     "year": "1779",

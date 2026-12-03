@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "C. J. Matthes [?] and J. Bosscha, for the Directors of the Hollandsche Maatschappij der Wetenschappen",
     "recipient": "Afdeeling Natuurkunde, KNAW",
+    "from": [
+        "matthes",
+        "bosscha"
+    ],
+    "to": [
+        "knaw"
+    ],
     "place": "Haarlem",
     "year": "1886",
     "month": "04",

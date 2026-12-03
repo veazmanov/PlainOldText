@@ -11,6 +11,12 @@
     "day": "23",
     "page": "67–70",
     "recipient": "Philipp Müller",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "13/23 November 1629",
     "date_sort": "1629-11-23",
     "source_url": "https://publikationen.badw.de/de/003071295",

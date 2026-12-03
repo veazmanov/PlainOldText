@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Dr. \"Selljager\" [?] (signature hard to read)",
     "recipient": "Prof. J. Bosscha, Secretary of the Hollandsche Maatschappij",
+    "from": [
+        "selljager"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Utrecht",
     "year": "1885",
     "month": "10",

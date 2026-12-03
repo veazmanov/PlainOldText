@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "D. Bierens de Haan",
     "recipient": "J. Bosscha (\"Amice Secretaris!\")",
+    "from": [
+        "bierens-de-haan"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Leiden",
     "year": "1885",
     "month": "10",

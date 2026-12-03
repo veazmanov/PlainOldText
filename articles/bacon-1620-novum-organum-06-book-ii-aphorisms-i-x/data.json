@@ -5,6 +5,9 @@
     "collection": "bacon-1620-novum-organum",
     "category": "book-chapter",
     "author": "Francis Bacon",
+    "from": [
+        "bacon"
+    ],
     "full_title": "Novum Organum",
     "place": "New York",
     "printer": "P. F. Collier & Son",

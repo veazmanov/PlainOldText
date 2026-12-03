@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, for the Directors of the Hollandsche Maatschappij",
     "recipient": "Directors of Teylers Stichting",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "teylers"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "01",

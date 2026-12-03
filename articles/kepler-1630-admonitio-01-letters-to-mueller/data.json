@@ -6,6 +6,9 @@
     "category": "book-chapter",
     "language": "Latin",
     "author": "Jacob Bartsch",
+    "from": [
+        "bartsch"
+    ],
     "full_title": "Admonitio ad astronomos, rerumque coelestium studiosos, de raris mirisque anni 1631 phaenomenis, Veneris puta et Mercurii in Solem incursu",
     "place": "Frankfurt",
     "printer": "Godefrid Tampach",

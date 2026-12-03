@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "F. P. Venable, Secretary, Elisha Mitchell Scientific Society",
     "recipient": "the Secretary, Société Hollandaise des Sciences, Haarlem",
+    "from": [
+        "venable"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Chapel Hill, N.C.",
     "year": "1887",
     "month": "03",

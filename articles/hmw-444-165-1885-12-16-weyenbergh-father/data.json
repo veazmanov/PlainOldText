@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "H. Weyenbergh [Sr.?], father of the zoologist Hendrik Weyenbergh (Córdoba, d. 1885)",
     "recipient": "J. Bosscha (\"WelEdelhooggel. Heer\")",
+    "from": [
+        "weyenbergh-sr"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "12",
