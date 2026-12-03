@@ -119,6 +119,14 @@ function asset($path)
 
 $articles_base = dirname(__DIR__) . '/oldnews-articles-only';
 
+// Everything about the built articles, from index.json (sources.php): their data.json, editions, catalogue excerpts,
+// and the collections, tags and dates added
+require_once __DIR__ . '/sources.php';
+$sources = load_sources($articles_base);
+// What index.json says of each article's files, by slug: ['editions' => [name => has .md], 'translation',
+// 'excerpt', 'words']
+$article_files = [];
+
 // Values for "category" in data.json, with their labels in the catalogue filter.
 $categories = [
     'newspaper'    => 'Newspapers',
@@ -127,46 +135,32 @@ $categories = [
     'journal'      => 'Journals',
 ];
 
-// A source folder may hold several transcriptions, named <edition>.md. These are listed first
-// (the first present is the default); others follow alphabetically, labelled by file name.
-$edition_labels = [
-    'reading'    => 'Reading edition',
-    'diplomatic' => 'Diplomatic transcription',
-];
-
 // The built editions of an article, default first: [id => ['label', 'html', 'md']].
 // translation.md is an English translation shown beside the text (article_translation()), not an edition.
 function article_editions($uri)
 {
-    global $articles_base, $edition_labels;
+    global $articles_base, $edition_labels, $article_files;
+    $files = $article_files[$uri]['editions'] ?? [];
     $editions = [];
-    foreach (glob($articles_base . '/' . $uri . '/*.html') as $html) {
-        $id = basename($html, '.html');
-        if ($id === 'translation') {
-            continue;
-        }
-        $md = substr($html, 0, -5) . '.md';
+    foreach (order_edition_names(array_keys($files)) as $id) {
         $editions[$id] = [
             'label' => $edition_labels[$id] ?? ucfirst(str_replace(['-', '_'], ' ', $id)),
-            'html'  => $html,
-            'md'    => is_file($md) ? $md : null,
+            'html'  => "$articles_base/$uri/$id.html",
+            'md'    => $files[$id] ? "$articles_base/$uri/$id.md" : null,
         ];
     }
-    $order = array_flip(array_keys($edition_labels));
-    uksort($editions, fn($a, $b) => [$order[$a] ?? PHP_INT_MAX, $a] <=> [$order[$b] ?? PHP_INT_MAX, $b]);
     return $editions;
 }
 
 // The article's English translation (translation.md), ['html', 'md'], or null if it has none.
 function article_translation($uri)
 {
-    global $articles_base;
-    $html = $articles_base . '/' . $uri . '/translation.html';
-    if (!is_file($html)) {
+    global $articles_base, $article_files;
+    if (empty($article_files[$uri]['translation'])) {
         return null;
     }
     $md = $articles_base . '/' . $uri . '/translation.md';
-    return ['html' => $html, 'md' => is_file($md) ? $md : null];
+    return ['html' => $articles_base . '/' . $uri . '/translation.html', 'md' => is_file($md) ? $md : null];
 }
 
 // One record per article folder that has a data.json, keyed by folder name (the slug).
@@ -174,95 +168,94 @@ $metadata = [];
 // Each article's permanent id (its "id" in data.json, used in /stable/<id>) => slug.
 $stable_ids = [];
 
-if (is_dir($articles_base)) {
-    foreach (array_diff(scandir($articles_base), ['.', '..']) as $item) {
-        $json_file = $articles_base . '/' . $item . '/data.json';
-        $json_data = is_file($json_file) ? json_decode(file_get_contents($json_file), true) : null;
-        if (!$json_data) {
-            continue;
-        }
-
-        $id = strtolower(trim((string) ($json_data['id'] ?? '')));
-        if ($id === '') {
-            error_log("Plain Old Text: skipping article '$item': no \"id\" in data.json (run scripts/assign-ids.php)");
-            continue;
-        }
-        if (isset($stable_ids[$id])) {
-            error_log("Plain Old Text: skipping article '$item': id '$id' is already used by '{$stable_ids[$id]}'");
-            continue;
-        }
-        $stable_ids[$id] = $item;
-
-        // A full date, or just a year (e.g. a book)
-        $year  = $json_data['year'] ?? '';
-        $month = $json_data['month'] ?? '';
-        $day   = $json_data['day'] ?? '';
-        $date_obj = DateTime::createFromFormat('!Y-n-j', "$year-$month-$day");
-        if (!$date_obj && preg_match('/^\d{3,4}$/', (string) $year)) {
-            $date_obj = DateTime::createFromFormat('!Y', (string) $year);
-            $date_format = 'Y';
-        } else {
-            $date_format = 'j M, Y';
-        }
-
-        $metadata[$item] = [
-            'id'         => $id,
-            'title'      => $json_data['title'] ?? 'Untitled Article',
-            // "publication" for books and other non-newspaper sources
-            'pub'        => ($json_data['publication'] ?? $json_data['newspaper'] ?? '') ?: 'Archive Entry',
-            'category'   => $json_data['category'] ?? 'newspaper',
-            'date'       => $date_obj ? $date_obj->format($date_format) : 'Undated',
-            'sort_date'  => $date_obj ? $date_obj->format('Y-m-d') : '0000-00-00',
-            'summary'    => $json_data['summary'] ?? '',
-            // The language of the text, for an article with an English translation ("Original (Latin) text")
-            'language'   => $json_data['language'] ?? null,
-            // true, or "true"; "false" as a string is not featured
-            'featured'   => filter_var($json_data['featured'] ?? false, FILTER_VALIDATE_BOOLEAN),
-            'source_url' => $json_data['source_url'] ?? null,
-            // Shown at the top of the article's editorial note: where the text comes from (the manuscript, the
-            // edition), and the copy transcribed (left out beside a translation alone)
-            'source'     => $json_data['source'] ?? '',
-            'transcribed_from' => $json_data['transcribed_from'] ?? '',
-            'page'       => $json_data['page'] ?? null,
-            'scans'      => $json_data['scans'] ?? [],
-            'scans_pdf'  => $json_data['scans_pdf'] ?? null,
-            // A map of the places in the text (an image URL), shown by the map icon under the "i" (info_panel.php)
-            'map'        => $json_data['map'] ?? null,
-            // Which part of the first scan the catalogue card shows (a CSS background-position)
-            'card_position' => $json_data['card_position'] ?? null,
-            // For the citation (see citation.php)
-            'year'       => $year,
-            'month'      => $date_format === 'Y' ? '' : $month,
-            'day'        => $date_format === 'Y' ? '' : $day,
-            'author'     => $json_data['author'] ?? null,
-            'place'      => $json_data['place'] ?? null,
-            'full_title' => $json_data['full_title'] ?? null,
-            'translator' => $json_data['translator'] ?? null,
-            'printer'    => $json_data['printer'] ?? null,
-            // The year of the edition transcribed, when it differs from "year" (the original publication)
-            'edition_year' => $json_data['edition_year'] ?? null,
-            'volume'     => $json_data['volume'] ?? null,
-            'issue'      => $json_data['issue'] ?? null,
-            // The key of the collection (in collections.json) this article is a part of
-            'collection' => $json_data['collection'] ?? null,
-            // A letter's addressee, shown with its writer on its collection's contents ("Bartsch → Müller")
-            'recipient'  => $json_data['recipient'] ?? null,
-            // The date as the letter gives it ("17/27 October 1629"), its new-style date as an ISO date, or just a
-            // month or year ("1628"), which orders a collection by date, and how that date was arrived at
-            'date_written' => $json_data['date_written'] ?? null,
-            'date_sort'  => $json_data['date_sort'] ?? null,
-            'date_note'  => $json_data['date_note'] ?? '',
-            // What remains to be checked about that date against the edition's notes
-            'date_to_check' => $json_data['date_to_check'] ?? '',
-            // Editor's notes, shown as lettered sidenotes (see notes.php)
-            'notes'      => $json_data['notes'] ?? [],
-            // The works the editor's notes cite, listed after the text (see notes.php)
-            'references' => $json_data['references'] ?? [],
-            // Tags: threads that run across collections, keys of articles/tags.json (see tags.php). A part also takes
-            // its collection's tags, added below.
-            'tags'       => array_values(array_filter(array_map('strval', (array) ($json_data['tags'] ?? [])))),
-        ];
+foreach ($sources['articles'] as $article) {
+    $item = $article['slug'];
+    $json_data = $article['data'];
+    if (!$json_data) {
+        continue;
     }
+
+    $id = strtolower(trim((string) ($json_data['id'] ?? '')));
+    if ($id === '') {
+        error_log("Plain Old Text: skipping article '$item': no \"id\" in data.json (run scripts/assign-ids.php)");
+        continue;
+    }
+    if (isset($stable_ids[$id])) {
+        error_log("Plain Old Text: skipping article '$item': id '$id' is already used by '{$stable_ids[$id]}'");
+        continue;
+    }
+    $stable_ids[$id] = $item;
+
+    // A full date, or just a year (e.g. a book)
+    $year  = $json_data['year'] ?? '';
+    $month = $json_data['month'] ?? '';
+    $day   = $json_data['day'] ?? '';
+    $date_obj = DateTime::createFromFormat('!Y-n-j', "$year-$month-$day");
+    if (!$date_obj && preg_match('/^\d{3,4}$/', (string) $year)) {
+        $date_obj = DateTime::createFromFormat('!Y', (string) $year);
+        $date_format = 'Y';
+    } else {
+        $date_format = 'j M, Y';
+    }
+
+    $metadata[$item] = [
+        'id'         => $id,
+        'title'      => $json_data['title'] ?? 'Untitled Article',
+        // "publication" for books and other non-newspaper sources
+        'pub'        => ($json_data['publication'] ?? $json_data['newspaper'] ?? '') ?: 'Archive Entry',
+        'category'   => $json_data['category'] ?? 'newspaper',
+        'date'       => $date_obj ? $date_obj->format($date_format) : 'Undated',
+        'sort_date'  => $date_obj ? $date_obj->format('Y-m-d') : '0000-00-00',
+        'summary'    => $json_data['summary'] ?? '',
+        // The language of the text, for an article with an English translation ("Original (Latin) text")
+        'language'   => $json_data['language'] ?? null,
+        // true, or "true"; "false" as a string is not featured
+        'featured'   => filter_var($json_data['featured'] ?? false, FILTER_VALIDATE_BOOLEAN),
+        'source_url' => $json_data['source_url'] ?? null,
+        // Shown at the top of the article's editorial note: where the text comes from (the manuscript, the
+        // edition), and the copy transcribed (left out beside a translation alone)
+        'source'     => $json_data['source'] ?? '',
+        'transcribed_from' => $json_data['transcribed_from'] ?? '',
+        'page'       => $json_data['page'] ?? null,
+        'scans'      => $json_data['scans'] ?? [],
+        'scans_pdf'  => $json_data['scans_pdf'] ?? null,
+        // A map of the places in the text (an image URL), shown by the map icon under the "i" (info_panel.php)
+        'map'        => $json_data['map'] ?? null,
+        // Which part of the first scan the catalogue card shows (a CSS background-position)
+        'card_position' => $json_data['card_position'] ?? null,
+        // For the citation (see citation.php)
+        'year'       => $year,
+        'month'      => $date_format === 'Y' ? '' : $month,
+        'day'        => $date_format === 'Y' ? '' : $day,
+        'author'     => $json_data['author'] ?? null,
+        'place'      => $json_data['place'] ?? null,
+        'full_title' => $json_data['full_title'] ?? null,
+        'translator' => $json_data['translator'] ?? null,
+        'printer'    => $json_data['printer'] ?? null,
+        // The year of the edition transcribed, when it differs from "year" (the original publication)
+        'edition_year' => $json_data['edition_year'] ?? null,
+        'volume'     => $json_data['volume'] ?? null,
+        'issue'      => $json_data['issue'] ?? null,
+        // The key of the collection (in collections.json) this article is a part of
+        'collection' => $json_data['collection'] ?? null,
+        // A letter's addressee, shown with its writer on its collection's contents ("Bartsch → Müller")
+        'recipient'  => $json_data['recipient'] ?? null,
+        // The date as the letter gives it ("17/27 October 1629"), its new-style date as an ISO date, or just a
+        // month or year ("1628"), which orders a collection by date, and how that date was arrived at
+        'date_written' => $json_data['date_written'] ?? null,
+        'date_sort'  => $json_data['date_sort'] ?? null,
+        'date_note'  => $json_data['date_note'] ?? '',
+        // What remains to be checked about that date against the edition's notes
+        'date_to_check' => $json_data['date_to_check'] ?? '',
+        // Editor's notes, shown as lettered sidenotes (see notes.php)
+        'notes'      => $json_data['notes'] ?? [],
+        // The works the editor's notes cite, listed after the text (see notes.php)
+        'references' => $json_data['references'] ?? [],
+        // Tags: threads that run across collections, keys of articles/tags.json (see tags.php). A part also takes
+        // its collection's tags, added below.
+        'tags'       => array_values(array_filter(array_map('strval', (array) ($json_data['tags'] ?? [])))),
+    ];
+    $article_files[$item] = array_diff_key($article, ['slug' => 1, 'data' => 1]);
 }
 
 // Collections: works in several parts (e.g. a book's chapters), shown as one catalogue card with a
@@ -272,9 +265,7 @@ $collections = [];
 // Each collection's permanent id => key. Ids come from the same pool as articles' (assign-ids.php).
 $collection_ids = [];
 
-$collections_file = $articles_base . '/collections.json';
-$collections_data = is_file($collections_file) ? json_decode(file_get_contents($collections_file), true) : [];
-foreach ($collections_data ?: [] as $key => $c) {
+foreach ($sources['collections'] ?: [] as $key => $c) {
     $id = strtolower(trim((string) ($c['id'] ?? '')));
     if ($id === '' || isset($stable_ids[$id]) || isset($collection_ids[$id])) {
         error_log("Plain Old Text: skipping collection '$key': missing or duplicate id (run scripts/assign-ids.php)");
@@ -341,8 +332,7 @@ foreach ($metadata as $slug => $meta) {
 // them in "tags" in its data.json, a collection in collections.json for all its parts; articles/tags.json gives each
 // tag a title and summary. Each tag lists its articles at /tags/<key>, in date order (tags.php). Keyed by tag key.
 $tags = [];
-$tags_file = $articles_base . '/tags.json';
-$tags_data = is_file($tags_file) ? (json_decode(file_get_contents($tags_file), true) ?: []) : [];
+$tags_data = $sources['tags'] ?: [];
 foreach ($metadata as $slug => $meta) {
     foreach ($meta['tags'] as $key) {
         $tags[$key]['members'][] = $slug;
@@ -411,8 +401,7 @@ foreach ($collections as $key => $c) {
 // build-articles.sh takes from git (the commit that added each data.json; for one not yet committed, its
 // modification time). A collection counts as added when its newest part was.
 if ($newly_added === null) {
-    $added_file = $articles_base . '/added.json';
-    $added = is_file($added_file) ? (json_decode(file_get_contents($added_file), true) ?: []) : [];
+    $added = $sources['added'] ?: [];
     $newest = null;
     foreach ($metadata as $slug => $meta) {
         $time = $added[$slug] ?? null;

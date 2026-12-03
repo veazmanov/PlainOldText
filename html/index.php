@@ -220,39 +220,14 @@ function pick_edition($editions)
     return $editions[$id] ?? (reset($editions) ?: null);
 }
 
-// Opening text and word count of an article's default edition, for catalogue cards.
+// Opening text and word count of an article's default edition, for catalogue cards, worked out at build time
+// (article_preview() in sources.php)
 function get_article_preview($uri)
 {
-    $editions = article_editions($uri);
-    if (empty($editions)) {
-        return ['excerpt' => null, 'words' => 0];
-    }
-
-    // Editorial notes (sources, transcription conventions) aren't part of the text.
-    $html = preg_replace('#<div class="editorial-note">.*?</div>#s', '', file_get_contents(reset($editions)['html']));
-    $text = function ($fragment) {
-        $plain = html_entity_decode(strip_tags($fragment), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-        return trim(preg_replace('/\s+/u', ' ', $plain));
-    };
-
-    // Skip short lines (bylines, book titles) and take the first real paragraph.
-    $excerpt = null;
-    if (preg_match_all('/<p\b[^>]*>(.*?)<\/p>/is', $html, $matches)) {
-        foreach ($matches[1] as $p) {
-            $candidate = $text($p);
-            if (mb_strlen($candidate) >= 200) {
-                $excerpt = $candidate;
-                break;
-            }
-        }
-    }
-    if ($excerpt !== null && mb_strlen($excerpt) > 420) {
-        $excerpt = preg_replace('/[\s,;:]+\S*$/u', '', mb_substr($excerpt, 0, 420)) . '…';
-    }
-
+    global $article_files;
     return [
-        'excerpt' => $excerpt,
-        'words' => str_word_count($text($html))
+        'excerpt' => $article_files[$uri]['excerpt'] ?? null,
+        'words'   => $article_files[$uri]['words'] ?? 0,
     ];
 }
 

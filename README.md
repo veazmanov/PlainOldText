@@ -13,9 +13,9 @@ This repo holds both the transcriptions (`articles/`) and the PHP site that serv
 ## Layout
 
 - `articles/<slug>/` — one folder per source, with the transcription as `main.md` and its metadata in `data.json`.
-- `html/` — the site. `index.php` is the front controller; `data.php` loads the articles and holds the site settings; `citation.php` builds citations; `search.php` is the full-text search at `/search`; `commentary.php` shows the commentary; `card_scan.php` makes the catalogue-card images.
+- `html/` — the site. `index.php` is the front controller; `data.php` loads the articles and holds the site settings; `sources.php` reads them from `index.json`; `citation.php` builds citations; `search.php` is the full-text search at `/search`; `commentary.php` shows the commentary; `card_scan.php` makes the catalogue-card images.
 - `commentary/` — essays on the articles (see Commentary).
-- `scripts/` — `new-article.sh`, `assign-ids.php`, `build-articles.sh`, `sync_scans.php` and `tcp-to-articles.php`, with its configs and TCP texts in `scripts/tcp/` (see Workflow).
+- `scripts/` — `new-article.sh`, `assign-ids.php`, `build-articles.sh`, `build-index.php`, `sync_scans.php` and `tcp-to-articles.php`, with its configs and TCP texts in `scripts/tcp/` (see Workflow).
 
 ## Articles
 
@@ -75,7 +75,7 @@ Images are hosted elsewhere, e.g. on drive.vjbe.net, and linked as usual: `![Cap
 - `./scripts/new-article.sh` asks for the title, date and source, and creates `articles/<slug>/` with an `id`. After adding an article or a commentary by hand, run `php scripts/assign-ids.php` to give it one; the site skips articles without an `id`.
 - After uploading scans to oldnews-photos.vjbe.net, run `php scripts/sync_scans.php [slug]` to record them in `data.json`.
 - `php scripts/tcp-to-articles.php scripts/tcp/<id>.json scripts/tcp/<id>.xml` turns an EEBO-TCP text (XML from [github.com/textcreationpartnership](https://github.com/textcreationpartnership)) into articles, one per division named in the config, each with a `diplomatic.md` whose page markers link to a scan on the Internet Archive. It writes `data.json` only for a new article, so rerunning it keeps your edits there; run `assign-ids.php` after. It reports folio numbers out of sequence and pages TCP's copy lacks.
-- `./scripts/build-articles.sh` converts the markdown to HTML with pandoc into `oldnews-articles-only/` (gitignored), which the site reads. Rebuild after changing an article. Only changed files are rebuilt, and built files whose source is gone are removed; `--force` rebuilds everything (e.g. after upgrading pandoc).
+- `./scripts/build-articles.sh` converts the markdown to HTML with pandoc into `oldnews-articles-only/` (gitignored), which the site reads. It ends by writing `index.json` there (`scripts/build-index.php`): every article's `data.json`, its editions and its catalogue excerpt and word count, with the collections, tags and dates added, so that a request reads one file rather than every article's. Without it the site scans the folders, as before. Rebuild after changing an article. Only changed files are rebuilt, and built files whose source is gone are removed; `--force` rebuilds everything (e.g. after upgrading pandoc).
 - To show an article you have just edited as "Last edited" above the catalogue, set `$last_edited` in `html/data.php` to its `id` (or `null` for none). "Newly added" picks itself: the article or collection added last, going by the commit that added each `data.json` (or, before it is committed, its modification time), which `build-articles.sh` records in `oldnews-articles-only/added.json`. A collection counts as added when its newest part was. To show something else, set `$newly_added` to its `id` (or `false` for none).
 - The site is always running at <http://lib.localhost/>, served by Caddy (`/opt/homebrew/etc/Caddyfile`) through Homebrew's php-fpm; `./dev` opens it.
 - `./deploy` builds the articles and uploads the site and the built articles. It relies on a separate `deploy` command on your `PATH`; scans are uploaded separately.

@@ -4,8 +4,8 @@
 # Converts each articles/<slug>/*.md to HTML with pandoc and copies the markdown and data.json alongside,
 # into oldnews-articles-only/ (gitignored), which html/data.php reads and ./deploy uploads.
 # A folder is one source; several .md files in it are editions of it (e.g. reading.md and diplomatic.md).
-# collections.json is copied too. Each commentary/<name>.md becomes _commentary/<name>.html, with its front
-# matter as <name>.json.
+# collections.json and tags.json are copied too, and index.json gathers all the metadata (scripts/build-index.php).
+# Each commentary/<name>.md becomes _commentary/<name>.html, with its front matter as <name>.json.
 
 cd "$(dirname "$0")/.." || exit 1
 
@@ -96,6 +96,8 @@ added_json=$(mktemp)
 chmod 644 "$added_json"
 copy_if_changed "$added_json" "$TARGET_DIR/added.json"
 rm "$added_json"
+# Written below, once the stale files are gone
+wanted["$TARGET_DIR/index.json"]=1
 
 # Remove what no longer has a source, then any folders left empty
 while read -r built; do
@@ -105,5 +107,8 @@ while read -r built; do
     fi
 done < <(find "$TARGET_DIR" -type f)
 find "$TARGET_DIR" -mindepth 1 -type d -empty -delete
+
+# Everything the site reads before opening an article, in one file (html/sources.php)
+php scripts/build-index.php
 
 echo "HTML conversion complete."
