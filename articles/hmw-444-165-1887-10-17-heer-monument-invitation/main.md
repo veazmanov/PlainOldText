@@ -37,7 +37,20 @@ Die Collaudation des Denkmals hat mit Zuzug fachmännischer Experten Samstag den
 
 Der Rechnungsabschluss gestaltet sich folgendermassen:
 
-| | | | |---|---:|---:| | **1. Einnahmen:** | | | | an Beiträgen | | 8845 Fr. 10 Cts. | | an Zinsen | | 290 « — « | | | Summa | 9135 Fr. 10 Cts. | | **2. Ausgaben:** | | | | Kosten des Denkmals: 1. Büste | 3000 Fr. | | | 2. Architect. Umrahmung | 4915 « | | | 3. Fundamentirung | 450 « | | | | 8365 Fr. | 8365 Fr. | | Sonstige Auslagen (Drucksachen, Porti etc.) | | 600 « | | | | 8965 Fr. | | Wenn von den Einnahmen von | | 9135 Fr. 10 Cts. | | abgezogen werden die Ausgaben von | | 8965 « — « | | so bleibt ein Saldo von | | 170 Fr. 10 Cts. |
+**1. Einnahmen:** \
+an Beiträgen 8845 Fr. 10 Cts. \
+an Zinsen 290 « — « \
+Summa 9135 Fr. 10 Cts. \
+**2. Ausgaben:** \
+Kosten des Denkmals: 1. Büste 3000 Fr. \
+2. Architect. Umrahmung 4915 « \
+3. Fundamentirung 450 « \
+8365 Fr. 8365 Fr. \
+Sonstige Auslagen (Drucksachen, Porti etc.) 600 « \
+8965 Fr. \
+Wenn von den Einnahmen von 9135 Fr. 10 Cts. \
+abgezogen werden die Ausgaben von 8965 « — « \
+so bleibt ein Saldo von 170 Fr. 10 Cts.
 
 Aus diesem Saldo sollen die Kosten der Enthüllungsfeier bestritten werden; ferner hat das Comité beschlossen, an jeden der HH. Mitunterzeichner des Aufrufs als Zeichen des Dankes eine Photographie des Denkmals zu übersenden. Da aber die Umgebung desselben sich erst nächsten Sommer in ihrer definitiven Gestalt präsentiren wird, muss die photographische Aufnahme bis dann verschoben werden.
 

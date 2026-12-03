@@ -75,7 +75,15 @@ SOCIÉTÉ OURALIENNE D'AMATEURS DES SCIENCES NATURELLES.
 
 Président d'honneur: SON ALTESSE IMPÉRIALE, MONSEIGNEUR LE GRAND-DUC MICHEL NIKOLAIEVITCH.
 
-| | | |---|---| | Section I. | Histoire naturelle. Collections minéralogiques et géologiques, botaniques, zoologiques, etc., de la Sibérie et de l'Oural. | | Section II. | Géographie et Voyages. | | Section III. | Anthropologie, Ethnographie et Archéologie. Représentants vivants: familles de Baschkirs, de Kirghizes de Vogoules, d'Ostiaks, de Samoïèdes, etc., avec leurs habitations et tout leur attirail de chasse et de pêche. Collections importantes d'antiquités préhistoriques en partie inédites. | | Section IV. | Mines et fonderies. Machines. Produits de toutes les mines et fonderies de l'Oural. Grands modèles en activité des engins employés à l'extraction et au lavage des sables aurifères et platinifères, à la pulvérisation des filons de quarz, etc. | | Section V. | Manufactures et fabriques. Métiers. Pierreries, fourrures, cuirs, suifs, farine, etc., etc. | | Section VI. | Industries domestiques. Multitude d'objets (bois, racines, os, corne, cuir, métal, tissus, broderies, etc.), fabriqués par les habitants des villages et employés dans leurs maisons; outils dont ils se servent. | | Section VII. | Agriculture, Sylviculture, Horticulture. Chasse et Pêche. Le jardin de l'Exposition sera orné de plantes de la Sibérie et de l'Oural groupées par lieux de provenance. | | Section VIII. | Articles importés de la Russie d'Europe. | | Section IX. | Beaux-Arts. Avec le concours de l'Académie Impériale des Beaux-Arts de St-Pétersbourg. |
+Section I. Histoire naturelle. Collections minéralogiques et géologiques, botaniques, zoologiques, etc., de la Sibérie et de l'Oural. \
+Section II. Géographie et Voyages. \
+Section III. Anthropologie, Ethnographie et Archéologie. Représentants vivants: familles de Baschkirs, de Kirghizes de Vogoules, d'Ostiaks, de Samoïèdes, etc., avec leurs habitations et tout leur attirail de chasse et de pêche. Collections importantes d'antiquités préhistoriques en partie inédites. \
+Section IV. Mines et fonderies. Machines. Produits de toutes les mines et fonderies de l'Oural. Grands modèles en activité des engins employés à l'extraction et au lavage des sables aurifères et platinifères, à la pulvérisation des filons de quarz, etc. \
+Section V. Manufactures et fabriques. Métiers. Pierreries, fourrures, cuirs, suifs, farine, etc., etc. \
+Section VI. Industries domestiques. Multitude d'objets (bois, racines, os, corne, cuir, métal, tissus, broderies, etc.), fabriqués par les habitants des villages et employés dans leurs maisons; outils dont ils se servent. \
+Section VII. Agriculture, Sylviculture, Horticulture. Chasse et Pêche. Le jardin de l'Exposition sera orné de plantes de la Sibérie et de l'Oural groupées par lieux de provenance. \
+Section VIII. Articles importés de la Russie d'Europe. \
+Section IX. Beaux-Arts. Avec le concours de l'Académie Impériale des Beaux-Arts de St-Pétersbourg.
 
 Les collections exposées par les établissements d'instruction élémentaire, primaire et secondaire de l'Oural et de la Sibérie sont si considérables, que, probablement, on sera obligé de les séparer de la section d'Anthropologie pour en faire une section pédagogique à part.
 
@@ -83,11 +91,18 @@ Facilités accordées aux exposants et aux visiteurs de l'Exposition sur présen
 
 a) bateaux-à-vapeur de Lubimoff et de Kamenski de Nijni-Novgorod à Perm, ou retour (la table non-comprise):
 
-| | 1-e classe. | 2-e classe. | 3-e classe. | |---|---|---|---| | Cabines pour 2 personnes | 24 r. 96 k | 19 r. 20 k. | " | | " " 3 " | 37 " 44 " | 28 " — " | " | | Cabines communes 1 place | 10 " 40 " | 8 " — " | 2 r. 40 k. | | Bagages le poud | | | 56 " | | Marchandises à exposer | | | 25 " |
+1-e classe. 2-e classe. 3-e classe. \
+Cabines pour 2 personnes 24 r. 96 k 19 r. 20 k. " \
+" " 3 " 37 " 44 " 28 " — " " \
+Cabines communes 1 place 10 " 40 " 8 " — " 2 r. 40 k. \
+Bagages le poud 56 " \
+Marchandises à exposer 25 "
 
 b) chemin-de-fer de Perm à Ekathérinebourg, ou retour:
 
-| | 1-e classe. | 2-e classe. | 3-e classe. | |---|---|---|---| | | 17 r. 55 k. | 13 r. 16 k. | 4 r. 71 k. (au lieu de 6 r. 73 k.) | | Bagages le poud | | | 1 r. 17 k. |
+1-e classe. 2-e classe. 3-e classe. \
+17 r. 55 k. 13 r. 16 k. 4 r. 71 k. (au lieu de 6 r. 73 k.) \
+Bagages le poud 1 r. 17 k.
 
 Un comité spécial sera chargé d'accueillir MM. les voyageurs à la gare du chemin-de-fer et de leur fournir tous les renseignements nécessaires pour diminuer autant que possible les frais de leur séjour dans cette ville.
 
