@@ -258,6 +258,9 @@ if (is_dir($articles_base)) {
             'notes'      => $json_data['notes'] ?? [],
             // The works the editor's notes cite, listed after the text (see notes.php)
             'references' => $json_data['references'] ?? [],
+            // Tags: threads that run across collections, keys of articles/tags.json (see tags.php). A part also takes
+            // its collection's tags, added below.
+            'tags'       => array_values(array_filter(array_map('strval', (array) ($json_data['tags'] ?? [])))),
         ];
     }
 }
@@ -314,6 +317,8 @@ foreach ($collections_data ?: [] as $key => $c) {
         // A map of the places in the collection (an image URL), shown on its contents page and on parts without
         // a map of their own
         'map'     => $c['map'] ?? '',
+        // Tags every part of the collection takes (see tags.php)
+        'tags'    => array_values(array_filter(array_map('strval', (array) ($c['tags'] ?? [])))),
         'members' => [],
     ];
 }
@@ -329,7 +334,38 @@ foreach ($metadata as $slug => $meta) {
         continue;
     }
     $collections[$key]['members'][] = $slug;
+    $metadata[$slug]['tags'] = array_values(array_unique(array_merge($collections[$key]['tags'], $meta['tags'])));
 }
+
+// Tags: threads that run across collections and single articles, such as the making of an edition. An article names
+// them in "tags" in its data.json, a collection in collections.json for all its parts; articles/tags.json gives each
+// tag a title and summary. Each tag lists its articles at /tags/<key>, in date order (tags.php). Keyed by tag key.
+$tags = [];
+$tags_file = $articles_base . '/tags.json';
+$tags_data = is_file($tags_file) ? (json_decode(file_get_contents($tags_file), true) ?: []) : [];
+foreach ($metadata as $slug => $meta) {
+    foreach ($meta['tags'] as $key) {
+        $tags[$key]['members'][] = $slug;
+    }
+}
+foreach ($tags as $key => $tag) {
+    if (!isset($tags_data[$key])) {
+        error_log("Plain Old Text: tag '$key' is not in tags.json");
+    }
+    // By date: a letter's date_sort, otherwise the article's date; undated last
+    $when = function ($slug) use ($metadata) {
+        $m = $metadata[$slug];
+        return $m['date_sort'] ?: ($m['sort_date'] !== '0000-00-00' ? $m['sort_date'] : '9999');
+    };
+    usort($tag['members'], fn($a, $b) => [$when($a), $metadata[$a]['title']] <=> [$when($b), $metadata[$b]['title']]);
+    $tags[$key] = [
+        'key'     => $key,
+        'title'   => $tags_data[$key]['title'] ?? ucfirst(str_replace('-', ' ', $key)),
+        'summary' => $tags_data[$key]['summary'] ?? '',
+        'members' => $tag['members'],
+    ];
+}
+uasort($tags, fn($a, $b) => strcasecmp($a['title'], $b['title']));
 
 foreach ($collections as $key => $c) {
     if (!$c['members']) {

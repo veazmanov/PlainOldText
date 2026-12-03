@@ -59,6 +59,8 @@ done < <(find "$SOURCE_DIR" -type f -name "*.md" | sort)
 
 # The collections (works in several parts) the articles belong to
 copy_if_changed "$SOURCE_DIR/collections.json" "$TARGET_DIR/collections.json"
+# The tags (threads across collections) and their titles
+copy_if_changed "$SOURCE_DIR/tags.json" "$TARGET_DIR/tags.json"
 
 # Commentary on the articles, kept apart from them (see html/commentary.php)
 for input_file in commentary/*.md; do

@@ -6,6 +6,7 @@ require_once('card_scan.php');
 require_once('notes.php');
 require_once('search.php');
 require_once('commentary.php');
+require_once('tags.php');
 
 $request_uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
@@ -42,6 +43,21 @@ if ($clean_uri === "commentary") {
 }
 if (preg_match('#^commentary/([0-9a-hjkmnp-tv-z]{5})$#i', $clean_uri, $m)) {
     render_commentary(strtolower($m[1]));
+    exit;
+}
+
+// 2c. Tags: threads across collections (tags.php)
+if ($clean_uri === "tags") {
+    render_tag_list();
+    exit;
+}
+if (preg_match('#^tags/([a-z0-9-]+)$#', $clean_uri, $m)) {
+    if (!isset($tags[$m[1]])) {
+        http_response_code(404);
+        render_404();
+        exit;
+    }
+    render_tag($m[1]);
     exit;
 }
 
@@ -522,9 +538,9 @@ function render_article($uri, $scans_open = false)
             '<span class="dateline-pub">' . h($meta['pub']) . '</span>',
             '<span>' . h($meta['date']) . ($meta['page'] ? ', p.&nbsp;' . h($meta['page']) : '') . '</span>',
         ]),
-        'context'      => $collection
+        'context'      => ($collection
             ? '<p class="collection-line sans">Part of <a href="/stable/' . h($collection['id']) . '"><em>' . h($collection['title']) . '</em></a></p>'
-            : null,
+            : '') . tag_line($meta['tags']) ?: null,
         'summary'      => $meta['summary'],
         'source_note'  => gemini_links($source_note),
         'citation'     => chicago_citation($meta, $site_url . $slug_url . $edition_query),
