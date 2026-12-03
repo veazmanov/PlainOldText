@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "W. A. van Dorp",
     "recipient": "J. Bosscha",
+    "from": [
+        "van-dorp"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Amsterdam",
     "year": "1887",
     "month": "07",

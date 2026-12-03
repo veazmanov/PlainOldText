@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "M. Treub",
     "recipient": "Directors of the Hollandsche Maatschappij",
+    "from": [
+        "treub"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Voorschoten",
     "year": "1887",
     "month": "06",

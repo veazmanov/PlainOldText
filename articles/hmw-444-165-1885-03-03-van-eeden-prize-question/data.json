@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "F. W. van Eeden",
     "recipient": "Hollandsche Maatschappij (prize-question proposal)",
+    "from": [
+        "van-eeden"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Haarlem [?]",
     "year": "1885",
     "month": "03",

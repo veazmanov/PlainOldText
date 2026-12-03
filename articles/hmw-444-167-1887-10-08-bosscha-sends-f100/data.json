@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha",
     "recipient": "W. N. du Rieu",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "du-rieu"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "10",

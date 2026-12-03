@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "J. Groneman and C. R. Rosemeier [?], for the Vereeniging voor Oudheid-, Land-, Taal- en Volkenkunde te Jogjakarta",
     "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "groneman",
+        "rosemeier"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Jogjakarta",
     "year": "1887",
     "month": "01",

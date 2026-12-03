@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Callamand",
     "recipient": "the publisher of the Archives néerlandaises",
+    "from": [
+        "callamand"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Grenoble",
     "year": "1887",
     "month": "06",

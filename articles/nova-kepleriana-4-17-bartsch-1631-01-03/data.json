@@ -11,6 +11,12 @@
     "day": "3",
     "page": "99–100",
     "recipient": "Philipp Müller",
+    "from": [
+        "bartsch"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "3 January 1631",
     "date_sort": "1631-01-03",
     "date_note": "A single date, from a place not given; taken as written. Either style puts it in the same place in the order.",

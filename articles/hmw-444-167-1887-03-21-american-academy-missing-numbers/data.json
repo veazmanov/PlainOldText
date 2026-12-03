@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Josiah P. Cooke",
     "recipient": "J. Bosscha",
+    "from": [
+        "cooke"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Boston",
     "year": "1887",
     "month": "03",

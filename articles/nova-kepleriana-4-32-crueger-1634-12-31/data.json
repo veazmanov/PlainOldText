@@ -11,6 +11,12 @@
     "day": "31",
     "page": "111",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "31 December 1634",
     "date_sort": "1634-12-31",
     "date_note": "Taken as new style, which Danzig had adopted by then.",

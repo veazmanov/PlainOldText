@@ -9,6 +9,12 @@
     "year": "1631",
     "page": "110",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "Easter Monday 1631",
     "date_sort": "1631-04-21",
     "date_note": "Easter fell on the same day in both calendars this year, so the order does not depend on which Crüger used.",

@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "C. H. D. Buys Ballot",
     "recipient": "J. Bosscha",
+    "from": [
+        "buys-ballot"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Utrecht",
     "year": "1887",
     "month": "09",

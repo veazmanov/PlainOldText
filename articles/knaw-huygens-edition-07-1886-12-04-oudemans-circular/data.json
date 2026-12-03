@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "C. A. J. A. Oudemans",
     "recipient": "C. H. D. Buys Ballot and H. G. van de Sande Bakhuyzen",
+    "from": [
+        "oudemans-caja"
+    ],
+    "to": [
+        "buys-ballot",
+        "van-de-sande-bakhuyzen"
+    ],
     "place": "Amsterdam",
     "year": "1886",
     "month": "12",

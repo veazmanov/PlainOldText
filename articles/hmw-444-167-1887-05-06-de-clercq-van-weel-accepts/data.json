@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. de Clercq van Weel",
     "recipient": "Directors of the Hollandsche Maatschappij",
+    "from": [
+        "de-clercq-van-weel"
+    ],
+    "to": [
+        "hmw"
+    ],
     "year": "1887",
     "month": "05",
     "day": "06",

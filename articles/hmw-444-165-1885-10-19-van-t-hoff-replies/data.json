@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. H. van 't Hoff",
     "recipient": "J. Bosscha (\"Geachte Collega!\")",
+    "from": [
+        "van-t-hoff"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Amsterdam",
     "year": "1885",
     "month": "10",

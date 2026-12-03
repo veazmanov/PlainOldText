@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Thorburn, Librarian, Geological and Natural History Survey of Canada (signed \"per J. L. G.\" [?])",
     "recipient": "the Secretary, Archives néerlandaises, Haarlem",
+    "from": [
+        "thorburn"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Ottawa",
     "year": "1887",
     "month": "05",

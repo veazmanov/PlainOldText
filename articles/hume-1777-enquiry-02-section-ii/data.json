@@ -5,6 +5,9 @@
     "collection": "hume-1777-enquiry",
     "category": "book-chapter",
     "author": "David Hume",
+    "from": [
+        "hume"
+    ],
     "full_title": "An Enquiry Concerning Human Understanding",
     "place": "London",
     "year": "1777",

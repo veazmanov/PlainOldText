@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Ministerie van Binnenlandsche Zaken (Secretary-General, for the Minister)",
     "recipient": "the Secretary of the Hollandsche Maatschappij van Wetenschappen, Haarlem",
+    "from": [
+        "min-binnenlandse-zaken"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "'s-Gravenhage",
     "year": "1885",
     "month": "10",

@@ -6,6 +6,9 @@
     "category": "book-chapter",
     "language": "Latin",
     "author": "Johannes Kepler",
+    "from": [
+        "kepler"
+    ],
     "full_title": "Nova stereometria doliorum vinariorum, inprimis Austriaci, figurae omnium aptissimae; et usus in eo virgae cubicae compendiosissimus et plane singularis. Accessit stereometriae Archimedeae supplementum",
     "place": "Linz",
     "printer": "Johannes Planck",

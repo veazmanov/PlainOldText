@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "C. Troyer [?], Librarian, California Academy of Sciences",
     "recipient": "the Secretary, Société hollandaise des sciences, Haarlem",
+    "from": [
+        "troyer"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "San Francisco",
     "year": "1885",
     "month": "10",

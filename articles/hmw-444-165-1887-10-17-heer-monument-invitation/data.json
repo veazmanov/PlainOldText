@@ -6,6 +6,12 @@
     "category": "other",
     "author": "Comité für ein Heer-Denkmal, Zürich (A. Heim, president)",
     "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "heer-comite"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Zürich",
     "year": "1887",
     "month": "10",

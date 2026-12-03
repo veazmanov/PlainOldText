@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, Secrétaire perpétuel (draft)",
     "recipient": "the President of the Société des Naturalistes, Imperial University of St Vladimir, Kiev",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "kiev-naturalists"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",

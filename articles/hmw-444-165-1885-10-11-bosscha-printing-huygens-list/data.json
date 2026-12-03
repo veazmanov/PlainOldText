@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "D. Bierens de Haan (\"Amice\")",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "bierens-de-haan"
+    ],
     "place": "Haarlem",
     "year": "1885",
     "month": "10",

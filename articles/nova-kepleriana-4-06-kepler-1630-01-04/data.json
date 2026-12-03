@@ -11,6 +11,12 @@
     "day": "4",
     "page": "70–71",
     "recipient": "Philipp Müller",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "4 January 1630",
     "date_sort": "1630-01-04",
     "date_note": "Taken as new style, which Sagan, in Silesia, had adopted by then. Kepler gives both dates in other letters from Sagan; as old style it would be 14 January, still before Bartsch's of 19 January.",

@@ -4,6 +4,9 @@
     "publication": "Philosophical Essays Concerning Human Understanding",
     "category": "book-chapter",
     "author": "David Hume",
+    "from": [
+        "hume"
+    ],
     "full_title": "Philosophical Essays Concerning Human Understanding",
     "place": "London",
     "printer": "A. Millar",

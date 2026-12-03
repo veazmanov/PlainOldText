@@ -11,6 +11,12 @@
     "day": "14",
     "page": "108",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "4/14 April 1624",
     "date_sort": "1624-04-14",
     "source_url": "https://publikationen.badw.de/de/003071295",

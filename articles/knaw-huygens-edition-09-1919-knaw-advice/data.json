@@ -6,6 +6,14 @@
     "category": "letter",
     "author": "J. Cardinaal, H. Kamerlingh Onnes and J. C. Kapteyn",
     "recipient": "Minister van Onderwijs, Kunsten en Wetenschappen",
+    "from": [
+        "cardinaal",
+        "kamerlingh-onnes",
+        "kapteyn"
+    ],
+    "to": [
+        "min-okw"
+    ],
     "place": "Amsterdam",
     "year": "1919",
     "date_written": "undated [1919]",

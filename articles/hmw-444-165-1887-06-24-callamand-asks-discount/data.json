@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Callamand, Bibliothèque universitaire, Académie de Grenoble",
     "recipient": "J. Bosscha",
+    "from": [
+        "callamand"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Grenoble",
     "year": "1887",
     "month": "06",

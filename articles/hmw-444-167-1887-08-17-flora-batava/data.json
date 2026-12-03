@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Ministerie van Binnenlandsche Zaken",
     "recipient": "the Secretary of the Hollandsche Maatschappij",
+    "from": [
+        "min-binnenlandse-zaken"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "'s-Gravenhage",
     "year": "1887",
     "month": "08",

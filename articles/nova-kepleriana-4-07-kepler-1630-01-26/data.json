@@ -11,6 +11,12 @@
     "day": "26",
     "page": "72–73",
     "recipient": "Philipp Müller",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "16/26 January 1630",
     "date_sort": "1630-01-26",
     "source_url": "https://publikationen.badw.de/de/003071295",

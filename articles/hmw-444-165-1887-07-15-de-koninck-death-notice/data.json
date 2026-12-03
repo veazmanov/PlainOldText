@@ -6,6 +6,9 @@
     "category": "other",
     "author": "the family of L.-G. de Koninck",
     "recipient": "the Société hollandaise des sciences",
+    "to": [
+        "hmw"
+    ],
     "place": "Liège",
     "year": "1887",
     "month": "07",

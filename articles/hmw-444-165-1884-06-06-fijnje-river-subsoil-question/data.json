@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "H. F. Fijnje [?] (same hand as the Nijmegen letters of 1885)",
     "recipient": "Prof. E. H. von Baumhauer, Secretary of the Hollandsche Maatschappij, Haarlem",
+    "from": [
+        "fijnje"
+    ],
+    "to": [
+        "baumhauer"
+    ],
     "place": "Nijmegen",
     "year": "1884",
     "month": "06",

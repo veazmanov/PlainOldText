@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "Dr. von Bezold, Director of the Meteorological Institute, Berlin",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "von-bezold"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "02",

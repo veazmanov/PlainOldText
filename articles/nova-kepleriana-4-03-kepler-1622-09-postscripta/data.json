@@ -10,6 +10,12 @@
     "month": "9",
     "page": "30–33",
     "recipient": "Philipp Müller",
+    "from": [
+        "kepler"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "September 1622",
     "date_sort": "1622-09",
     "date_note": "The month only; sorted at its start.",

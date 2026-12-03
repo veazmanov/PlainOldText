@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "C. H. D. Buys Ballot",
     "recipient": "a colleague of the Afdeeling Natuurkunde (probably its secretary, C. A. J. A. Oudemans)",
+    "from": [
+        "buys-ballot"
+    ],
+    "to": [
+        "knaw"
+    ],
     "place": "Utrecht",
     "year": "1886",
     "month": "09",

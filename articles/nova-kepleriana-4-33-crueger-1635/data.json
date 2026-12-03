@@ -9,6 +9,12 @@
     "year": "1635",
     "page": "111–112",
     "recipient": "Philipp Müller",
+    "from": [
+        "cruger"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "Easter Tuesday 1635",
     "date_sort": "1635-04-10",
     "date_note": "Easter fell on the same day in both calendars this year, so the order does not depend on which Crüger used.",

@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, as a member of the Maatschappij",
     "recipient": "the acting Secretary of the Hollandsche Maatschappij",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "hmw"
+    ],
     "year": "1885",
     "month": "03",
     "date_sort": "1885-03-22",

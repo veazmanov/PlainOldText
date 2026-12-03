@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha (draft)",
     "recipient": "L. Ortt, née de Raikem",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "ortt"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",

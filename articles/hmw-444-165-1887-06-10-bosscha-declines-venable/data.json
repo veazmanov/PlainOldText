@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "J. Bosscha, Secrétaire perpétuel of the Société hollandaise des sciences (draft)",
     "recipient": "F. P. Venable, Secretary of the Elisha Mitchell Scientific Society, Chapel Hill, N.C.",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "venable"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",

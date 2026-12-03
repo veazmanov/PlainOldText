@@ -4,7 +4,7 @@
 # Converts each articles/<slug>/*.md to HTML with pandoc and copies the markdown and data.json alongside,
 # into oldnews-articles-only/ (gitignored), which html/data.php reads and ./deploy uploads.
 # A folder is one source; several .md files in it are editions of it (e.g. reading.md and diplomatic.md).
-# collections.json and tags.json are copied too, and index.json gathers all the metadata (scripts/build-index.php).
+# collections.json, tags.json and people.json are copied too, and index.json gathers all the metadata (scripts/build-index.php).
 # Each commentary/<name>.md becomes _commentary/<name>.html, with its front matter as <name>.json.
 
 cd "$(dirname "$0")/.." || exit 1
@@ -61,6 +61,8 @@ done < <(find "$SOURCE_DIR" -type f -name "*.md" | sort)
 copy_if_changed "$SOURCE_DIR/collections.json" "$TARGET_DIR/collections.json"
 # The tags (threads across collections) and their titles
 copy_if_changed "$SOURCE_DIR/tags.json" "$TARGET_DIR/tags.json"
+# The people and organisations who wrote and received the texts
+copy_if_changed "$SOURCE_DIR/people.json" "$TARGET_DIR/people.json"
 
 # Commentary on the articles, kept apart from them (see html/commentary.php)
 for input_file in commentary/*.md; do

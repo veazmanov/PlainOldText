@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "L. Mounier [?], archivist-agent for the librarian, Société Scientifique Industrielle de Marseille",
     "recipient": "the Secretary of the Société Hollandaise des Sciences, Haarlem",
+    "from": [
+        "mounier"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Marseille",
     "year": "1887",
     "month": "10",

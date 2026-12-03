@@ -11,6 +11,12 @@
     "day": "17",
     "page": "98",
     "recipient": "Philipp Müller",
+    "from": [
+        "bartsch"
+    ],
+    "to": [
+        "muller"
+    ],
     "date_written": "7/17 November 1630",
     "date_sort": "1630-11-17",
     "source_url": "https://publikationen.badw.de/de/003071295",

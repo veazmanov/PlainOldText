@@ -6,6 +6,9 @@
     "category": "book-chapter",
     "language": "German",
     "author": "Johannes Kepler",
+    "from": [
+        "kepler"
+    ],
     "place": "Graz",
     "printer": "Hans Schmidt",
     "year": "1597",

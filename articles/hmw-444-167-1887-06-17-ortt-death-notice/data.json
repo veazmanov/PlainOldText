@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "L. Ortt, née de Raikem",
     "recipient": "the Bestuur of the Hollandsche Maatschappij",
+    "from": [
+        "ortt"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Den Haag",
     "year": "1887",
     "month": "06",

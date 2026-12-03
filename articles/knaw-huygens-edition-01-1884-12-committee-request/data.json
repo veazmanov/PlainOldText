@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "D. Bierens de Haan and H. A. Lorentz, for the Huygens-Commissie",
     "recipient": "Hollandsche Maatschappij der Wetenschappen",
+    "from": [
+        "bierens-de-haan",
+        "lorentz"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Leiden",
     "year": "1884",
     "month": "12",

@@ -5,6 +5,9 @@
     "category": "book-chapter",
     "language": "Latin",
     "author": "Isaac Newton",
+    "from": [
+        "newton"
+    ],
     "full_title": "Philosophiæ naturalis principia mathematica. Editio secunda auctior et emendatior",
     "place": "Cambridge",
     "year": "1713",

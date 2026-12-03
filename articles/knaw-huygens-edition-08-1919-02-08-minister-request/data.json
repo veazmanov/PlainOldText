@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "Ministerie van Onderwijs, Kunsten en Wetenschappen (for the Minister, the Secretary-General)",
     "recipient": "Koninklijke Akademie van Wetenschappen",
+    "from": [
+        "min-okw"
+    ],
+    "to": [
+        "knaw"
+    ],
     "place": "'s-Gravenhage",
     "year": "1919",
     "month": "02",

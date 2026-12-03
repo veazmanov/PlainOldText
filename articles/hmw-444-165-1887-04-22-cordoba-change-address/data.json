@@ -6,6 +6,13 @@
     "category": "letter",
     "author": "Oscar Doering, President, and P. A. Conil, Secretary, Academia Nacional de Ciencias de la República Argentina",
     "recipient": "the Secretary of the Société Hollandaise des Sciences, Haarlem",
+    "from": [
+        "doering",
+        "conil"
+    ],
+    "to": [
+        "hmw"
+    ],
     "place": "Córdoba",
     "year": "1887",
     "month": "04",

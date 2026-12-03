@@ -6,6 +6,9 @@
     "category": "book-chapter",
     "language": "French",
     "author": "Christiaan Huygens",
+    "from": [
+        "huygens"
+    ],
     "full_title": "Discours de la cause de la pesanteur, in Traité de la lumière. Où sont expliquées les causes de ce qui luy arrive dans la reflexion, & dans la refraction. Et particulierement dans l'etrange refraction du cristal d'Islande. Avec un Discours de la cause de la pesanteur",
     "place": "Leiden",
     "printer": "Pierre vander Aa",

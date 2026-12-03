@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "A. Geyl [?]",
     "recipient": "J. Bosscha [?]",
+    "from": [
+        "geyl"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Dordrecht",
     "year": "1887",
     "month": "12",

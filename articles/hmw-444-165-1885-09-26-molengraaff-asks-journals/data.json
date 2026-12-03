@@ -6,6 +6,12 @@
     "category": "letter",
     "author": "G. A. F. Molengraaff [?] (signature not photographed; the same books are asked for in his note of 2 Oct. 1885)",
     "recipient": "J. Bosscha [?] (\"Zeer Geachte Heer\")",
+    "from": [
+        "molengraaff"
+    ],
+    "to": [
+        "bosscha"
+    ],
     "place": "Utrecht",
     "year": "1885",
     "month": "09",

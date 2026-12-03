@@ -1,0 +1,422 @@
+{
+    "alexis": {
+        "name": "Alexis of Piemont",
+        "short": "Alexis",
+        "kind": "person"
+    },
+    "bacon": {
+        "name": "Francis Bacon",
+        "short": "Bacon",
+        "kind": "person"
+    },
+    "bartsch": {
+        "name": "Jacob Bartsch",
+        "short": "Bartsch",
+        "kind": "person"
+    },
+    "baumhauer": {
+        "name": "E. H. von Baumhauer",
+        "short": "Baumhauer",
+        "kind": "person"
+    },
+    "bierens-de-haan": {
+        "name": "D. Bierens de Haan",
+        "short": "Bierens de Haan",
+        "kind": "person"
+    },
+    "bosscha": {
+        "name": "J. Bosscha",
+        "short": "Bosscha",
+        "kind": "person"
+    },
+    "buys-ballot": {
+        "name": "C. H. D. Buys Ballot",
+        "short": "Buys Ballot",
+        "kind": "person"
+    },
+    "callamand": {
+        "name": "Callamand",
+        "short": "Callamand",
+        "kind": "person"
+    },
+    "cardinaal": {
+        "name": "J. Cardinaal",
+        "short": "Cardinaal",
+        "kind": "person"
+    },
+    "conil": {
+        "name": "P. A. Conil",
+        "short": "Conil",
+        "kind": "person"
+    },
+    "cooke": {
+        "name": "Josiah P. Cooke",
+        "short": "Cooke",
+        "kind": "person"
+    },
+    "cruger": {
+        "name": "Peter Crüger",
+        "short": "Crüger",
+        "kind": "person"
+    },
+    "de-clercq-van-weel": {
+        "name": "J. de Clercq van Weel",
+        "short": "De Clercq van Weel",
+        "kind": "person"
+    },
+    "de-man": {
+        "name": "J. G. de Man",
+        "short": "De Man",
+        "kind": "person"
+    },
+    "de-reynier": {
+        "name": "Edmond de Reynier",
+        "short": "De Reynier",
+        "kind": "person"
+    },
+    "doering": {
+        "name": "Oscar Doering",
+        "short": "Doering",
+        "kind": "person"
+    },
+    "du-rieu": {
+        "name": "W. N. du Rieu",
+        "short": "Du Rieu",
+        "kind": "person"
+    },
+    "enschede": {
+        "name": "Joh. Enschedé en Zonen",
+        "short": "Enschedé",
+        "kind": "organisation"
+    },
+    "enschede-aj": {
+        "name": "A. J. Enschedé",
+        "short": "Enschedé",
+        "kind": "person"
+    },
+    "fijnje": {
+        "name": "H. F. Fijnje",
+        "short": "Fijnje",
+        "kind": "person"
+    },
+    "gad": {
+        "name": "J. Gad",
+        "short": "Gad",
+        "kind": "person"
+    },
+    "geyl": {
+        "name": "A. Geyl",
+        "short": "Geyl",
+        "kind": "person"
+    },
+    "groneman": {
+        "name": "J. Groneman",
+        "short": "Groneman",
+        "kind": "person"
+    },
+    "heer-comite": {
+        "name": "Comité für ein Heer-Denkmal, Zürich",
+        "short": "Heer committee",
+        "kind": "organisation"
+    },
+    "heim": {
+        "name": "A. Heim",
+        "short": "Heim",
+        "kind": "person"
+    },
+    "hering": {
+        "name": "Hering",
+        "short": "Hering",
+        "kind": "person"
+    },
+    "heynsius-du-rieu": {
+        "name": "E. P. du Rieu, widow of A. Heynsius",
+        "short": "Mrs Heynsius",
+        "kind": "person"
+    },
+    "hirschberg": {
+        "name": "J. Hirschberg",
+        "short": "Hirschberg",
+        "kind": "person"
+    },
+    "hmw": {
+        "name": "Hollandsche Maatschappij der Wetenschappen",
+        "short": "HMW",
+        "kind": "organisation"
+    },
+    "hoek": {
+        "name": "P. P. C. Hoek",
+        "short": "Hoek",
+        "kind": "person"
+    },
+    "hume": {
+        "name": "David Hume",
+        "short": "Hume",
+        "kind": "person"
+    },
+    "huygens": {
+        "name": "Christiaan Huygens",
+        "short": "Huygens",
+        "kind": "person"
+    },
+    "huygens-commissie": {
+        "name": "Huygens-Commissie",
+        "short": "Huygens commission",
+        "kind": "organisation"
+    },
+    "julius": {
+        "name": "V. A. Julius",
+        "short": "Julius",
+        "kind": "person"
+    },
+    "kamerlingh-onnes": {
+        "name": "H. Kamerlingh Onnes",
+        "short": "Kamerlingh Onnes",
+        "kind": "person"
+    },
+    "kapteyn": {
+        "name": "J. C. Kapteyn",
+        "short": "Kapteyn",
+        "kind": "person"
+    },
+    "kepler": {
+        "name": "Johannes Kepler",
+        "short": "Kepler",
+        "kind": "person"
+    },
+    "kiev-naturalists": {
+        "name": "Société des Naturalistes, University of St Vladimir, Kiev",
+        "short": "Kiev naturalists",
+        "kind": "organisation"
+    },
+    "knaw": {
+        "name": "Koninklijke Akademie van Wetenschappen",
+        "short": "KNAW",
+        "kind": "organisation"
+    },
+    "lameere": {
+        "name": "A. Lameere",
+        "short": "Lameere",
+        "kind": "person"
+    },
+    "lorentz": {
+        "name": "H. A. Lorentz",
+        "short": "Lorentz",
+        "kind": "person"
+    },
+    "matthes": {
+        "name": "C. J. Matthes",
+        "short": "Matthes",
+        "kind": "person"
+    },
+    "min-binnenlandse-zaken": {
+        "name": "Ministerie van Binnenlandsche Zaken",
+        "short": "Binnenlandsche Zaken",
+        "kind": "organisation"
+    },
+    "min-okw": {
+        "name": "Ministerie van Onderwijs, Kunsten en Wetenschappen",
+        "short": "Onderwijs, Kunsten en Wetenschappen",
+        "kind": "organisation"
+    },
+    "min-waterstaat": {
+        "name": "Ministerie van Waterstaat, Handel en Nijverheid",
+        "short": "Waterstaat",
+        "kind": "organisation"
+    },
+    "molengraaff": {
+        "name": "G. A. F. Molengraaff",
+        "short": "Molengraaff",
+        "kind": "person"
+    },
+    "mounier": {
+        "name": "L. Mounier",
+        "short": "Mounier",
+        "kind": "person"
+    },
+    "muller": {
+        "name": "Philipp Müller",
+        "short": "Müller",
+        "kind": "person"
+    },
+    "nature": {
+        "name": "Nature (the editor)",
+        "short": "Nature",
+        "kind": "organisation"
+    },
+    "newton": {
+        "name": "Isaac Newton",
+        "short": "Newton",
+        "kind": "person"
+    },
+    "noord-brabant-genootschap": {
+        "name": "Provinciaal Genootschap van Kunsten en Wetenschappen in Noord-Brabant",
+        "short": "Noord-Brabant genootschap",
+        "kind": "organisation"
+    },
+    "ortt": {
+        "name": "L. Ortt, née de Raikem",
+        "short": "Ortt",
+        "kind": "person"
+    },
+    "oudemans-caja": {
+        "name": "C. A. J. A. Oudemans",
+        "short": "Oudemans",
+        "kind": "person"
+    },
+    "parche": {
+        "name": "P. Parche",
+        "short": "Parche",
+        "kind": "person"
+    },
+    "physiologische-gesellschaft": {
+        "name": "Physiologische Gesellschaft zu Berlin",
+        "short": "Physiologische Gesellschaft",
+        "kind": "organisation"
+    },
+    "rahusen": {
+        "name": "E. N. Rahusen",
+        "short": "Rahusen",
+        "kind": "person"
+    },
+    "rosemeier": {
+        "name": "C. R. Rosemeier",
+        "short": "Rosemeier",
+        "kind": "person"
+    },
+    "sauppe": {
+        "name": "Hermann Sauppe",
+        "short": "Sauppe",
+        "kind": "person"
+    },
+    "schols": {
+        "name": "Ch. M. Schols",
+        "short": "Schols",
+        "kind": "person"
+    },
+    "schorer": {
+        "name": "J. W. M. Schorer",
+        "short": "Schorer",
+        "kind": "person"
+    },
+    "selljager": {
+        "name": "Selljager",
+        "short": "Selljager",
+        "kind": "person"
+    },
+    "seussius": {
+        "name": "Johann Seussius",
+        "short": "Seussius",
+        "kind": "person"
+    },
+    "spruyt": {
+        "name": "C. B. Spruyt",
+        "short": "Spruyt",
+        "kind": "person"
+    },
+    "studer-g": {
+        "name": "G. Studer",
+        "short": "Studer",
+        "kind": "person"
+    },
+    "tegner": {
+        "name": "Tegnér",
+        "short": "Tegnér",
+        "kind": "person"
+    },
+    "teylers": {
+        "name": "Teylers Stichting",
+        "short": "Teylers",
+        "kind": "organisation"
+    },
+    "thorburn": {
+        "name": "J. Thorburn",
+        "short": "Thorburn",
+        "kind": "person"
+    },
+    "treub": {
+        "name": "M. Treub",
+        "short": "Treub",
+        "kind": "person"
+    },
+    "troyer": {
+        "name": "C. Troyer",
+        "short": "Troyer",
+        "kind": "person"
+    },
+    "ural-society": {
+        "name": "Société Ouralienne d'Amateurs des Sciences Naturelles, Ekaterinburg",
+        "short": "Ural society",
+        "kind": "organisation"
+    },
+    "van-bemmelen": {
+        "name": "A. A. van Bemmelen",
+        "short": "Van Bemmelen",
+        "kind": "person"
+    },
+    "van-de-sande-bakhuyzen": {
+        "name": "H. G. van de Sande Bakhuyzen",
+        "short": "Van de Sande Bakhuyzen",
+        "kind": "person"
+    },
+    "van-den-berg-jc": {
+        "name": "J. C. van den Berg",
+        "short": "Van den Berg",
+        "kind": "person"
+    },
+    "van-dorp": {
+        "name": "W. A. van Dorp",
+        "short": "Van Dorp",
+        "kind": "person"
+    },
+    "van-eeden": {
+        "name": "F. W. van Eeden",
+        "short": "Van Eeden",
+        "kind": "person"
+    },
+    "van-t-hoff": {
+        "name": "J. H. van 't Hoff",
+        "short": "Van 't Hoff",
+        "kind": "person"
+    },
+    "van-tets": {
+        "name": "G. F. van Tets",
+        "short": "Van Tets",
+        "kind": "person"
+    },
+    "venable": {
+        "name": "F. P. Venable",
+        "short": "Venable",
+        "kind": "person"
+    },
+    "von-bezold": {
+        "name": "von Bezold",
+        "short": "Von Bezold",
+        "kind": "person"
+    },
+    "von-dyck": {
+        "name": "Walther von Dyck",
+        "short": "Von Dyck",
+        "kind": "person"
+    },
+    "waite": {
+        "name": "M. R. Waite",
+        "short": "Waite",
+        "kind": "person"
+    },
+    "weyenbergh-sr": {
+        "name": "H. Weyenbergh",
+        "short": "Weyenbergh",
+        "kind": "person"
+    },
+    "zaaijer": {
+        "name": "T. Zaaijer",
+        "short": "Zaaijer",
+        "kind": "person"
+    },
+    "zocher": {
+        "name": "Zocher",
+        "short": "Zocher",
+        "kind": "person"
+    }
+}

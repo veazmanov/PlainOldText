@@ -9,6 +9,12 @@
     "category": "letter",
     "author": "J. Bosscha, for the Directors (draft)",
     "recipient": "D. Bierens de Haan",
+    "from": [
+        "bosscha"
+    ],
+    "to": [
+        "bierens-de-haan"
+    ],
     "place": "Haarlem",
     "year": "1887",
     "month": "06",
