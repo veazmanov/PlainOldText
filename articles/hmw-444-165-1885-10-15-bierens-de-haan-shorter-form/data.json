@@ -28,6 +28,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bierens de Haan sends a shorter form for the list of Huygens's letters: about 32 sheets instead of 90."
+    "summary": "Bierens de Haan sends a shorter form for the list of Huygens's letters: about 32 sheets instead of 90.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Leiden 15 October 85",
+            "note": "Small note sending a form for the list of Huygens's letters that he thinks better suits the purpose: clearer and much shorter (about 32 sheets instead of about 90). Registration \"Exh. 16 October 1885 n° 22\". Behind it lies Bosscha's letter of 17 Oct. 1885 (registered n° 23), photographed next."
+        }
+    ]
 }

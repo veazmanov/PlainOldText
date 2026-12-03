@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Van 't Hoff answers Bosscha's corrections (\"kinétique\", the exponents in the equilibrium formulas)."
+    "summary": "Van 't Hoff answers Bosscha's corrections (\"kinétique\", the exponents in the equilibrium formulas).",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Amsterdam. 19 Oct. 1885.",
+            "note": "Page 1. Replies to Bosscha's corrections of the proofs of his paper for the Archives néerlandaises (pp. 240–242: \"quinétique\" → \"kinétique\"; the exponents in the equilibrium formulas). The primes in the formulas are written as subscript commas (C,, and C,); rendered here as C″ and C′. Registration \"Exh. 20 October 1885 n° 28\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "bl. 241 stelt",
+            "note": "Pages 2–3 (end) of Van 't Hoff's letter of 19 Oct. 1885 on the proofs of his paper for the Archives néerlandaises (presumably \"Lois de l'équilibre chimique dans l'état dilué, gazeux ou dissous\", Archives 20, 1886). \"l. K\" = natural logarithm; he cites Lorentz's little book on differential and integral calculus, p. 15. The units in the last item are written as symbols (\"1 M³\", \"K°\", \"M²\") in the proof."
+        }
+    ]
 }

@@ -1,19 +1,7 @@
 # The Jogjakarta society asks for help with its antiquities
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 3; p. 4 = photo 4; p. 5 = photo 5; p. 6 = photo 6; p. 7 = photo 7; p. 8 = photo 8; p. 9 = photo 9. Page 1 is the covering letter; pages 2–9 are the copy of the Nota, with its certification. The covering letter was registered only on 5 April 1887. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- On squared paper. First page; "de" at bottom right is a catchword. Asks for cooperation and financial support, enclosing a copy of the society's Nota to the government of the Netherlands Indies (its title shows at top of photo). Registration "Exh. 5 April 1887 n° 208" (first digit overwritten).
-- "Afschrift" (copy) of the society's Nota, enclosed with its letter of 25 Jan. 1887 (another photo). Page 1; "'t ont" at bottom right is a catchword. Javanese names kept as written (tjandi = candi, temple).
-- Nota, page 2 (follows another photo).
-- Nota, page 3. Footnote (+) at bottom; "in" at right is a catchword. Pencil "7" in right margin.
-- Nota, page 4. Right edge slightly cut; some line ends supplied.
-- Nota, page 5. Footnote (+) at bottom; "beiders" at right is a catchword. Right edge partly cut.
-- Nota, page 6. A slip reading "Jogjakarta" sticks out at bottom right (from another sheet).
-- Nota, page 7 (last). Signatures are copied ("w.g." = was getekend). Secretary's name uncertain.
-- Last leaf of the Nota copy: certification that the copy is true. Rest of the page blank.
+Page 1 is the covering letter; pages 2–9 are the copy of the Nota, with its certification. The covering letter was registered only on 5 April 1887.
 :::
 
 []{.page .unprinted n=1}Aan de Hollandsche Maatschappij \

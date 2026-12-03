@@ -23,6 +23,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The faire-part for the Bern geologist Bernhard Studer, a foreign member, with its address panel."
+    "summary": "The faire-part for the Bern geologist Bernhard Studer, a foreign member, with its address panel.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 9 Mei 1887 n° 216.",
+            "note": "Printed death notice (faire-part) with black border. Registration \"Ent. 9 Mei 1887 n° 216\". Bosscha's condolences of 16 May 1887 are another photo. Small capitals of the names rendered as ordinary capitals."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "BERN 4.V.87.–1 BRF.",
+            "note": "Outside of the folded Studer death notice (address panel). Postmarks BERN 4.V.87 BRF. EXP. and HAARLEM [6] MEI [87] 2-[...] N."
+        }
+    ]
 }

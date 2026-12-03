@@ -1,14 +1,5 @@
 # Van Eeden proposes a new list of the plants of the Indies
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1 of a proposed prize question, headed in another hand "Ingezonden door den Heer F. W. van Eeden. 3 Maart 1885": a new list of the plants of the Dutch East Indies as a prodromus for a new edition of Miquel's Flora. The same hand as the Beijerinck nomination of 1887 in 444-167, which confirms that attribution. Several words tentative. Continues on the next photo.
-- Page 2 (last) of Van Eeden's proposed prize question of 3 March 1885.
-:::
-
 []{.page .unprinted n=1}Ingezonden door den Heer \
 F. W. van Eeden. 3 Maart 1885.
 

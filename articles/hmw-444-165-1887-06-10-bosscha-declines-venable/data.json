@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "A draft first written as an acceptance and then corrected into a refusal of Venable's exchange."
+    "summary": "A draft first written as an acceptance and then corrected into a refusal of Venable's exchange.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, ce 10 Juin 1887",
+            "note": "On the Société's printed letterpaper. A draft first written as an acceptance of exchange, then corrected into a refusal (\"le regret ... devoir\"; the struck passage promised the Archives from vol. XXII). The interlinear correction and the marginal \"d'adhérer à la proposition que vous lui\" are in a small hand; \"l'épuisement\" is a guess. Registration \"Ent. 10 Juni 1887 n° 224\". At top, the registration \"Ent. 10 Nov. 1887 n° 286\" belongs to the sheet behind."
+        }
+    ]
 }

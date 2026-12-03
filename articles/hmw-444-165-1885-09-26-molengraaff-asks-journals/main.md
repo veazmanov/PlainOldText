@@ -1,11 +1,7 @@
 # Molengraaff asks to borrow two journals
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1. Only the first page was photographed; the identification rests on the follow-up letters. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1, on pale green paper; a fast, small hand, many words tentative. Thanks Bosscha and his wife for days spent at their house, and asks whether two journals are in the library of the "Haarlemsch Genootschap" (Hollandsche Maatschappij) and could be borrowed. A pencil registration on the sheet behind shows through at top.
+Only the first page was photographed; the identification rests on the follow-up letters.
 :::
 
 []{.page .unprinted n=1}Utrecht 26 Sept. 85

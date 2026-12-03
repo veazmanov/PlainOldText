@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "An Amsterdam gold and silver refinery reports on two gold pieces Bosscha brought in, assayed by J. B. & J. J. Schoene."
+    "summary": "An Amsterdam gold and silver refinery reports on two gold pieces Bosscha brought in, assayed by J. B. & J. J. Schoene.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 2 Juli 1887 n° 239",
+            "note": "Printed letterhead of a gold/silver refinery. About two gold pieces brought by Bosscha (assay and smelting by J. B. & J. J. Schoene, assayers, Rokin). Pencil \"49\" in left margin. Registration \"Ent. 2 Juli 1887 n° 239\". A letter dated \"Berlin le 21 juillet 1887\" and the \"Nota van de Vereeniging voor Oud[...]\" lie underneath. The last word, \"Wanneer\", is a catchword: the letter continues on the next photo (signed W. A. van Dorp)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Wanneer u met",
+            "note": "Second page of van Dorp's letter of 1 July 1887 (another photo). Page 1 shows through."
+        }
+    ]
 }

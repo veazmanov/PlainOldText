@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Noord-Brabant society forwards the Foreign Minister's letter of 19 March 1887: Spain will not lend the Van Deventer plans but will help an expert sent to copy them in Madrid."
+    "summary": "The Noord-Brabant society forwards the Foreign Minister's letter of 19 March 1887: Spain will not lend the Van Deventer plans but will help an expert sent to copy them in Madrid.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "'s Bosch. 1 Juli 1887",
+            "note": "On squared paper. Encloses a further Foreign Affairs letter on the Van Deventer maps (the copy dated 's Gravenhage 19 Maart 1887 lies on top). Registration \"Ent. 2 Juli 1887 n° 240\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ministerie van Buitenlandsche",
+            "note": "Copy enclosed with the Noord-Brabant society's letter of 1 July 1887 (another photo). Spain refuses the loan of the Van Deventer plans but offers facilities for copying them in Madrid."
+        }
+    ]
 }

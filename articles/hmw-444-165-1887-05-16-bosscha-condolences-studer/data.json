@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha's condolences to G. Studer."
+    "summary": "Bosscha's condolences to G. Studer.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, ce 16 Mai 1887",
+            "note": "On the Société's printed letterpaper. Condolences on the death of Bernhard Studer (geologist, d. 2 May 1887), a foreign member. Registration \"Ent. 17 Mei 1887 n° 217\"."
+        }
+    ]
 }

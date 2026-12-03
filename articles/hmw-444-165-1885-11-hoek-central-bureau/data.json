@@ -21,6 +21,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "P. P. C. Hoek's rules for subscribing to and sending through the Dutch scientific central bureau for the international exchange of publications."
+    "summary": "P. P. C. Hoek's rules for subscribing to and sending through the Dutch scientific central bureau for the international exchange of publications.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 24 Dec. 1885 n° 54.",
+            "note": "Rules of subscription and dispatch of the Dutch scientific central bureau for the international exchange of publications, written as a fair copy (autograph lithograph?) and signed \"P. P. C. Hoek\". Registration \"Ent. 24 Dec. 1885 n° 54\". Underlinings as in the original."
+        }
+    ]
 }

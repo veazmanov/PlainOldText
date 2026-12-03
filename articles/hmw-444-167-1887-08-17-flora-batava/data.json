@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Interior Ministry sends parts 277 and 278 of Flora Batava."
+    "summary": "The Interior Ministry sends parts 277 and 278 of Flora Batava.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Bedankt 25 Aug. 1887 n° 259",
+            "note": "Printed ministry form, body in violet ink. Sends parts 277–278 of \"Flora Batava\". Registration \"Ent. 20 Aug. 1887 n° 258\"; acknowledgement \"Bedankt 25 Aug. 1887 n° 259\" at top. Signature illegible."
+        }
+    ]
 }

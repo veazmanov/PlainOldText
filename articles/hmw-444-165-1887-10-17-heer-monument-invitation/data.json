@@ -25,6 +25,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "German",
-    "summary": "The Zürich committee's invitation to the unveiling of Oswald Heer's monument on 22 October 1887 and its printed accounts."
+    "summary": "The Zürich committee's invitation to the unveiling of Oswald Heer's monument on 22 October 1887 and its printed accounts.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Tit. Das unterzeichnete",
+            "note": "Printed invitation card to the unveiling of the Oswald Heer monument, Zürich, 22 October 1887. Transcribed largely from OCR; the registration at top (probably \"Ent. 30 October 1887 n° 280\") is hard to read. Behind lies the committee's circular of 17 October (next photo)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 30 October 1887 n° 280.",
+            "note": "Printed circular (\"P. P.\") with the monument's accounts. Registration \"Ent. 30 October 1887 n° 280\". Bosscha answered on 2[?] October (another photo)."
+        }
+    ]
 }

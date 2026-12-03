@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Directors' condolences on the death of J. R. T. Ortt."
+    "summary": "The Directors' condolences on the death of J. R. T. Ortt.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, den 19 Juni 1887",
+            "note": "Condolences on the death of Jhr. J. R. T. Ortt Meermalen [?], a Director. Answers the death notice another photo. Registration \"Exh. 20 Juni 1887 n° 234\". Surnames uncertain."
+        }
+    ]
 }

@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha accepts Kiev's proposal; the Archives will be sent from vol. XXII."
+    "summary": "Bosscha accepts Kiev's proposal; the Archives will be sent from vol. XXII.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, ce 10 Juin 1887",
+            "note": "On the Société's printed letterpaper. Accepts Kiev's proposal of 20 March (No. 479) for an exchange of publications; the Archives will be sent from vol. XXII. Registration \"Ent. 10 Juni 1887 n° 222\". Kiev's printed letter is the next photo."
+        }
+    ]
 }

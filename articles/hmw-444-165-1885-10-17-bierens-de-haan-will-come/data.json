@@ -28,6 +28,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "A short note: Bierens de Haan would rather talk it over and will come on Monday by the 11 o'clock train."
+    "summary": "A short note: Bierens de Haan would rather talk it over and will come on Monday by the 11 o'clock train.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Exh. 18 October n° 26",
+            "note": "Small note: since he would like to discuss things in person, he will come to Haarlem on Monday by the 11 o'clock train. Registration \"Exh. 18 October n° 26 / beantw. per briefkaart 28 Oct. n° 25\" (numbers as written). Behind: a list of Huygens letters (\"Lettres à ..., 8 Fevr. 1663\") on lined paper."
+        }
+    ]
 }

@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Edmond de Reynier, ship's doctor on a Rotterdamsche Lloyd steamer, asks for an address in Batavia or Surabaya where he could get live birds for the Neuchâtel museum."
+    "summary": "Edmond de Reynier, ship's doctor on a Rotterdamsche Lloyd steamer, asks for an address in Batavia or Surabaya where he could get live birds for the Neuchâtel museum.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "A bord du Navire Utrecht",
+            "note": "Outer side of a folded sheet: right = p. 1, left = p. 4 (last, signed). Inner pages on the next photo. Registration \"Ent. 30 Oct. 1887 n° 2[8]6\" [?] (the Göttingen form also has 286; one of the readings is wrong). Pencil sums below the signature. His uncle Louis de Coulon was director of the Neuchâtel museum."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "châtel (Suisse) m'a dit",
+            "note": "Inner pages (pp. 2–3) of De Reynier's letter (outer pages on the previous photo). He is ship's doctor on a Rotterdamsche Lloyd steamer and asks for an address in Batavia or Surabaya where he could get live birds to bring back for the Neuchâtel museum."
+        }
+    ]
 }

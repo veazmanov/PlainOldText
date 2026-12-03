@@ -1,14 +1,5 @@
 # No subsidy: the Huygens edition comes first
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1. Answers Van Bemmelen's letter of 4 Oct. 1885: because of Van Tets's absence he could only raise the subsidy the day before yesterday; the chances are small, as the Directors, generous as they are, will be hard to move away from their own publications. Registration "Exh. 7 October n° 9". Continues on the next photo, where the Huygens edition is given as the reason.
-- Page 2 (last) of Bosscha's letter of 7 Oct. 1885: the Maatschappij's own publications are about to grow considerably through the edition of Huygens's works, so the Directors will not take funds from them for the zoological society's journal. Facing page blank.
-:::
-
 []{.page .unprinted n=1}Haarlem 7 October 1885. \
 Exh. 7 October n° 9.
 

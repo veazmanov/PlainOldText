@@ -1,13 +1,5 @@
 # The Walloon commission asks for its last instalment
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed letterhead with seal; No. 2002 [?]. Asks for the last instalment of the f 100 annual grant voted in April 1885 for three years, enclosing a receipt. Answered by Bosscha on 8 Oct. (another photo). Registration "Ent. 30 October 1887 n° 275".
-:::
-
 []{.page .unprinted n=1}COMMISSION POUR L'HISTOIRE DES ÉGLISES WALLONNES.
 
 No. 2002 [?].                     LEIDE, le 6 Octobre 1887 \

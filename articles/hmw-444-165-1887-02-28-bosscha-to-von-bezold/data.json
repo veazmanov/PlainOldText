@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "German",
-    "summary": "Bosscha thanks von Bezold and offers the Verhandelingen in exchange."
+    "summary": "Bosscha thanks von Bezold and offers the Verhandelingen in exchange.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, den 28 Februari 1887",
+            "note": "On the Maatschappij's Dutch printed letterpaper. Thanks for the results of the Prussian meteorological observations for 1885 and offers the Verhandelingen in exchange. Registration \"Ent. 1 Maart 1887 n° 206\". Page 1; continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "ihre periodische Schriften",
+            "note": "Page 2 (last) of the letter to von Bezold of 28 Feb. 1887."
+        }
+    ]
 }

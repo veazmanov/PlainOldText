@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "J. C. van den Berg asks to use the Philosophical Transactions for his dissertation and to be sent the Memorie of Bologna."
+    "summary": "J. C. van den Berg asks to use the Philosophical Transactions for his dissertation and to be sent the Memorie of Bologna.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Gorcum 10 September 1885",
+            "note": "Asks to use the library — the Philosophical Transactions for his dissertation — and to be sent the Memorie di Bologna, series III, vols. 1–3. Registration \"Exh. 21 Sept. 1885 n° 1. S.\" Answered by Bosscha on 21 Sept. (another photo)."
+        }
+    ]
 }

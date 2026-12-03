@@ -1,12 +1,7 @@
 # Treub on Teylers and his Buitenzorg plans
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 1. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Another private letter from Treub, outer side of a folded sheet: right = p. 1 (6 June 1887), left = last page with signature. Inner pages on the next photo. About Teylers' reply to his Buitenzorg plans. The continuation of the 12 June note (another photo) was not found here.
-- Inner pages (pp. 2–3) of Treub's letter of 6 June 1887 (outer pages another photo). Struck passage on p. 2 read tentatively. Treub's own "(!)" after "bieden".
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 1.
 :::
 
 []{.page .unprinted n=1}Voorschoten \

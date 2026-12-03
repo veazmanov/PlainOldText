@@ -27,6 +27,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Back from three months abroad, a Utrecht doctor asks what became of the paper with plates he gave the acting Secretary five months earlier."
+    "summary": "Back from three months abroad, a Utrecht doctor asks what became of the paper with plates he gave the acting Secretary five months earlier.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Utrecht, 8 Oct.",
+            "note": "Page 1, cramped hand; readings tentative throughout. About five months earlier he had given the then acting Secretary a paper for the Archives, with plates; he has been abroad for three months and asks how matters stand. Registration \"Exh. 21 October 1885 n° 30 / beantwoord 21 October 1885 n° 31\", with a note \"het stuk is bij Lorentz [?]\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "zien ik nu reeds",
+            "note": "Page 2 (last) of the Utrecht letter of 8 Oct. 1885. The signature, read as \"Dr. Selljager\", is uncertain."
+        }
+    ]
 }

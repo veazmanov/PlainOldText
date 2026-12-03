@@ -1,13 +1,7 @@
 # Schols on prize questions in geodesy
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3. A page between p. 1 and p. 2 seems to be missing. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Date line cut off at top of photo ("Delft 2[?] April 1887"). Pencil "4" top right (later numbering). Reply to Bosscha's letter of the 17th about prize questions in geodesy. Continues on the next page.
-- Inner pages of Schols's letter (first page another photo, last page another photo). The left page starts mid-sentence, so a page before it may be missing. At far left, the last page of Lorentz's letter of 2 May 1887 is visible (not transcribed again). Names "Heuvelink" and "Wildeboer" uncertain.
-- Last page of Schols's letter. Its pages 2–3 were photographed afterwards (another photo); the page between p. 1 and p. 2 seems missing.
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3. A page between p. 1 and p. 2 seems to be missing.
 :::
 
 []{.page .unprinted n=1}Delft 2[?] April 1887.

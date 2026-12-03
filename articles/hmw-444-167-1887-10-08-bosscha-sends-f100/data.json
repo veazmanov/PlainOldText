@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha acknowledges the Bulletin and sends the f 100 in banknotes."
+    "summary": "Bosscha acknowledges the Bulletin and sends the f 100 in banknotes.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, den 8en October 1887",
+            "note": "Acknowledges part 5 of vol. 3 of the Commission's Bulletin and sends f 100 in banknotes against its receipt. Du Rieu's acknowledgement is another photo. Registration \"Ent. 30 Oct. 1887 n° 276\"."
+        }
+    ]
 }

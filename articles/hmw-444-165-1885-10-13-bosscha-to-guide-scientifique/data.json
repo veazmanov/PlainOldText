@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha's own description of the Société hollandaise for a guide to learned societies, sending the programme but declining an exchange with the guide."
+    "summary": "Bosscha's own description of the Société hollandaise for a guide to learned societies, sending the programme but declining an exchange with the guide.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Exh. 13 October 1885 n° 19",
+            "note": "Page 1. Bosscha's own description of the Société hollandaise for a French guide to learned societies: founded in 1752 by amateurs of Haarlem, it is run by directors chosen among the aristocracy by birth, wealth or position, with sixty national and as many foreign members. Footnote 1) at bottom keyed to \"directeurs\". Registration \"Exh. 13 October 1885 n° 19\". Continues on the next photo. The surname \"Parche\" is uncertain."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "néerlandaises des Sciences",
+            "note": "Page 2 (last) of the letter of 13 Oct. 1885: sends the programme for 1885 but declines an exchange, since the Society's many foreign exchanges force it to limit exchanges with editors of reviews and journals."
+        }
+    ]
 }

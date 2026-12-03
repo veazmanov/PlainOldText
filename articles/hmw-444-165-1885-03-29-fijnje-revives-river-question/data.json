@@ -27,6 +27,27 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "From Nijmegen, the writer of the 1884 prize question proposes it again in another form, aimed at deepening and improving the rivers, and encloses a draft."
+    "summary": "From Nijmegen, the writer of the 1884 prize question proposes it again in another form, aimed at deepening and improving the rivers, and encloses a draft.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Nymegen 29 Maart 1885",
+            "note": "Squared paper, careful hand. Page 1. Prize question III of May 1884, on a microscopic study of river subsoils, had been voted down; he proposes to revive it in another form, for the deepening and improvement of the rivers. \"Bij\" at bottom right is a catchword."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Bij brief van",
+            "note": "Page 2 (last) of the Nijmegen letter of 29 March 1885, quoting Baumhauer's reply of 7 June 1884; the enclosed draft prize question is the next photo. Signature uncertain: read as \"H. F. Fijnje\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ontwerp Prijsvraag.",
+            "note": "The draft prize question enclosed with the Nijmegen letter of 29 March 1885, on squared paper in the same hand."
+        }
+    ]
 }

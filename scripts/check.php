@@ -1,8 +1,8 @@
 <?php
 // ./scripts/check.php
 // Checks the articles before they are published; ./deploy runs it after building and stops if it finds an error.
-// Errors: a data.json that doesn't parse, a missing, malformed or duplicate id, an unknown category, collection,
-// tag or person, a malformed date, a scan that isn't in the local scans folder, a Markdown table run together onto
+// Errors: a data.json that doesn't parse, a missing, malformed or duplicate id, an unknown category, status,
+// collection, tag or person, a malformed date, a scan that isn't in the local scans folder, a Markdown table run together onto
 // one line, and the editor's notes and translations (scripts/check-notes.php, scripts/check-translations.php).
 // Warnings (printed, but not stopping a deploy): collections without a source or copyright, letters in a dated
 // collection without a date_sort, articles whose scans folder isn't on this computer.
@@ -34,6 +34,9 @@ $read_json = function ($file, $where) use ($error) {
 preg_match('/\$categories = \[(.*?)\];/s', file_get_contents("$root/html/data.php"), $m);
 preg_match_all("/'([a-z-]+)'\s*=>/", $m[1] ?? '', $m);
 $categories = $m[1];
+preg_match('/\$statuses = \[(.*?)\];/s', file_get_contents("$root/html/data.php"), $m);
+preg_match_all("/'([a-z-]+)'\s*=>/", $m[1] ?? '', $m);
+$statuses = $m[1];
 
 $collections = $read_json("$articles/collections.json", 'collections.json') ?? [];
 $tags = $read_json("$articles/tags.json", 'tags.json') ?? [];
@@ -100,6 +103,10 @@ foreach (glob("$articles/*", GLOB_ONLYDIR) as $dir) {
     $category = $data['category'] ?? 'newspaper';
     if (!in_array($category, $categories, true)) {
         $error($slug, "category '$category' is not one of " . implode(', ', $categories));
+    }
+
+    if (isset($data['status']) && !in_array($data['status'], $statuses, true)) {
+        $error($slug, "status '{$data['status']}' is not one of " . implode(', ', $statuses));
     }
 
     $key = $data['collection'] ?? null;

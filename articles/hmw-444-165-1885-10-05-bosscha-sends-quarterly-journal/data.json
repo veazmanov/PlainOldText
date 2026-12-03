@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha sends Molengraaff vols. 19–22 of the Quarterly Journal by rail and asks for the enclosed receipt to be signed and returned."
+    "summary": "Bosscha sends Molengraaff vols. 19–22 of the Quarterly Journal by rail and asks for the enclosed receipt to be signed and returned.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 5 October 1885",
+            "note": "Sends vols. 19–22 of the Quarterly Journal of the Geological Society by Hollandsche spoorweg [?] and asks for the enclosed receipt to be signed and returned. Registration \"Exh. 5 Oct. 1885 n° 6\"."
+        }
+    ]
 }

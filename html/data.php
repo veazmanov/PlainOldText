@@ -136,6 +136,14 @@ $categories = [
     'document'     => 'Documents',
 ];
 
+// Values for "status" in data.json: how far a transcription has been checked, shown under its dateline. An article
+// without one says nothing about it.
+$statuses = [
+    'draft'     => 'Draft transcription, not yet checked against the scans',
+    'checked'   => 'Checked against the scans',
+    'proofread' => 'Checked against the scans by a second reader',
+];
+
 // The built editions of an article, default first: [id => ['label', 'html', 'md']].
 // translation.md is an English translation shown beside the text (article_translation()), not an edition.
 function article_editions($uri)
@@ -241,6 +249,8 @@ foreach ($sources['articles'] as $article) {
         'collection' => $json_data['collection'] ?? null,
         // A letter's addressee, shown with its writer on its collection's contents ("Bartsch → Müller")
         'recipient'  => $json_data['recipient'] ?? null,
+        // How far the transcription has been checked: a key of $statuses, or null
+        'status'     => $json_data['status'] ?? null,
         // Who wrote it and who it was addressed to, as keys of articles/people.json (see people.php); "author" and
         // "recipient" stay as the text gives them, for the dateline and citation
         'from'       => array_values(array_filter(array_map('strval', (array) ($json_data['from'] ?? [])))),
@@ -299,6 +309,9 @@ foreach ($sources['collections'] ?: [] as $key => $c) {
         'english_translation' => $c['english_translation'] ?? '',
         // How the parts were ordered and dated, when "order" is "date" (see below)
         'method'           => $c['method'] ?? '',
+        // How the parts were transcribed (spelling, line breaks, the marks used), shown with each part's source note
+        // rather than repeated in every part's .md
+        'conventions'      => $c['conventions'] ?? '',
         // "date": the letters in date order (their date_sort), after the parts without one (a preface); the
         // edition's own order, the folders', is kept as edition_members and linked from the contents
         'order'       => $c['order'] ?? null,

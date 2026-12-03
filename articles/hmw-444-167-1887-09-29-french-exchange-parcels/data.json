@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Ministry forwards nine parcels of books from the French commission for international exchanges."
+    "summary": "The Ministry forwards nine parcels of books from the French commission for international exchanges.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "MINISTERIE VAN BINNENLANDSCHE ZAKEN.",
+            "note": "Printed ministry form. Sends nine parcels of books from the French Commission for international exchanges, Paris. Registration \"Ent. 30 Sept. 1887 n° 268\"; \"beantwoord 30 October [?] n° 269 met bericht van ontvangst\". Number after \"No\" unclear. Signature illegible."
+        }
+    ]
 }

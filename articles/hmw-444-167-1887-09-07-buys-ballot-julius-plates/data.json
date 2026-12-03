@@ -27,6 +27,27 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Buys Ballot asks whether the plates for his assistant V. A. Julius's dissertation on the radiation of burning elements could be made in Haarlem, so that an extract could appear in the Archives."
+    "summary": "Buys Ballot asks whether the plates for his assistant V. A. Julius's dissertation on the radiation of burning elements could be made in Haarlem, so that an extract could appear in the Archives.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Utrecht 7 Sept. 87",
+            "note": "Page 1. On behalf of his assistant Julius (V. A. Julius, who took his doctorate at Utrecht in 1888 on the radiant energy of burning elements by wavelength), asks whether the plates — one showing his apparatus, one a graphical representation — could be ... (continues). Registration \"Ent. 7 Sept. 1887 n° 265\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "zijner uitkomsten of",
+            "note": "Left page concludes the 7 Sept. request (another photo); signed on p. 3 (another photo). Right page is Bosscha's reply of 10 Sept. 1887, registered \"Ent. 10 Sept. 1887 n° 266\", continued on the next photo. \"ingewikkeld [?]\" in the right page is a weak reading."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Dankbaar zal ik",
+            "note": "Page 3 (last) of the letter about Julius's dissertation plates (another photo, another photo). \"Engelman\" = Th. W. Engelmann, Utrecht physiologist."
+        }
+    ]
 }

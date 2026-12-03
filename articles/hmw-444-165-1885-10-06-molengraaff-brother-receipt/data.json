@@ -22,6 +22,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "With Molengraaff away in Germany, his brother sends back the receipt."
+    "summary": "With Molengraaff away in Germany, his brother sends back the receipt.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Utrecht 6 Oct. 85",
+            "note": "His brother is in Germany; encloses the receipt he left behind and will give him the receipt Bosscha sent when he returns. Signature read only as \"Molengraaff\"; initials not legible. Registration \"Exh. 7 October 1885 n° 11\"."
+        }
+    ]
 }

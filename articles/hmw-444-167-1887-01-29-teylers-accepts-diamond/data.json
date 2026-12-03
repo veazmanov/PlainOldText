@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Teylers Stichting accepts the diamond offered on 21 January."
+    "summary": "Teylers Stichting accepts the diamond offered on 21 January.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 29 January 1887.",
+            "note": "Teylers accepts the gift of a remarkable diamond. \"l. s.\" after the signature. Registration \"Ent. 30 Januari 1887 n° 203\"."
+        }
+    ]
 }

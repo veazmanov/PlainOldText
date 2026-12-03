@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The private letter Treub sent to Bosscha with his official request."
+    "summary": "The private letter Treub sent to Bosscha with his official request.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "'S LANDS-PLANTENTUIN. Voorschoten",
+            "note": "Private covering letter sent with the official request of the same date. Printed \"'s Lands-Plantentuin\" letterhead, \"Buitenzorg (Java)\" struck. Continues on the next photo."
+        }
+    ]
 }

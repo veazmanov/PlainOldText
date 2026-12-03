@@ -1,16 +1,5 @@
 # Treub asks the Maatschappij to support a laboratory at Buitenzorg
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 3; p. 4 = photo 4. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed letterhead "'s Lands-Plantentuin, Buitenzorg (Java)", place struck and replaced by "Voorschoten bij Leiden". Page 1 of Treub's request about the Buitenzorg laboratory (answered 19 June 1887, another photo). "circulaire" at bottom right is a catchword. Registration "Ent. 19 Juni 1887 n° 231 D."
-- Page 2 of Treub's letter of 12 June 1887. Lower lines run downhill and are tentative in places. At right, an address leaf "H. H. Directeuren der Hollands[che ...]" sticks out.
-- Page 3 of Treub's letter of 12 June 1887. The underlining of the fund proposal is in the original.
-- Page 4 (last) of Treub's letter of 12 June 1887.
-:::
-
 []{.page .unprinted n=1}'S LANDS-PLANTENTUIN. \
 No.        Voorschoten bij Leiden ~~BUITENZORG (JAVA)~~ 12 Juni 1887.
 

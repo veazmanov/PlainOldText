@@ -281,7 +281,7 @@ function inline_markdown($s)
 // parts were ordered and dated; "date_note": how a letter's sort date was arrived at; "date_to_check": what is unsure.
 function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'])
 {
-    $labels = ['source' => 'Source', 'transcribed_from' => 'Transcribed from', 'copyright' => 'Copyright',
+    $labels = ['source' => 'Source', 'transcribed_from' => 'Transcribed from', 'conventions' => 'Conventions', 'copyright' => 'Copyright',
         'english_translation' => 'English translation', 'method' => 'Method', 'date_note' => 'Method', 'date_to_check' => 'To check'];
     $paras = '';
     foreach ($fields as $field) {
@@ -356,7 +356,7 @@ function render_collection($key)
             . ($c['subtitle'] ? '<p class="subtitle">' . h($c['subtitle']) . '</p>' : ''),
         'dateline'    => dateline(['<span class="dateline-pub">' . h($c['author'] ?: $c['pub']) . '</span>', '<span>' . h($c['date']) . '</span>']),
         'summary'     => $c['summary'],
-        'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'copyright', 'method']) . date_checks($c)),
+        'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'conventions', 'copyright', 'method']) . status_summary($c) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
         'github_url'  => $github_repo . '/blob/main/articles/collections.json',
         'map_url'     => $c['map'],
@@ -396,6 +396,28 @@ function contents_reference($c, $part)
         . '</p>';
 }
 
+// Under an article's dateline: how far its transcription has been checked ($statuses in data.php); '' for none
+function status_line($status)
+{
+    global $statuses;
+    return isset($statuses[$status]) ? '<p class="status-line status-' . h($status) . ' sans">' . h($statuses[$status]) . '</p>' : '';
+}
+
+// In a collection's panel: how many of its parts are at each status ("Status: 63 of 63 are draft transcriptions…")
+function status_summary($c)
+{
+    global $metadata, $statuses;
+    $counts = array_count_values(array_filter(array_map(fn($slug) => $metadata[$slug]['status'], $c['members'])));
+    $total = count($c['members']);
+    $lines = [];
+    foreach ($statuses as $status => $label) {
+        if (!empty($counts[$status])) {
+            $lines[] = ($counts[$status] === $total ? 'All ' . $total : $counts[$status] . ' of ' . $total) . ': ' . lcfirst($label);
+        }
+    }
+    return $lines ? '<p><span class="sans">Status:</span> ' . h(implode('; ', $lines)) . '.</p>' : '';
+}
+
 // An article's "page" as it is shown (HTML): page numbers get "p." or "pp." ("p.&nbsp;97", "pp.&nbsp;3–4"); anything
 // else, such as the photographs or scans of archive material ("photos 1–2", "scans 84–85"), is shown as it is
 function page_reference($page)
@@ -430,7 +452,7 @@ function collection_nav($uri)
 
 function render_article($uri, $scans_open = false)
 {
-    global $metadata, $articles_base, $site_name, $site_url, $github_repo;
+    global $metadata, $collections, $articles_base, $site_name, $site_url, $github_repo;
     $meta = $metadata[$uri];
     // The article's stable URL, which its citation, links and canonical tag use
     $slug_url = '/stable/' . $meta['id'];
@@ -516,7 +538,10 @@ function render_article($uri, $scans_open = false)
         // One note: the source (from data.json), then how the text was transcribed and the editorial
         // notes of the files shown. The translation alone leaves out the text's, which are about the transcription.
         [$file_note, $content] = split_editorial_note($content);
-        $source_note = source_note($meta, $translation_only ? ['source', 'date_note', 'date_to_check'] : ['source', 'transcribed_from', 'date_note', 'date_to_check']) . $file_note;
+        $source_note = source_note($meta, $translation_only ? ['source', 'date_note', 'date_to_check'] : ['source', 'transcribed_from', 'date_note', 'date_to_check'])
+            // The collection's transcription conventions, about the text (so not beside a translation alone)
+            . ($meta['collection'] !== null && !$translation_only ? source_note($collections[$meta['collection']], ['conventions']) : '')
+            . $file_note;
         $content = apply_editor_notes($content, $meta['notes'], $translation_only ? 'translation' : $edition_id);
         if ($translation_shown) {
             [$translation_note, $translation_html] = split_editorial_note(file_get_contents($translation['html']));
@@ -548,7 +573,7 @@ function render_article($uri, $scans_open = false)
         ]),
         'context'      => ($collection
             ? '<p class="collection-line sans">Part of <a href="/stable/' . h($collection['id']) . '"><em>' . h($collection['title']) . '</em></a></p>'
-            : '') . people_line($meta) . tag_line($meta['tags']) ?: null,
+            : '') . people_line($meta) . status_line($meta['status']) . tag_line($meta['tags']) ?: null,
         'summary'      => $meta['summary'],
         'source_note'  => gemini_links($source_note),
         'citation'     => chicago_citation($meta, $site_url . $slug_url . $edition_query),

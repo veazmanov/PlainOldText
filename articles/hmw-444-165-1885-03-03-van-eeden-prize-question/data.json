@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "F. W. van Eeden proposes as a prize question a new list of the plants of the Dutch East Indies, a prodromus towards a new edition of Miquel's Flora."
+    "summary": "F. W. van Eeden proposes as a prize question a new list of the plants of the Dutch East Indies, a prodromus towards a new edition of Miquel's Flora.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ingezonden door den Heer",
+            "note": "Page 1 of a proposed prize question, headed in another hand \"Ingezonden door den Heer F. W. van Eeden. 3 Maart 1885\": a new list of the plants of the Dutch East Indies as a prodromus for a new edition of Miquel's Flora. The same hand as the Beijerinck nomination of 1887 in 444-167, which confirms that attribution. Several words tentative. Continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "worde voorbereid.",
+            "note": "Page 2 (last) of Van Eeden's proposed prize question of 3 March 1885."
+        }
+    ]
 }

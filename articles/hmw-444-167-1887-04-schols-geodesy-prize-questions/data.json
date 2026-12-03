@@ -27,6 +27,27 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Schols answers Bosscha's letter of the 17th asking for prize questions in geodesy."
+    "summary": "Schols answers Bosscha's letter of the 17th asking for prize questions in geodesy.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "April 1887. Geachte",
+            "note": "Date line cut off at top of photo (\"Delft 2[?] April 1887\"). Pencil \"4\" top right (later numbering). Reply to Bosscha's letter of the 17th about prize questions in geodesy. Continues on the next page."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "om in te leveren.",
+            "note": "Inner pages of Schols's letter (first page another photo, last page another photo). The left page starts mid-sentence, so a page before it may be missing. At far left, the last page of Lorentz's letter of 2 May 1887 is visible (not transcribed again). Names \"Heuvelink\" and \"Wildeboer\" uncertain."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "aflees mikroskopen niet",
+            "note": "Last page of Schols's letter. Its pages 2–3 were photographed afterwards (another photo); the page between p. 1 and p. 2 seems missing."
+        }
+    ]
 }

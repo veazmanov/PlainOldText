@@ -28,6 +28,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha tells Bierens de Haan that the Directors will look kindly on printing the list of letters to and from Huygens, and asks him to send it."
+    "summary": "Bosscha tells Bierens de Haan that the Directors will look kindly on printing the list of letters to and from Huygens, and asks him to send it.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 7 October 1885",
+            "note": "Bosscha thinks the Directors will look favourably on a proposal, raised at the Huygens commission's last meeting, to print the list of the letters to Huygens (the later \"Liste alphabétique de la correspondance de Christiaan Huygens\", 1886), and asks Bierens de Haan to send him the list. Registration \"Exh. 7 October n° 10\". Left page blank."
+        }
+    ]
 }

@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Weyenbergh's father has searched his son's library in vain for the works meant for the Córdoba academy."
+    "summary": "Weyenbergh's father has searched his son's library in vain for the works meant for the Córdoba academy.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, 16 Dec. 1885.",
+            "note": "Squared paper. Page 1. Bosscha had sent a list of works which, according to a letter of Prof. Baumhauer, were sent last year to his son and are now missing at the Academia Nacional de Ciencias in Córdoba; he and his daughter searched his son's library in vain. Registration \"Exh. 17 Dec. 1885 n° 51\". The year in the dateline is written over."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "bij die van mijnen zoon",
+            "note": "Page 2 (last) of Weyenbergh's letter of 16 Dec. 1885. \"De Heer Conil\" = P. A. Conil, secretary of the Córdoba academy."
+        }
+    ]
 }

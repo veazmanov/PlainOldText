@@ -1,12 +1,7 @@
 # Bosscha declines to pay for the plates
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo ?; p. 2 = photo 2; p. 3 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Left page concludes the 7 Sept. request (another photo); signed on p. 3 (another photo). Right page is Bosscha's reply of 10 Sept. 1887, registered "Ent. 10 Sept. 1887 n° 266", continued on the next photo. "ingewikkeld [?]" in the right page is a weak reading.
-- Pages 2–3 (end) of Bosscha's reply on Julius's plates (p. 1 is the right page of another photo). The precedent cited is "den heer Went" [?] — possibly F. A. F. C. Went, whose dissertation appeared in 1886. Signed with initials/paraph.
+Pages: p. 1 = photo ?; p. 2 = photo 2; p. 3 = photo 2.
 :::
 
 []{.page .unprinted n=1}Haarlem 10 Sept. 1887. \

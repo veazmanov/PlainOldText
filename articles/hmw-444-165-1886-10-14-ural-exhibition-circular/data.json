@@ -30,6 +30,39 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Ural Society of Amateurs of Natural Sciences at Ekaterinburg announces the Siberian-Ural Scientific and Industrial Exhibition of 1887, with its site plan, German programme and French prospectus."
+    "summary": "The Ural Society of Amateurs of Natural Sciences at Ekaterinburg announces the Siberian-Ural Scientific and Industrial Exhibition of 1887, with its site plan, German programme and French prospectus.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "SOCIÉTÉ OURALIENNE D'AMATEURS des",
+            "note": "Printed circular, p. 1, with the address and number filled in by hand. Date \"2 (14) Octobre 1886\" (Old and New Style). Registration \"Ent. 15 december 1886 n° 193\". Continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "au-dessus des moyens",
+            "note": "Pages 2–3 (end) of the printed circular (p. 1 is the previous photo). The left page is curved in the photo, so lines run into one another; the order of the text was reconstructed."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "ПЛАНЪ общаго расположенія зданій Сибирско-Уральской научно-промышленной выставки 1887 года. въ г. Екатеринбургѣ.",
+            "note": "Printed site plan of the Siberian-Ural Scientific and Industrial Exhibition of 1887, enclosed with the Société Ouralienne's circular. Only the title and legend are transcribed (pre-reform spelling kept); the plan itself is shown in the photo. The printer's lines at the foot are too small to read."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Уральское общество любителей",
+            "note": "Title page of the printed German programme of the 1887 exhibition, enclosed with the circular of 2 (14) October 1886. Violet oval stamp of the society (\"Уральское общество любителей естествознанія въ Екатеринбургѣ\") with a date in the centre, \"14 [...] 86\" [?]. Only this first page was photographed."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "EXPOSITION SCIENTIFIQUE ET",
+            "note": "Printed French prospectus of the 1887 Ekaterinburg exhibition (one sheet). Russian printer's lines at the foot: \"Печат. дозв. Полицiймейстеръ Баронъ Таубе.\" and \"Типографiя А. П. Мѣрной и Е. К. Кравевой\" [?]. A second copy follows (another photo)."
+        }
+    ]
 }

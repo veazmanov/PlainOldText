@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha returns Zaaijer's paper on whether arsenic preserves corpses, which has grown into a monograph, and suggests a résumé instead."
+    "summary": "Bosscha returns Zaaijer's paper on whether arsenic preserves corpses, which has grown into a monograph, and suggests a résumé instead.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, 30 Nov. 1885",
+            "note": "Page 1. Returns the copy of Zaaijer's paper (on whether arsenic has a preservative effect on corpses), which has grown into a monograph and would need much work to become an article for the Archives; suggests a résumé of his own research. Continues on the next photo. No registration mark seen."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "een overzicht, dat",
+            "note": "Pages 2–3 (end) of Bosscha's letter of 30 Nov. 1885 to Zaaijer."
+        }
+    ]
 }

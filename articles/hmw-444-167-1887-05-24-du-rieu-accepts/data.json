@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "W. N. du Rieu accepts his election as a member, for which Enschedé had proposed him."
+    "summary": "W. N. du Rieu accepts his election as a member, for which Enschedé had proposed him.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 25 Mei 1887 n° 219",
+            "note": "Accepts election as member (proposed by Enschedé, another photo). Registration \"Ent. 25 Mei 1887 n° 219\"."
+        }
+    ]
 }

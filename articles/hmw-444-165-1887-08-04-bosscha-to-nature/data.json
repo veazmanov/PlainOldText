@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The first page of a heavily corrected draft presenting the Archives néerlandaises to the editor of Nature."
+    "summary": "The first page of a heavily corrected draft presenting the Archives néerlandaises to the editor of Nature.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, ce 4 Août 1887",
+            "note": "On the Société's printed letterpaper. Page 1 of a heavily corrected draft presenting the Archives néerlandaises to Nature; continues on a page not identified yet. Day written over (\"4\" over another digit). Registration \"Ent. 4 Aug. 1887 n° 256\". Several struck passages read tentatively. At top, a Göttingen letter (Königliche Gesellschaft der Wissenschaften) registered \"Ent. 10 Nov. 1887 n° 286\" lies behind."
+        }
+    ]
 }

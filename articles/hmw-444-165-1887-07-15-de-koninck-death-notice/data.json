@@ -22,6 +22,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The death notice of the Liège palaeontologist Laurent-Guillaume de Koninck."
+    "summary": "The death notice of the Liège palaeontologist Laurent-Guillaume de Koninck.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Liége, le 15 Juillet 1887.",
+            "note": "Printed death notice of the palaeontologist Laurent-Guillaume de Koninck (d. 15 July 1887). Registration \"Ent. 3 Aug. 1887 n° 253\". Printer: Liège, Imp. H. Vaillant-Carmanne."
+        }
+    ]
 }

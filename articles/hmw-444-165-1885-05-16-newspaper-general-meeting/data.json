@@ -20,6 +20,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "A newspaper cutting on the Maatschappij's 133rd general meeting: Bosscha appointed Secretary-Treasurer, and the Directors' decision to publish the works and letters of Christiaan Huygens gathered by the Academy's commission."
+    "summary": "A newspaper cutting on the Maatschappij's 133rd general meeting: Bosscha appointed Secretary-Treasurer, and the Directors' decision to publish the works and letters of Christiaan Huygens gathered by the Academy's commission.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "BINNENLANDSCHE BERIGTEN.",
+            "note": "Newspaper cutting on the Maatschappij's 133rd general meeting, 16 May 1885: Bosscha's appointment as Secretary-Treasurer, and the Directors' decision to publish the works and letters of Christiaan Huygens as gathered by the KNAW's commission. Year \"1885\" pencilled at top. Newspaper not identified."
+        }
+    ]
 }

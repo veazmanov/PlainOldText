@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha agrees to exchange the Verhandelingen and the Archives néerlandaises with the Berlin society."
+    "summary": "Bosscha agrees to exchange the Verhandelingen and the Archives néerlandaises with the Berlin society.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, le 3 Août 1887",
+            "note": "Printed French letterhead of the Société hollandaise des sciences. Accepts an exchange of publications (Verhandelingen and Archives néerlandaises) proposed in Gad's letter of 21 July 1887 (which lies underneath, top right). Struck passages read tentatively."
+        }
+    ]
 }

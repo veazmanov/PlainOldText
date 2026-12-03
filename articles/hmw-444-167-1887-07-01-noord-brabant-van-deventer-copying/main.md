@@ -1,14 +1,5 @@
 # Spain offers to have Van Deventer's plans copied
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- On squared paper. Encloses a further Foreign Affairs letter on the Van Deventer maps (the copy dated 's Gravenhage 19 Maart 1887 lies on top). Registration "Ent. 2 Juli 1887 n° 240".
-- Copy enclosed with the Noord-Brabant society's letter of 1 July 1887 (another photo). Spain refuses the loan of the Van Deventer plans but offers facilities for copying them in Madrid.
-:::
-
 []{.page .unprinted n=1}'s Bosch. 1 Juli 1887 \
 Ent. 2 Juli 1887 n° 240.
 

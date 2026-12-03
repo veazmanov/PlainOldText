@@ -1,14 +1,5 @@
 # Two prize questions in botany and zoology
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Covering note for two proposed prize questions written on the reverse (next photo); his colleague De Vries (presumably Hugo de Vries) is also mentioned. Fast hand; several words tentative. No registration mark seen.
-- Reverse of the covering note of 22 April 1885 (left page shows it through the paper): two proposed prize questions in botany and zoology. "De M." = De Maatschappij.
-:::
-
 []{.page .unprinted n=1}Amsterdam 22 April 85
 
 Hooggeachte Heer!

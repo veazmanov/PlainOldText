@@ -27,6 +27,27 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Lorentz sends proposed prize questions: one from Kamerlingh Onnes on testing Van der Waals's law of corresponding states, one on refractive indices and one in acoustics (mentioning Koenig)."
+    "summary": "Lorentz sends proposed prize questions: one from Kamerlingh Onnes on testing Van der Waals's law of corresponding states, one on refractive indices and one in acoustics (mentioning Koenig).",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Leiden, 2 Mei 1887.",
+            "note": "First page only; continues overleaf (see next photo). Proposed prize question passed on from (Kamerlingh) Onnes, on testing van der Waals's law of corresponding states. Other papers lie underneath; their visible fragments are not transcribed."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Verder stel ik",
+            "note": "Pages 2–3 of the letter of 2 May 1887 (previous photo). Two further proposed prize questions (refractive indices; acoustics). Continues on the next page, not certain it was photographed. Several deletions hard to read; marked [...]."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "wij nog eenige wijziging willen, dit op",
+            "note": "Last page (p. 4) of the letter of 2 May 1887. The page-3 text shows through the paper. \"Koenig\" presumably the Paris instrument maker Rudolph Koenig (acoustics)."
+        }
+    ]
 }

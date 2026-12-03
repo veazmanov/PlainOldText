@@ -27,6 +27,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Argentine academy acknowledges vol. XX and explains that parts sent through Dr. Weyenbergh and his father never arrived."
+    "summary": "The Argentine academy acknowledges vol. XX and explains that parts sent through Dr. Weyenbergh and his father never arrived.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Exh. 20 Nov. 1885 n° 38",
+            "note": "Printed letterhead with blue seal; No. 1596. Page 1; p. 2 is the next photo. Explains that parts of the Archives sent via the late Dr. Weyenbergh (and his father in Haarlem) never arrived; leads to Bosscha's enquiry and Weyenbergh's father's reply of 16 Dec. 1885 (another photo). Registration \"Exh. 20 Nov. 1885 n° 38\". The text of p. 4 shows through at top (mirrored)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "compléter la collection",
+            "note": "Page 2 (last) of the Córdoba letter of 16 Oct. 1885 (last photo of 444-165), written on the back of the letterhead sheet; p. 1 shows through mirrored. Names the academy's European agents."
+        }
+    ]
 }

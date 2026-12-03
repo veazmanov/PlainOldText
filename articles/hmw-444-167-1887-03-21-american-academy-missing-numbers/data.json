@@ -26,5 +26,20 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
-    "summary": "The Corresponding Secretary of the American Academy of Arts and Sciences asks for the numbers of the Archives néerlandaises it never received, and offers any missing parts of its own publications."
+    "status": "draft",
+    "summary": "The Corresponding Secretary of the American Academy of Arts and Sciences asks for the numbers of the Archives néerlandaises it never received, and offers any missing parts of its own publications.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "AMERICAN ACADEMY OF",
+            "note": "Page 1; p. 2 is another photo. Reports missing numbers of the Archives néerlandaises. Registration \"Ent. 5 April 1887 n° 207\", with a pencil note below it, probably \"toegezonden met Livr. I Tome XXII\" [?]. Pencil \"11 R / 12 R Sc\" top left."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "I trust that your set",
+            "note": "Page 2 (last) of the Boston letter (p. 1 is another photo). Behind: Société Ouralienne d'Amateurs [des Sciences naturelles] letterhead, \"A la Société Hollandaise des [Sciences], Haarlem\"."
+        }
+    ]
 }

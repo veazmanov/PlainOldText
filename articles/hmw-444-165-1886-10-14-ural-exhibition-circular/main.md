@@ -1,15 +1,7 @@
 # The Ural society invites exhibits for 1887
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3; p. 5 = photo 4; p. 6 = photo 5. Pages 1–3 are the circular; then the plan (titles only), the German programme's title page and the French prospectus, of which a second copy was photographed. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed circular, p. 1, with the address and number filled in by hand. Date "2 (14) Octobre 1886" (Old and New Style). Registration "Ent. 15 december 1886 n° 193". Continues on the next photo.
-- Pages 2–3 (end) of the printed circular (p. 1 is the previous photo). The left page is curved in the photo, so lines run into one another; the order of the text was reconstructed.
-- Printed site plan of the Siberian-Ural Scientific and Industrial Exhibition of 1887, enclosed with the Société Ouralienne's circular. Only the title and legend are transcribed (pre-reform spelling kept); the plan itself is shown in the photo. The printer's lines at the foot are too small to read.
-- Title page of the printed German programme of the 1887 exhibition, enclosed with the circular of 2 (14) October 1886. Violet oval stamp of the society ("Уральское общество любителей естествознанія въ Екатеринбургѣ") with a date in the centre, "14 [...] 86" [?]. Only this first page was photographed.
-- Printed French prospectus of the 1887 Ekaterinburg exhibition (one sheet). Russian printer's lines at the foot: "Печат. дозв. Полицiймейстеръ Баронъ Таубе." and "Типографiя А. П. Мѣрной и Е. К. Кравевой" [?]. A second copy follows (another photo).
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3; p. 5 = photo 4; p. 6 = photo 5. Pages 1–3 are the circular; then the plan (titles only), the German programme's title page and the French prospectus, of which a second copy was photographed.
 :::
 
 []{.page .unprinted n=1}SOCIÉTÉ OURALIENNE D'AMATEURS des SCIENCES NATURELLES. Comité de l'Exposition scientifique et industrielle de la Sibérie et des Monts Ourals en 1887 à EKATHÉRINEBOURG (Russie). Le 2 (14) Octobre 1886. N° 6704

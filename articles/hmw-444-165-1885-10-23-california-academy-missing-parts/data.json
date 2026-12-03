@@ -27,5 +27,20 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
-    "summary": "The Academy's librarian lists missing parts of the Archives, blames a wrapper torn off in the New York mails, and suggests the Smithsonian exchanges."
+    "status": "draft",
+    "summary": "The Academy's librarian lists missing parts of the Archives, blames a wrapper torn off in the New York mails, and suggests the Smithsonian exchanges.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Exh. 10 Nov. 1885 n° 35.",
+            "note": "Printed letterhead, lined paper. Page 1. Acknowledges Archives néerlandaises vol. XX, parts 1–2, lists missing parts, and explains a wrapper torn off in the New York mail. Registration \"Exh. 10 Nov. 1885 n° 35\". At top, the Museo Mineralogico letter behind is registered \"Exh. 24 December 1885 n° 56 / beantw. 24 December 1885 n° 57\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "California Academy of Sciences. 2",
+            "note": "Page 2 (last) of the San Francisco letter of 23 Oct. 1885. Suggests sending through the Smithsonian's international exchange system. The librarian's name and the final \"for W. C.\" are uncertain."
+        }
+    ]
 }

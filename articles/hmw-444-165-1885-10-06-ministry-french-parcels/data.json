@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Ministry of the Interior forwards seven parcels of books from the French commission for international exchanges."
+    "summary": "The Ministry of the Interior forwards seven parcels of books from the French commission for international exchanges.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 8 October",
+            "note": "Printed ministry form; signature stamp in blue. Sends seven parcels of books from the French commission for international exchanges. Registration \"Ent. 8 October 1885 n° 13 / beantwoord met bericht van goede ontvangst 8 Oct. 1885 n° 14\". Faint pencil \"Dienst\" at lower left."
+        }
+    ]
 }

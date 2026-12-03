@@ -28,6 +28,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha declines Treub's request: printing and distributing the Oeuvres complètes of Christiaan Huygens will take the Maatschappij's funds."
+    "summary": "Bosscha declines Treub's request: printing and distributing the Oeuvres complètes of Christiaan Huygens will take the Maatschappij's funds.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, den 19en Juni 1887",
+            "note": "Declines Treub's request of 12 June (presumably for financial support), because printing and distributing the Oeuvres Complètes of Christiaan Huygens will absorb the Maatschappij's funds. Fast hand; some words tentative. Registration \"Ent. 20 Juni 1887 n° 232 D\". Above: a \"'s Lands Plantentuin\" letterhead (\"Voorschoten\") and a letter from Buitenlandsche Zaken dated 's Gravenhage 3 Februari 1887."
+        }
+    ]
 }

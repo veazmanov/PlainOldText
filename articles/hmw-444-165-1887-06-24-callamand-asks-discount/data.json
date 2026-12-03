@@ -26,6 +26,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Callamand thanks for the price, hopes for a larger discount and asks whether libraries can become foreign associates."
+    "summary": "Callamand thanks for the price, hopes for a larger discount and asks whether libraries can become foreign associates.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "ACADÉMIE DE GRENOBLE",
+            "note": "Printed letterhead. Day read as 24 [?] June. Registration \"Ent. 2 Juli 1887 n° 240\" [?] (number unclear). Thanks for the price, hopes for a larger discount and asks whether the Society admits foreign associates, libraries among them. Answered by Bosscha on 7 July (another photo). Ends at \"Quels sont\"; the rest was not photographed."
+        }
+    ]
 }

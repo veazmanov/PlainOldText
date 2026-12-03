@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Answering the circular for nominations, Enschedé proposes W. N. du Rieu, librarian at Leiden."
+    "summary": "Answering the circular for nominations, Enschedé proposes W. N. du Rieu, librarian at Leiden.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 27 maart 1887",
+            "note": "On squared paper. Proposes W. N. du Rieu, librarian at Leiden, as member, in answer to a circular. Signature read as \"A J Enschedé\" [?]. Pencil \"24\" [?] top right."
+        }
+    ]
 }

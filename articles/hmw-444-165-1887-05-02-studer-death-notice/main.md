@@ -1,14 +1,5 @@
 # The death of Bernhard Studer
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed death notice (faire-part) with black border. Registration "Ent. 9 Mei 1887 n° 216". Bosscha's condolences of 16 May 1887 are another photo. Small capitals of the names rendered as ordinary capitals.
-- Outside of the folded Studer death notice (address panel). Postmarks BERN 4.V.87 BRF. EXP. and HAARLEM [6] MEI [87] 2-[...] N.
-:::
-
 []{.page .unprinted n=1}Ent. 9 Mei 1887 n° 216.
 
 P. P.

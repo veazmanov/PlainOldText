@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha replies that the Maatschappij promises nothing and pays for no plates before a paper is submitted, citing the precedent of Went [?], whose shortened dissertation the Archives later took."
+    "summary": "Bosscha replies that the Maatschappij promises nothing and pays for no plates before a paper is submitted, citing the precedent of Went [?], whose shortened dissertation the Archives later took.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 10 Sept. 1887.",
+            "note": "Left page concludes the 7 Sept. request (another photo); signed on p. 3 (another photo). Right page is Bosscha's reply of 10 Sept. 1887, registered \"Ent. 10 Sept. 1887 n° 266\", continued on the next photo. \"ingewikkeld [?]\" in the right page is a weak reading."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "meende men zeer",
+            "note": "Pages 2–3 (end) of Bosscha's reply on Julius's plates (p. 1 is the right page of another photo). The precedent cited is \"den heer Went\" [?] — possibly F. A. F. C. Went, whose dissertation appeared in 1886. Signed with initials/paraph."
+        }
+    ]
 }

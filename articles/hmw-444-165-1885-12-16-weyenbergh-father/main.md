@@ -1,14 +1,5 @@
 # The missing Córdoba parcel not found
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Squared paper. Page 1. Bosscha had sent a list of works which, according to a letter of Prof. Baumhauer, were sent last year to his son and are now missing at the Academia Nacional de Ciencias in Córdoba; he and his daughter searched his son's library in vain. Registration "Exh. 17 Dec. 1885 n° 51". The year in the dateline is written over.
-- Page 2 (last) of Weyenbergh's letter of 16 Dec. 1885. "De Heer Conil" = P. A. Conil, secretary of the Córdoba academy.
-:::
-
 []{.page .unprinted n=1}Haarlem, 16 Dec. 1885. \
 Exh. 17 Dec. 1885 n° 51
 

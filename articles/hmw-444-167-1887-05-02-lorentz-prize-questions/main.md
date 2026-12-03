@@ -1,13 +1,7 @@
 # Lorentz proposes prize questions
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- First page only; continues overleaf (see next photo). Proposed prize question passed on from (Kamerlingh) Onnes, on testing van der Waals's law of corresponding states. Other papers lie underneath; their visible fragments are not transcribed.
-- Pages 2–3 of the letter of 2 May 1887 (previous photo). Two further proposed prize questions (refractive indices; acoustics). Continues on the next page, not certain it was photographed. Several deletions hard to read; marked [...].
-- Last page (p. 4) of the letter of 2 May 1887. The page-3 text shows through the paper. "Koenig" presumably the Paris instrument maker Rudolph Koenig (acoustics).
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 3.
 :::
 
 []{.page .unprinted n=1}Leiden, 2 Mei 1887.

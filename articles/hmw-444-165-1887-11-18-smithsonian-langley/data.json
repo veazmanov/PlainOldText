@@ -25,5 +25,14 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
-    "summary": "An engraved announcement that the Regents have elected Samuel Pierpont Langley Secretary of the Smithsonian Institution, succeeding Spencer F. Baird."
+    "status": "draft",
+    "summary": "An engraved announcement that the Regents have elected Samuel Pierpont Langley Secretary of the Smithsonian Institution, succeeding Spencer F. Baird.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 30 Nov. 1887 n° 288.",
+            "note": "Engraved printed announcement. Registration \"Ent. 30 Nov. 1887 n° 288\". Behind: an Academia Nacional de Ciencias (Argentina) letter and Bosscha's signature on another sheet."
+        }
+    ]
 }

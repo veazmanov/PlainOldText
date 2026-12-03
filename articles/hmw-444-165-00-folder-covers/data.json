@@ -17,6 +17,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The two covers photographed in inventory number 165: \"1885 / Buitenland\" for the year's letters, and a sub-folder \"1885 / Huygens uitgave\" for those on the Huygens edition."
+    "summary": "The two covers photographed in inventory number 165: \"1885 / Buitenland\" for the year's letters, and a sub-folder \"1885 / Huygens uitgave\" for those on the Huygens edition.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "1885 Huygens uitgave",
+            "note": "Sub-folder cover on lined paper: \"1885 / Huygens uitgave\". The 1885 Huygens papers (Enschedé's quotation, the specimen lists, the Bierens de Haan letters) were photographed just before it, so they were probably kept in this sub-folder. Compare the \"Huygens uitgave\" cover in 444-167, whose year was read as 1887 (Victor remembered 1884)."
+        }
+    ]
 }

@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "A Dordrecht doctor asks to borrow vol. 13 of the Denkschriften of the Vienna Academy, for Voigt's paper, for a study of hypertrichosis."
+    "summary": "A Dordrecht doctor asks to borrow vol. 13 of the Denkschriften of the Vienna Academy, for Voigt's paper, for a study of hypertrichosis.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "D. 4 Dec. 87",
+            "note": "Small sheet laid on top of the Middelburg (Sesarma) letter, whose second page is mostly hidden (visible fragments on right — not transcribed). Asks to borrow vol. 13 (1857) of the Denkschriften of the Vienna Academy for Voigt's paper, for a study of hypertrichosis. \"Prof Zaayer\" = T. Zaaijer [?]. Registration \"Ent. 24 [?] Dec. 1887 n° 291\"."
+        }
+    ]
 }

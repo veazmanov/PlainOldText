@@ -1,14 +1,5 @@
 # Van Dorp on the assay of two gold pieces
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed letterhead of a gold/silver refinery. About two gold pieces brought by Bosscha (assay and smelting by J. B. & J. J. Schoene, assayers, Rokin). Pencil "49" in left margin. Registration "Ent. 2 Juli 1887 n° 239". A letter dated "Berlin le 21 juillet 1887" and the "Nota van de Vereeniging voor Oud[...]" lie underneath. The last word, "Wanneer", is a catchword: the letter continues on the next photo (signed W. A. van Dorp).
-- Second page of van Dorp's letter of 1 July 1887 (another photo). Page 1 shows through.
-:::
-
 []{.page .unprinted n=1}Ent. 2 Juli 1887 n° 239
 
 Affineerfabriek. \

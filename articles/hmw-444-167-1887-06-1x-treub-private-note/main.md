@@ -1,14 +1,5 @@
 # Treub's private note on his request
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Private covering note to Bosscha for the official request of 12 June. Day uncertain ("10" or "11" June 1887). Pencil sums on the blank left page (later hand, upside down): 3 14/20 | 6,370 ... 1884 2123 1160 942 2180 98. Continues overleaf (next photos).
-- Page 2 of Treub's private note (another photo). Facing page blank.
-:::
-
 []{.page .unprinted n=1}Voorschoten, 1[?] Juni 1887
 
 Zeer Geachte Heer Bosscha

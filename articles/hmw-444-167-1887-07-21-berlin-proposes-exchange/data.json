@@ -26,6 +26,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Physiologische Gesellschaft zu Berlin proposes an exchange of publications."
+    "summary": "The Physiologische Gesellschaft zu Berlin proposes an exchange of publications.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Berlin le 21 juillet 1887",
+            "note": "Proposes an exchange of publications; answered by Bosscha on 3 Aug. 1887 (another photo). Registration \"Exh.\" [?] \"3 Aug. 1887 n° 254\". Underneath, part of the \"Nota van de Vereeniging voor Oudheid-, land-, taal- en volkenkunde te Jogjakarta\" is visible."
+        }
+    ]
 }

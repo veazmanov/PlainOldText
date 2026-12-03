@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The librarian of the Grenoble faculties asks what the complete Archives néerlandaises, vols. 1–21, costs and what discount is possible."
+    "summary": "The librarian of the Grenoble faculties asks what the complete Archives néerlandaises, vols. 1–21, costs and what discount is possible.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Monsieur Vous m'obligerez",
+            "note": "Message side of the card on another photo (registered \"Ent. 11 Juni 1887 n° 225\"). Earlier card asking the price of the complete Archives néerlandaises, vols. 1–21, and what discount is possible; the order of 13 July follows (another photo). Red stamp \"BIBLIOTHÈQUE UNIVERSITAIRE GRENOBLE\"."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 11 Juni",
+            "note": "Address side of the card on another photo. Postmarks GRENOBLE ISÈRE 10 JUIN 87 and HAARLEM 12 JUN 87. Registration \"Ent. 11 [sic?] Juni 1887 n° 225\" — the Haarlem postmark reads 12 June."
+        }
+    ]
 }

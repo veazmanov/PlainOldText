@@ -1,12 +1,7 @@
 # A ship's doctor seeks live birds for Neuchâtel
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 1. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Outer side of a folded sheet: right = p. 1, left = p. 4 (last, signed). Inner pages on the next photo. Registration "Ent. 30 Oct. 1887 n° 2[8]6" [?] (the Göttingen form also has 286; one of the readings is wrong). Pencil sums below the signature. His uncle Louis de Coulon was director of the Neuchâtel museum.
-- Inner pages (pp. 2–3) of De Reynier's letter (outer pages on the previous photo). He is ship's doctor on a Rotterdamsche Lloyd steamer and asks for an address in Batavia or Surabaya where he could get live birds to bring back for the Neuchâtel museum.
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2; p. 4 = photo 1.
 :::
 
 []{.page .unprinted n=1}A bord du Navire Utrecht \

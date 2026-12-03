@@ -1,12 +1,7 @@
 # Arsenic and corpses: too long for the Archives
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1. Returns the copy of Zaaijer's paper (on whether arsenic has a preservative effect on corpses), which has grown into a monograph and would need much work to become an article for the Archives; suggests a résumé of his own research. Continues on the next photo. No registration mark seen.
-- Pages 2–3 (end) of Bosscha's letter of 30 Nov. 1885 to Zaaijer.
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2.
 :::
 
 []{.page .unprinted n=1}Haarlem, 30 Nov. 1885

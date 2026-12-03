@@ -1,12 +1,7 @@
 # Two specimen pages of the list of Huygens's letters
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 3. Each sheet was photographed twice. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Squared paper. A specimen of the shorter form proposed for the printed list of Huygens's correspondence (letters of January 1665), probably the "bijgaande vorm" sent with Bierens de Haan's note of 15 Oct. 1885. Compare the longer specimen on another photo. Names as written.
-- Lined paper, dotted leaders to a blank right-hand column. The longer specimen of the list of Huygens's correspondence (January–February 1665), noted at top "behoort bij Exh. 10 Oct. 1885 n° 17" (belongs with letter n° 17 of 10 Oct. 1885, not photographed). Old Style/New Style double dates written "St. v." [?]. Names abbreviated as written ("Chr. H." = Christiaan Huygens).
+Pages: p. 1 = photo 1; p. 2 = photo 3. Each sheet was photographed twice.
 :::
 
 []{.page .unprinted n=1}2 Janvier 1665 R. Slusius à Christiaan Huygens \

@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Callamand hopes the cheque reached Bosscha and could be cashed easily."
+    "summary": "Callamand hopes the cheque reached Bosscha and could be cashed easily.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Monsieur Bosscha",
+            "note": "Message side of the card on another photo. Asks whether the cheque (and the volumes) arrived and could be cashed easily. The words \"(et les volumes)\" are a weak reading."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 26 Aug.",
+            "note": "Address side of a third Grenoble card (same hand). Postmarks GRENOBLE ISÈRE 24 AOÛT 87 and HAARLEM 26 AUG 87 12-1 N. Registration \"Ent. 26 Aug. 1887 n° 260 / beantw. 28 [Aug.] n° 261\". Message side on the next photo."
+        }
+    ]
 }

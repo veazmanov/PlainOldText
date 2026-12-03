@@ -1,14 +1,5 @@
 # The Directors' agenda: the Huygens commission and a new Secretary
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed agenda for the Directors' meeting of 4 April 1885. Item 1 is the letter of the Huygens commission; item 3 the appointment of the Secretary-Treasurer (Bosscha was appointed in 1885). The reverse ("Zie ommezijde") is the next photo.
-- Reverse of the printed agenda of 25 March 1885: the members' shortlist of six for Secretary-Treasurer, headed by J. Bosscha (then at Delft), with Stieltjes sixth.
-:::
-
 []{.page .unprinted n=1}Hollandsche Maatschappij \
 der \
 Wetenschappen.

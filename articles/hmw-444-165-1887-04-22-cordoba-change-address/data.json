@@ -26,6 +26,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Argentine academy acknowledges parts of vol. XXI and asks that the Archives go to Córdoba, not Buenos Aires."
+    "summary": "The Argentine academy acknowledges parts of vol. XXI and asks that the Archives go to Córdoba, not Buenos Aires.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "ACADEMIA NACIONAL DE",
+            "note": "Printed letterhead with blue seal; No. 1942. Acknowledges parts 2 and 3 of vol. XXI of the Archives and asks that the address be changed from Buenos Aires to Córdoba. Registration \"Ent. 20 Juni 1887 n° 237\"."
+        }
+    ]
 }

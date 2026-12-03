@@ -24,6 +24,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "On mourning paper, De Clercq van Weel accepts his appointment as a Director."
+    "summary": "On mourning paper, De Clercq van Weel accepts his appointment as a Director.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem, 6 Mei 1887.",
+            "note": "Mourning paper (black border). Accepts appointment as Director. Registration \"Ent. 9 Mei 1887 n° 215\". At top, the registration of the next document shows: \"Ent. 2 Juni 1887 n° 220. / beantw. [?] Juni n° 221.\""
+        }
+    ]
 }

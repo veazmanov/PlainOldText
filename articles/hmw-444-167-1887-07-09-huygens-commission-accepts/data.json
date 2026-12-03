@@ -30,6 +30,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The commission the Academy had charged with preparing the edition of Huygens's writings accepts the new relation to the Maatschappij created by the Directors' decision of 16 June."
+    "summary": "The commission the Academy had charged with preparing the edition of Huygens's writings accepts the new relation to the Maatschappij created by the Directors' decision of 16 June.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Leiden, 9 juli 1887",
+            "note": "Reply to the Directors' resolution of 16 June 1887 (previous photo). Registration number after \"Ent.\" uncertain (244?). Body in Lorentz's hand; signed by Bierens de Haan and Lorentz."
+        }
+    ]
 }

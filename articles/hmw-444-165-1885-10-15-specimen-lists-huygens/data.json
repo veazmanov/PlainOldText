@@ -30,6 +30,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The shorter and longer specimen forms for the printed list of Huygens's correspondence, both using the letters of early 1665."
+    "summary": "The shorter and longer specimen forms for the printed list of Huygens's correspondence, both using the letters of early 1665.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "2 Janvier 1665 R. Slusius à Christiaan Huygens",
+            "note": "Squared paper. A specimen of the shorter form proposed for the printed list of Huygens's correspondence (letters of January 1665), probably the \"bijgaande vorm\" sent with Bierens de Haan's note of 15 Oct. 1885. Compare the longer specimen on another photo. Names as written."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "behoort bij Exh. 10 Oct. 1885 n° 17",
+            "note": "Lined paper, dotted leaders to a blank right-hand column. The longer specimen of the list of Huygens's correspondence (January–February 1665), noted at top \"behoort bij Exh. 10 Oct. 1885 n° 17\" (belongs with letter n° 17 of 10 Oct. 1885, not photographed). Old Style/New Style double dates written \"St. v.\" [?]. Names abbreviated as written (\"Chr. H.\" = Christiaan Huygens)."
+        }
+    ]
 }

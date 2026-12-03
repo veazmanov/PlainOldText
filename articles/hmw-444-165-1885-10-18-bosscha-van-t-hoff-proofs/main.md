@@ -1,12 +1,7 @@
 # Bosscha corrects Van 't Hoff's proofs
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1 of Bosscha's comments on the proof of the first part of Van 't Hoff's paper in vol. XX of the Archives néerlandaises, received from the printers Erven Loosjes. Van 't Hoff's answer of 19 Oct. is another photo and another photo. Registration "Exh. 18 October 1885 n° 27". Continues on the next photo.
-- Pages 2–3 (end) of Bosscha's letter of 18 Oct. 1885 on the proof of Van 't Hoff's paper. Small fast hand; the remark on p. 247 ("een niet verklaarde notatie in een opschrift") is tentative.
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2.
 :::
 
 []{.page .unprinted n=1}Exh. 18 October 1885 n° 27.

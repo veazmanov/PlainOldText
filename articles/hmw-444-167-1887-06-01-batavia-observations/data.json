@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Ministry sends the supplement to vol. VI of the Observations made at the magnetical and meteorological observatory at Batavia."
+    "summary": "The Ministry sends the supplement to vol. VI of the Observations made at the magnetical and meteorological observatory at Batavia.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "MINISTERIE VAN WATERSTAAT, HANDEL EN NIJVERHEID.",
+            "note": "Printed ministry form, No. 61, Afdeeling Handel en Nijverheid. Sends \"Observations made at the magnetical and meteorological observatory at Batavia\", vol. VI, supplement. Registration \"Ent. 2 Juni 1887 n° 220. beantw. 4 Juni n° 221.\" Signature read as \"de Bosch Kemper\"."
+        }
+    ]
 }

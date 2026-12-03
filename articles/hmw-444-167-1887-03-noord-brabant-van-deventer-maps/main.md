@@ -1,13 +1,7 @@
 # Madrid will not lend Van Deventer's town plans
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 3. Page 1 is the covering letter; pages 2–3 are the copy of Van Karnebeek's letter of 5 February 1887. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Covering letter (day left blank: "'s Bosch Maart 1887") enclosing a copy of a letter from the Minister of Foreign Affairs about the maps of Van Deventer (the copy, dated 's Gravenhage 5 Februari 1887, Buitenlandsche Zaken 1e Afdeeling No 1063, lies on top and follows). Registration "Ent. 15 April 1887 n° 211". Secretary's name uncertain.
-- Copy enclosed with the Noord-Brabant society's letter (another photo). About borrowing Jacobus van Deventer's town plans (c. 1560) from the Royal Library in Madrid. "Mocht" at bottom right is a catchword; continues on the next photo.
-- Page 2 (last) of the copied Foreign Affairs letter about the Van Deventer maps.
+Page 1 is the covering letter; pages 2–3 are the copy of Van Karnebeek's letter of 5 February 1887.
 :::
 
 []{.page .unprinted n=1}'s Bosch    Maart 1887

@@ -28,6 +28,33 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Treub, director of 's Lands Plantentuin at Buitenzorg, asks the Directors to support a laboratory there for visiting naturalists, proposing a fund."
+    "summary": "Treub, director of 's Lands Plantentuin at Buitenzorg, asks the Directors to support a laboratory there for visiting naturalists, proposing a fund.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "'S LANDS-PLANTENTUIN.",
+            "note": "Printed letterhead \"'s Lands-Plantentuin, Buitenzorg (Java)\", place struck and replaced by \"Voorschoten bij Leiden\". Page 1 of Treub's request about the Buitenzorg laboratory (answered 19 June 1887, another photo). \"circulaire\" at bottom right is a catchword. Registration \"Ent. 19 Juni 1887 n° 231 D.\""
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "circulaire zijn er",
+            "note": "Page 2 of Treub's letter of 12 June 1887. Lower lines run downhill and are tentative in places. At right, an address leaf \"H. H. Directeuren der Hollands[che ...]\" sticks out."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "niet werd geboden",
+            "note": "Page 3 of Treub's letter of 12 June 1887. The underlining of the fund proposal is in the original."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "twee jaar beschikbaar",
+            "note": "Page 4 (last) of Treub's letter of 12 June 1887."
+        }
+    ]
 }

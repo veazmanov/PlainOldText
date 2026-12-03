@@ -1,13 +1,5 @@
 # Bosscha declines the Elisha Mitchell exchange
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- On the Société's printed letterpaper. A draft first written as an acceptance of exchange, then corrected into a refusal ("le regret ... devoir"; the struck passage promised the Archives from vol. XXII). The interlinear correction and the marginal "d'adhérer à la proposition que vous lui" are in a small hand; "l'épuisement" is a guess. Registration "Ent. 10 Juni 1887 n° 224". At top, the registration "Ent. 10 Nov. 1887 n° 286" belongs to the sheet behind.
-:::
-
 []{.page .unprinted n=1}Harlem, ce 10 Juin 1887
 
 Ent. 10 Juni 1887 n° 224.

@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Koloniaal Museum thanks the Directors for the display cases offered in their letter of 15 January."
+    "summary": "The Koloniaal Museum thanks the Directors for the display cases offered in their letter of 15 January.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "NEDERLANDSCHE MAATSCHAPPIJ TER BEVORDERING VAN NIJVERHEID GEVESTIGD IN 1777. Beschermheer Zijne Majesteit de Koning.",
+            "note": "Printed letterhead (Kolonial Museum, No. 230). Thanks for museum cases offered by the Maatschappij (missive of 15 Jan.). Registration \"Exh. 30 Januari 1887 n° 204\". Signature read as F. W. van Eeden; the writer's titles at bottom right are hard to read."
+        }
+    ]
 }

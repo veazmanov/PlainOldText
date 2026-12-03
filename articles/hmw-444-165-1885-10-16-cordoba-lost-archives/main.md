@@ -1,14 +1,5 @@
 # Córdoba's Archives lost on the way
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed letterhead with blue seal; No. 1596. Page 1; p. 2 is the next photo. Explains that parts of the Archives sent via the late Dr. Weyenbergh (and his father in Haarlem) never arrived; leads to Bosscha's enquiry and Weyenbergh's father's reply of 16 Dec. 1885 (another photo). Registration "Exh. 20 Nov. 1885 n° 38". The text of p. 4 shows through at top (mirrored).
-- Page 2 (last) of the Córdoba letter of 16 Oct. 1885 (last photo of 444-165), written on the back of the letterhead sheet; p. 1 shows through mirrored. Names the academy's European agents.
-:::
-
 []{.page .unprinted n=1}Exh. 20 Nov. 1885 n° 38
 
 ACADEMIA NACIONAL DE CIENCIAS DE LA REPÚBLICA ARGENTINA \

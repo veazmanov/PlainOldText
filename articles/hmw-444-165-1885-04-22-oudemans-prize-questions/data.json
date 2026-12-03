@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "From Amsterdam, a covering note, mentioning his colleague De Vries, with two proposed prize questions in botany and zoology written on the back."
+    "summary": "From Amsterdam, a covering note, mentioning his colleague De Vries, with two proposed prize questions in botany and zoology written on the back.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Amsterdam 22 April 85",
+            "note": "Covering note for two proposed prize questions written on the reverse (next photo); his colleague De Vries (presumably Hugo de Vries) is also mentioned. Fast hand; several words tentative. No registration mark seen."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "I De M. verlangt",
+            "note": "Reverse of the covering note of 22 April 1885 (left page shows it through the paper): two proposed prize questions in botany and zoology. \"De M.\" = De Maatschappij."
+        }
+    ]
 }

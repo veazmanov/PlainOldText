@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The widow of Jhr. J. R. T. Ortt, a member, announces his death on the 16th."
+    "summary": "The widow of Jhr. J. R. T. Ortt, a member, announces his death on the 16th.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 20 Juli",
+            "note": "Mourning-bordered death notice. \"16en Junij\" read with hesitation (could be \"Julij\", but the letter is dated 17 June). Registration written \"Ent. 20 Juli [sic, for Juni?] 1887 n° 233\" — cf. the reply, n° 234 of 20 June."
+        }
+    ]
 }

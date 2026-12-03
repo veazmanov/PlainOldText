@@ -29,6 +29,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Joh. Enschedé en Zonen quote, at the request of the acting Secretary Bierens de Haan, for printing the works of Christiaan Huygens, including a watermark mould for special paper."
+    "summary": "Joh. Enschedé en Zonen quote, at the request of the acting Secretary Bierens de Haan, for printing the works of Christiaan Huygens, including a watermark mould for special paper.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Aan het Bestuur der Hollandsche",
+            "note": "Page 1 of the printers' written quotation for printing the works of Christiaan Huygens, at the request of the acting Secretary D. Bierens de Haan. Oval blind/ink stamp at left (the firm's). Behind it, a list of Huygens letters for January 1665 (\"R. Slusius à Christiaan Huygens\", \"Christiaan Huygens à R. Moray\", \"Appendice\") shows. Continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "wij op f 80.—",
+            "note": "Page 2 (last) of Enschedé's quotation of 2 May 1885 for printing Huygens's works. The figure for the watermark mould is read as f 80."
+        }
+    ]
 }

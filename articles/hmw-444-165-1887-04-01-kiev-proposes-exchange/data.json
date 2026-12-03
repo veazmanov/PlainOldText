@@ -26,6 +26,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Société des Naturalistes of the University of St Vladimir at Kiev proposes an exchange of publications, in a printed French letter on Russian letterhead."
+    "summary": "The Société des Naturalistes of the University of St Vladimir at Kiev proposes an exchange of publications, in a printed French letter on Russian letterhead.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "марта 1887 года.",
+            "note": "Printed letter with Russian letterhead (left edge cut: \"[Кіевское] общество [естество]испытателей, состоящее при Императорскомъ Университетѣ Св. Владиміра\"). Dated \"[2]0 марта 1887 года\" (20 March Old Style = 1 April New Style); No. 479. Registration \"Ent. 5 April 1887 n° 209\". Accepted by Bosscha on 10 June (another photo)."
+        }
+    ]
 }

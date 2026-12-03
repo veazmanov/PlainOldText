@@ -30,6 +30,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The printed agenda for the Directors' meeting of 4 April 1885: first the letter of the Huygens commission, then the appointment of a Secretary-Treasurer, with the members' shortlist of six headed by J. Bosscha."
+    "summary": "The printed agenda for the Directors' meeting of 4 April 1885: first the letter of the Huygens commission, then the appointment of a Secretary-Treasurer, with the members' shortlist of six headed by J. Bosscha.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Hollandsche Maatschappij",
+            "note": "Printed agenda for the Directors' meeting of 4 April 1885. Item 1 is the letter of the Huygens commission; item 3 the appointment of the Secretary-Treasurer (Bosscha was appointed in 1885). The reverse (\"Zie ommezijde\") is the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Door HH. Leden",
+            "note": "Reverse of the printed agenda of 25 March 1885: the members' shortlist of six for Secretary-Treasurer, headed by J. Bosscha (then at Delft), with Stieltjes sixth."
+        }
+    ]
 }

@@ -34,6 +34,63 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Jogjakarta society asks the Maatschappij for cooperation and money, enclosing a certified copy of its Nota to the government of the Netherlands Indies about the Javanese temples (tjandi) and their protection."
+    "summary": "The Jogjakarta society asks the Maatschappij for cooperation and money, enclosing a certified copy of its Nota to the government of the Netherlands Indies about the Javanese temples (tjandi) and their protection.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Aan de Hollandsche Maatschappij",
+            "note": "On squared paper. First page; \"de\" at bottom right is a catchword. Asks for cooperation and financial support, enclosing a copy of the society's Nota to the government of the Netherlands Indies (its title shows at top of photo). Registration \"Exh. 5 April 1887 n° 208\" (first digit overwritten)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Afschrift Nota van",
+            "note": "\"Afschrift\" (copy) of the society's Nota, enclosed with its letter of 25 Jan. 1887 (another photo). Page 1; \"'t ont\" at bottom right is a catchword. Javanese names kept as written (tjandi = candi, temple)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "'t ontblooten van",
+            "note": "Nota, page 2 (follows another photo)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "reeks basreliefs langs",
+            "note": "Nota, page 3. Footnote (+) at bottom; \"in\" at right is a catchword. Pencil \"7\" in right margin."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "indringend regenwater ondermijnd",
+            "note": "Nota, page 4. Right edge slightly cut; some line ends supplied."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "aan de vier zijden",
+            "note": "Nota, page 5. Footnote (+) at bottom; \"beiders\" at right is a catchword. Right edge partly cut."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "beiders op meer",
+            "note": "Nota, page 6. A slip reading \"Jogjakarta\" sticks out at bottom right (from another sheet)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "belast, dan zou",
+            "note": "Nota, page 7 (last). Signatures are copied (\"w.g.\" = was getekend). Secretary's name uncertain."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Voor eensluidend afschrift",
+            "note": "Last leaf of the Nota copy: certification that the copy is true. Rest of the page blank."
+        }
+    ]
 }

@@ -1,14 +1,5 @@
 # Bosscha describes the Société for a French guide
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1. Bosscha's own description of the Société hollandaise for a French guide to learned societies: founded in 1752 by amateurs of Haarlem, it is run by directors chosen among the aristocracy by birth, wealth or position, with sixty national and as many foreign members. Footnote 1) at bottom keyed to "directeurs". Registration "Exh. 13 October 1885 n° 19". Continues on the next photo. The surname "Parche" is uncertain.
-- Page 2 (last) of the letter of 13 Oct. 1885: sends the programme for 1885 but declines an exchange, since the Society's many foreign exchanges force it to limit exchanges with editors of reviews and journals.
-:::
-
 []{.page .unprinted n=1}Exh. 13 October 1885 n° 19
 
 Monsieur P. Parche [?] \

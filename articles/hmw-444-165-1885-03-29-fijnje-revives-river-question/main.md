@@ -1,15 +1,5 @@
 # The river-subsoil prize question revived
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 3. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Squared paper, careful hand. Page 1. Prize question III of May 1884, on a microscopic study of river subsoils, had been voted down; he proposes to revive it in another form, for the deepening and improvement of the rivers. "Bij" at bottom right is a catchword.
-- Page 2 (last) of the Nijmegen letter of 29 March 1885, quoting Baumhauer's reply of 7 June 1884; the enclosed draft prize question is the next photo. Signature uncertain: read as "H. F. Fijnje".
-- The draft prize question enclosed with the Nijmegen letter of 29 March 1885, on squared paper in the same hand.
-:::
-
 []{.page .unprinted n=1}Nymegen 29 Maart 1885
 
 Aan den Heer \

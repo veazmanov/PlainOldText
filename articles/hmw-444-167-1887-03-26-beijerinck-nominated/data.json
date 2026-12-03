@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "A nomination of the botanist M. W. Beijerinck for the place left by the death of Van der Sande Lacoste, with a list of his publications."
+    "summary": "A nomination of the botanist M. W. Beijerinck for the place left by the death of Van der Sande Lacoste, with a list of his publications.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 26 Maart 1887",
+            "note": "First page. Nominates the botanist M. W. Beijerinck for the vacancy left by the death of Dr. Van der Sande Lacoste. Continues (list of Beijerinck's publications) on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "lijkheid der Gewassen bij",
+            "note": "Pages 2–3 of the nomination of M. W. Beijerinck (first page another photo). Publication titles transcribed as written; several abbreviated."
+        }
+    ]
 }

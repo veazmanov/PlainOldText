@@ -27,6 +27,27 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Noord-Brabant society forwards the Foreign Minister's letter of 5 February 1887: Belgium has already asked Spain to lend Jacobus van Deventer's plans of Dutch towns (c. 1560) from the Royal Library in Madrid, and the Dutch request must wait on that."
+    "summary": "The Noord-Brabant society forwards the Foreign Minister's letter of 5 February 1887: Belgium has already asked Spain to lend Jacobus van Deventer's plans of Dutch towns (c. 1560) from the Royal Library in Madrid, and the Dutch request must wait on that.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "'s Bosch Maart 1887",
+            "note": "Covering letter (day left blank: \"'s Bosch Maart 1887\") enclosing a copy of a letter from the Minister of Foreign Affairs about the maps of Van Deventer (the copy, dated 's Gravenhage 5 Februari 1887, Buitenlandsche Zaken 1e Afdeeling No 1063, lies on top and follows). Registration \"Ent. 15 April 1887 n° 211\". Secretary's name uncertain."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ministerie van Buitenlandsche",
+            "note": "Copy enclosed with the Noord-Brabant society's letter (another photo). About borrowing Jacobus van Deventer's town plans (c. 1560) from the Royal Library in Madrid. \"Mocht\" at bottom right is a catchword; continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Mocht de beslissing",
+            "note": "Page 2 (last) of the copied Foreign Affairs letter about the Van Deventer maps."
+        }
+    ]
 }

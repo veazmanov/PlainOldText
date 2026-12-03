@@ -29,6 +29,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "The Directors note that the commission editing the Oeuvres complètes of Christiaan Huygens was the KNAW's, never appointed by them, and now appoint it themselves: Bierens de Haan, Van de Sande Bakhuyzen, Van den Berg, Bosscha, Campbell, du Rieu, Grinwis, Lorentz, Korteweg and Oudemans."
+    "summary": "The Directors note that the commission editing the Oeuvres complètes of Christiaan Huygens was the KNAW's, never appointed by them, and now appoint it themselves: Bierens de Haan, Van de Sande Bakhuyzen, Van den Berg, Bosscha, Campbell, du Rieu, Grinwis, Lorentz, Korteweg and Oudemans.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Exh. 20 Juni",
+            "note": "On Maatschappij letterhead. Heavily corrected draft; the printed-form date \"29en October 1886\" is struck and replaced by \"16 Juni 1887\". \"Exh.\" line = registration of dispatch (no. 236 D). Continues on the next photo."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Directeuren stellen er",
+            "note": "Pages 2–3 of the draft of 16 June 1887 (p. 1 = another photo). The Directors appoint their own commission for the Oeuvres Complètes and list its members. First six lines are heavily corrected; readings there are tentative. A small marginal note under \"Zij\" is illegible. The \"1887\" cover shows through at top (mirrored)."
+        }
+    ]
 }

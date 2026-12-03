@@ -1319,7 +1319,7 @@ body:where(.page-article) > article {
 
 /* An article's writer and addressee and its tags under its dateline (people_line() in people.php, tag_line() in
    tags.php), after "Part of" when there is one */
-:where(.page-article) :is(p.tag-line, p.people-line) {
+:where(.page-article) :is(p.tag-line, p.people-line, p.status-line) {
     max-width: 500px;
     margin: -0.75rem 0 1.25rem;
     text-align: center;
@@ -2150,4 +2150,9 @@ footer.site-footer a:hover {
 
 footer.site-footer svg {
     vertical-align: middle;
+}
+
+/* A draft transcription says so under its dateline (status_line() in index.php) */
+:where(.page-article) p.status-draft {
+    font-style: italic;
 }

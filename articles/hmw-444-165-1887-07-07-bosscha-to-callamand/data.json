@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha refuses a larger discount: the statutes do not allow it, and the publications are free only to members and exchange partners."
+    "summary": "Bosscha refuses a larger discount: the statutes do not allow it, and the publications are free only to members and exchange partners.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Ent. 7 Juli 1887 n° 243.",
+            "note": "Page 1 of Bosscha's reply on the price of the Archives néerlandaises; it falls between Callamand's enquiry of 10 June and his order of 13 July 1887 (both cards are in 444-167). Refuses a larger discount: the Society's statutes do not allow it, and its publications are free only to members and exchange partners. Registration \"Ent. 7 Juli 1887 n° 243\". Continues on the next photo. Behind: the Córdoba academy's letter of 22 April 1887."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "les Membres nouvellement",
+            "note": "Page 2 (last) of Bosscha's letter to Callamand of 7 July 1887."
+        }
+    ]
 }

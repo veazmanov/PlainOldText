@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "V. A. Julius asks for help in having a French translation of his paper on the theory of capillarity appear; Bosscha notes it is too large for the Archives."
+    "summary": "V. A. Julius asks for help in having a French translation of his paper on the theory of capillarity appear; Bosscha notes it is too large for the Archives.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Breda 20 October",
+            "note": "Page 1. Asks for help to have a French translation of his \"Bijdrage tot de theorie der capillaire verschijnselen\" (published by the Academy earlier in 1885) appear. Registration \"Exh. 21 October 1885 n° 32 / beantw. 25 October 1885 n° 33\", with Bosscha's note of the reply: the piece is too large for the Archives; let him send it to Oudemans at Delft."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "een samenvatting in",
+            "note": "Pages 2–3 (end) of Julius's letter of 20 Oct. 1885."
+        }
+    ]
 }

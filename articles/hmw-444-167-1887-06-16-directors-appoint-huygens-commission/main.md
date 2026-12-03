@@ -1,12 +1,7 @@
 # The Directors appoint their own Huygens commission
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2. A heavily corrected draft, written over an old form dated 29 October 1886. Readings in the first lines of p. 2 are tentative. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- On Maatschappij letterhead. Heavily corrected draft; the printed-form date "29en October 1886" is struck and replaced by "16 Juni 1887". "Exh." line = registration of dispatch (no. 236 D). Continues on the next photo.
-- Pages 2–3 of the draft of 16 June 1887 (p. 1 = another photo). The Directors appoint their own commission for the Oeuvres Complètes and list its members. First six lines are heavily corrected; readings there are tentative. A small marginal note under "Zij" is illegible. The "1887" cover shows through at top (mirrored).
+Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2. A heavily corrected draft, written over an old form dated 29 October 1886. Readings in the first lines of p. 2 are tentative.
 :::
 
 []{.page .unprinted n=1}Haarlem, den ~~29en October 1886~~ <ins>16 Juni 1887</ins> \

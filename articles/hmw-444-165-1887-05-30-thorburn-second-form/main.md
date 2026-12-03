@@ -1,11 +1,7 @@
 # Ottawa asks again
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 1. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- A second copy of the same printed form, dated a day later, with a handwritten list on the left. Pencil price calculations below the signature (in the Maatschappij's hand: "£ 6. 14 sh." etc.). Bosscha answered both on 15 June (another photo).
+Pages: p. 1 = photo 1; p. 2 = photo 1.
 :::
 
 []{.page .unprinted n=1}Geological and Natural History Survey of Canada. MUSEUM AND OFFICE, Sussex St. Ottawa May 30th 1887

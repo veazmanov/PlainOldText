@@ -1,14 +1,5 @@
 # The Maatschappij offers Teylers a diamond with inclusions
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1 of the offer of the diamond with inclusions (described by P. Harting, KNAW Verhandelingen, vol. 6, 1858); Teylers' acceptance is another photo. "bewaard" at bottom right is a catchword. Registration "Ent. 21 Januari 1887 n° 202".
-- Page 2 of the 21 Jan. 1887 offer (another photo). The phrase "in hunne laatste vergadering" is circled and marked with a caret to be moved after "en" (transposition mark).
-:::
-
 []{.page .unprinted n=1}Haarlem, den 21 Januari 1887 \
 Ent. 21 Januari 1887 n° 202
 

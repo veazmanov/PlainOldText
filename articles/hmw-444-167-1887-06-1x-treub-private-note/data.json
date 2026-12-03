@@ -26,6 +26,21 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "A private note to Bosscha accompanying Treub's official request about the Buitenzorg laboratory."
+    "summary": "A private note to Bosscha accompanying Treub's official request about the Buitenzorg laboratory.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Juni 1887 Zeer",
+            "note": "Private covering note to Bosscha for the official request of 12 June. Day uncertain (\"10\" or \"11\" June 1887). Pencil sums on the blank left page (later hand, upside down): 3 14/20 | 6,370 ... 1884 2123 1160 942 2180 98. Continues overleaf (next photos)."
+        },
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "sche Maatschappij een",
+            "note": "Page 2 of Treub's private note (another photo). Facing page blank."
+        }
+    ]
 }

@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "Dutch",
-    "summary": "Bosscha explains to Van den Berg that the library's books leave Haarlem only with the Directors' express authorisation and, as a rule, only to members."
+    "summary": "Bosscha explains to Van den Berg that the library's books leave Haarlem only with the Directors' express authorisation and, as a rule, only to members.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Haarlem 21 Sept. 1885",
+            "note": "Squared paper. Page 1: books from the library go out of town only with the Directors' express authorisation and, as far as he knows, only to members; on the Philosophical Transactions ... (continues). Registration \"Exh. 21 Sept. 1885 N° 2 S\". Answers Van den Berg's letter of 10 Sept. (another photo); its second page was not found."
+        }
+    ]
 }

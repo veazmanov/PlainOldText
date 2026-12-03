@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 167.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "German",
-    "summary": "The Physiologische Gesellschaft acknowledges the opening of the exchange and volume 21 of the Archives néerlandaises."
+    "summary": "The Physiologische Gesellschaft acknowledges the opening of the exchange and volume 21 of the Archives néerlandaises.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "6 Sept. 1887 Ent.",
+            "note": "Page 1. Acknowledges the opening of an exchange of publications between the Société Hollandaise and the Physiologische Gesellschaft, and receipt of vol. 21 of the Archives néerlandaises. Registration \"Ent. 6 Sept. 1887 n° 264\"; pencil \"6 Sept. 1887\". Behind: a letter on the printed letterhead of the Société Ouralienne d'Amateurs des Sciences naturelles, addressed to the Société Hollandaise, Haarlem."
+        }
+    ]
 }

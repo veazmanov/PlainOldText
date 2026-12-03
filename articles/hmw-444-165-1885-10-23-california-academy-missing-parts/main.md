@@ -1,12 +1,7 @@
 # The California Academy's missing parts
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 3. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Printed letterhead, lined paper. Page 1. Acknowledges Archives néerlandaises vol. XX, parts 1–2, lists missing parts, and explains a wrapper torn off in the New York mail. Registration "Exh. 10 Nov. 1885 n° 35". At top, the Museo Mineralogico letter behind is registered "Exh. 24 December 1885 n° 56 / beantw. 24 December 1885 n° 57".
-- Page 2 (last) of the San Francisco letter of 23 Oct. 1885. Suggests sending through the Smithsonian's international exchange system. The librarian's name and the final "for W. C." are uncertain.
+Pages: p. 1 = photo 1; p. 2 = photo 3.
 :::
 
 []{.page .unprinted n=1}Exh. 10 Nov. 1885 n° 35.

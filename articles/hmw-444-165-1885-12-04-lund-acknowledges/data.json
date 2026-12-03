@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Tegnér acknowledges the complete Archives and promises the Acta yearly."
+    "summary": "Tegnér acknowledges the complete Archives and promises the Acta yearly.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Lund le 4 Déc.",
+            "note": "Small card. Acknowledges the complete series of the Archives néerlandaises and promises the Acta Universitatis Lundensis yearly. Registration \"Exh. [9?] Dec. 1885 n° 45\"."
+        }
+    ]
 }

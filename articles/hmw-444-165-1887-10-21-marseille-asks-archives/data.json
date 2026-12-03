@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "The Société Scientifique Industrielle de Marseille asks for vols. XVIII, XIX and parts of XX of the Archives; the volumes were sent on 27 October."
+    "summary": "The Société Scientifique Industrielle de Marseille asks for vols. XVIII, XIX and parts of XX of the Archives; the volumes were sent on 27 October.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Société Scientifique Industrielle de Marseille.",
+            "note": "Printed letterhead (61, Rue Paradis). Registration \"Ent. 30 October 1887 n° 285 / beantw. n° 285\" (the second number may differ). Pencil note at left in Dutch: vols. XVIII, XIX and XX sent by parcel post on 27 October 1887. Signature uncertain."
+        }
+    ]
 }

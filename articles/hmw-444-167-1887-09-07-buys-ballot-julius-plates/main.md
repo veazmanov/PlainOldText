@@ -1,15 +1,5 @@
 # Buys Ballot asks for plates for Julius's dissertation
 
-::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 3. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Page 1. On behalf of his assistant Julius (V. A. Julius, who took his doctorate at Utrecht in 1888 on the radiant energy of burning elements by wavelength), asks whether the plates — one showing his apparatus, one a graphical representation — could be ... (continues). Registration "Ent. 7 Sept. 1887 n° 265".
-- Left page concludes the 7 Sept. request (another photo); signed on p. 3 (another photo). Right page is Bosscha's reply of 10 Sept. 1887, registered "Ent. 10 Sept. 1887 n° 266", continued on the next photo. "ingewikkeld [?]" in the right page is a weak reading.
-- Page 3 (last) of the letter about Julius's dissertation plates (another photo, another photo). "Engelman" = Th. W. Engelmann, Utrecht physiologist.
-:::
-
 []{.page .unprinted n=1}Utrecht 7 Sept. 87 \
 Ent. 7 Sept. 1887 n° 265
 

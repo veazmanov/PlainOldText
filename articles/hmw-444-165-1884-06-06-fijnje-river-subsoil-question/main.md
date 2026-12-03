@@ -1,11 +1,7 @@
 # A defeated prize question on river subsoils
 
 ::: {.editorial-note}
-Transcribed from photographs taken at the Noord-Hollands Archief on 2 December 2026. Spelling, capitals and punctuation as written; abbreviations kept. Lines of a heading, address, registration or signature are kept as separate lines; running text is joined, but paragraph breaks inside the body are not yet marked. ~~Struck~~ words are shown struck through, and words added between the lines are underlined. [?] marks an uncertain reading and [...] an illegible word. "Ent." or "Exh." lines are the Maatschappij's registration of the letter. Pages: p. 1 = photo 1. Only the first page was photographed. It was kept with the 1885 papers because the same writer revived the question in March 1885. Draft transcription, not yet checked against the photographs.
-
-**Notes from the first draft.**
-
-- Squared paper. Page 1 of the 1884 letter (a copy kept with the 1885 papers?) about prize question III of May 1884, voted down; his deafness kept him from following the debate. Underlining in the original. "den" at bottom right is a catchword; the rest was not photographed.
+Only the first page was photographed. It was kept with the 1885 papers because the same writer revived the question in March 1885.
 :::
 
 []{.page .unprinted n=1}Nymegen 6 Junij 1884.

@@ -25,5 +25,14 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
-    "summary": "A second copy of the Canadian form, a day later, with pencil price calculations by the Maatschappij."
+    "status": "draft",
+    "summary": "A second copy of the Canadian form, a day later, with pencil price calculations by the Maatschappij.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Geological and Natural",
+            "note": "A second copy of the same printed form, dated a day later, with a handwritten list on the left. Pencil price calculations below the signature (in the Maatschappij's hand: \"£ 6. 14 sh.\" etc.). Bosscha answered both on 15 June (another photo)."
+        }
+    ]
 }

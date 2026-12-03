@@ -25,6 +25,15 @@
     "source_url": "",
     "source": "Manuscript in the Archief van de Hollandsche Maatschappij der Wetenschappen, Noord-Hollands Archief, Haarlem, toegang 444, inv.nr. 165.",
     "transcribed_from": "photographs taken by the editor at the Noord-Hollands Archief on 2 December 2026.",
+    "status": "draft",
     "language": "French",
-    "summary": "Bosscha answers Ottawa that the Archives are for sale only: vols. I–XX cost £7½."
+    "summary": "Bosscha answers Ottawa that the Archives are for sale only: vols. I–XX cost £7½.",
+    "notes": [
+        {
+            "edition": "main",
+            "type": "explanatory",
+            "on": "Harlem, ce 15 Juin 1887.",
+            "note": "On the Société's printed letterpaper. Answers Thorburn's letters of 29 and 30 May (next photos): the Archives can only be bought; vols. I–XX cost £7½. Registration \"Exh. 15 Juni 1887 n° 22[?]\" (last digit unclear)."
+        }
+    ]
 }
