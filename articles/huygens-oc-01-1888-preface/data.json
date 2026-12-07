@@ -1,0 +1,30 @@
+{
+    "id": "ty0me",
+    "title": "Préface and Avertissement to the Œuvres complètes, Tome I",
+    "publication": "Oeuvres complètes de Christiaan Huygens, Tome I: Correspondance 1638–1656",
+    "tags": [
+        "oeuvres-completes"
+    ],
+    "category": "book-chapter",
+    "language": "French",
+    "author": "The Directors of the Société hollandaise des Sciences (J. W. M. Schorer, J. Bosscha) and the Commission de rédaction (D. Bierens de Haan)",
+    "from": [
+        "hmw",
+        "schorer",
+        "bosscha",
+        "huygens-commissie",
+        "bierens-de-haan"
+    ],
+    "full_title": "Oeuvres complètes de Christiaan Huygens, publiées par la Société hollandaise des Sciences. Tome premier: Correspondance 1638–1656",
+    "place": "La Haye",
+    "printer": "Martinus Nijhoff",
+    "year": "1888",
+    "month": "02",
+    "date_written": "février 1888",
+    "date_sort": "1888-02",
+    "page": "[Préface, unnumbered], IX–XV",
+    "source_url": "https://www.dbnl.org/tekst/huyg003oeuv01_01/huyg003oeuv01_01_0001.php",
+    "source": "The front matter of the first volume of the *Oeuvres complètes de Christiaan Huygens* (La Haye: Martinus Nijhoff, 1888; printed at Haarlem by Joh. Enschedé en Zonen): the Préface of the Directors of the Hollandsche Maatschappij der Wetenschappen, dated Haarlem, February 1888, and the Avertissement of the editorial commission.",
+    "transcribed_from": "the digitised text in the DBNL ([Préface](https://www.dbnl.org/tekst/huyg003oeuv01_01/huyg003oeuv01_01_0001.php), [Avertissement](https://www.dbnl.org/tekst/huyg003oeuv01_01/huyg003oeuv01_01_0002.php)).",
+    "summary": "The Directors of the Hollandsche Maatschappij tell the history of Huygens's papers from his bequest to Leiden to the KNAW's commission of 1882, and how the Maatschappij took the edition over and gave the printing to Enschedé. The editorial commission then explains why the Correspondence comes first, in chronological order, and how letters were dated, transcribed and annotated."
+}
