@@ -1,0 +1,18 @@
+{
+    "nha-444": {
+        "repository": "Noord-Hollands Archief",
+        "place": "Haarlem",
+        "title": "Archief van de Hollandsche Maatschappij der Wetenschappen",
+        "short_title": "Hollandsche Maatschappij der Wetenschappen",
+        "toegang": "444",
+        "summary": "The archive of the Hollandsche Maatschappij der Wetenschappen, the scientific society at Haarlem that published the *Œuvres complètes* of Christiaan Huygens from 1888. The correspondence of its Secretary is kept as one inventory number a year, from inv.nr. 165 for 1885."
+    },
+    "nha-64": {
+        "repository": "Noord-Hollands Archief",
+        "place": "Haarlem",
+        "title": "Archief van de Koninklijke Nederlandse Akademie van Wetenschappen",
+        "short_title": "Koninklijke Nederlandse Akademie van Wetenschappen",
+        "toegang": "64",
+        "summary": "The archive of the Royal Netherlands Academy of Arts and Sciences (KNAW), Amsterdam, kept at the Noord-Hollands Archief. Inv.nr. 246 is its dossier on Christiaan Huygens, digitised and online."
+    }
+}

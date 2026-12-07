@@ -8,6 +8,7 @@ require_once('search.php');
 require_once('commentary.php');
 require_once('tags.php');
 require_once('people.php');
+require_once('archives.php');
 
 $request_uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
@@ -74,6 +75,12 @@ if (preg_match('#^people/([a-z0-9-]+)$#', $clean_uri, $m)) {
         exit;
     }
     render_person($m[1]);
+    exit;
+}
+
+// 2e. Archives: the fonds and inventory numbers the archival collections come from (archives.php)
+if ($clean_uri === "archives") {
+    render_archive_list();
     exit;
 }
 
@@ -355,6 +362,7 @@ function render_collection($key)
         'title'       => '<h1>' . h($c['title']) . '</h1>'
             . ($c['subtitle'] ? '<p class="subtitle">' . h($c['subtitle']) . '</p>' : ''),
         'dateline'    => dateline(['<span class="dateline-pub">' . h($c['author'] ?: $c['pub']) . '</span>', '<span>' . h($c['date']) . '</span>']),
+        'context'     => archive_line($c) ?: null,
         'summary'     => $c['summary'],
         'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'conventions', 'copyright', 'method']) . status_summary($c) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
