@@ -52,7 +52,7 @@ A work in several parts, such as the chapters of a book, is a collection: each p
 
 ## Tags
 
-A tag follows a thread that runs across collections, such as the making of the Huygens edition, through letters in several archives. An article names its tags in `"tags"` in its `data.json`; a collection's `"tags"` in `collections.json` apply to every part. `articles/tags.json` gives each tag key a `title` and a `summary`. `/tags` lists the tags and `/tags/<key>` a tag's articles in date order (a letter's `date_sort`, otherwise its date), with the collection each comes from; an article shows its tags under its dateline (`html/tags.php`). A tag missing from `tags.json` still works, titled from its key, and is logged.
+A tag follows a thread that runs across collections, such as the making of the Huygens edition, through letters in several archives. An article names its tags in `"tags"` in its `data.json`; a collection's `"tags"` in `collections.json` apply to every part. `articles/tags.json` gives each tag key a `title` and a `summary`. The catalogue's Filters panel filters its cards by tag (`?tag=<key>`; a collection's card has its own tags and its parts'). `/tags` lists the tags and `/tags/<key>` a tag's articles in date order (a letter's `date_sort`, otherwise its date), with the collection each comes from; an article shows its tags under its dateline (`html/tags.php`). A tag missing from `tags.json` still works, titled from its key, and is logged.
 
 ## People
 

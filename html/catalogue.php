@@ -3,6 +3,9 @@ $sort = $_GET['sort'] ?? 'newest';
 $query = trim($_GET['q'] ?? '');
 $category = $_GET['category'] ?? '';
 $author = $_GET['author'] ?? '';
+$tag = $_GET['tag'] ?? '';
+// Tags for the filter, in the order of $tags (by title), each with its number of cards
+$tag_counts = array_count_values(array_merge(...array_column($links, 'tags')));
 $category_counts = array_count_values(array_column($links, 'category'));
 // Authors for the filter, by surname ("Alexis of Piemont" by its first word), with Anonymous last
 $author_counts = array_count_values(array_merge(...array_column($links, 'authors')));
@@ -26,7 +29,7 @@ include __DIR__ . '/partials/head.php';
     <article>
         <section>
             <?php // Filters start collapsed unless one is active, so a filtered link shows why ?>
-            <?php $filters_open = $category !== '' || $author !== '' || $sort === 'oldest'; ?>
+            <?php $filters_open = $category !== '' || $author !== '' || $tag !== '' || $sort === 'oldest'; ?>
             <?php // Typing filters the cards; Enter searches the full text (search.php) ?>
             <form class="sans catalogue-tools" role="search" action="/search" method="get">
                 <div class="tools-row">
@@ -66,6 +69,23 @@ include __DIR__ . '/partials/head.php';
                             <?php endforeach; ?>
                         </div>
                     </div>
+                    <?php if ($tag_counts): ?>
+                    <div class="filter-group">
+                        <span class="filter-label" id="tag-label">Tag</span>
+                        <div class="category-filter" role="group" aria-labelledby="tag-label">
+                            <button type="button" data-tag="" aria-pressed="<?= $tag === '' ? 'true' : 'false' ?>">
+                                All<span class="n"><?= count($links) ?></span>
+                            </button>
+                            <?php foreach ($tags as $key => $t):
+                                if (empty($tag_counts[$key])) continue; ?>
+                                <button type="button" data-tag="<?= htmlspecialchars($key) ?>"
+                                    aria-pressed="<?= $tag === $key ? 'true' : 'false' ?>">
+                                    <?= htmlspecialchars($t['title']) ?><span class="n"><?= $tag_counts[$key] ?></span>
+                                </button>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                    <?php endif; ?>
                     <div class="filter-group">
                         <span class="filter-label" id="author-label">Author</span>
                         <div class="category-filter" role="group" aria-labelledby="author-label">
@@ -123,7 +143,8 @@ include __DIR__ . '/partials/head.php';
                     <li class="<?= !empty($article['featured']) ? 'is-featured' : '' ?><?= !empty($article['is_collection']) ? ' is-collection' : '' ?>"
                         data-search="<?= htmlspecialchars($search_text) ?>"
                         data-category="<?= htmlspecialchars($article['category']) ?>"
-                        data-authors="<?= htmlspecialchars(implode('|', $article['authors'])) ?>">
+                        data-authors="<?= htmlspecialchars(implode('|', $article['authors'])) ?>"
+                        data-tags="<?= htmlspecialchars(implode('|', $article['tags'] ?? [])) ?>">
                         <div class="clip">
                             <p class="clip-byline sans">
                                 <span class="clip-pub"><?= htmlspecialchars($article['pub']) ?></span>

@@ -217,6 +217,8 @@ function get_compiled_links()
                 $c['author'] && empty($c['author_is_editor']) ? [$c['author']] : [],
                 array_merge(...array_column($parts[$key], 'authors'))
             ))),
+            // For the tag filter: the collection's tags and its parts' own (a part's tags include its collection's)
+            'tags' => array_values(array_unique(array_merge(...array_column($parts[$key], 'tags')))),
             'parts' => count($parts[$key]),
             'card_scan' => null,
             'excerpt' => null,
@@ -252,7 +254,7 @@ function get_article_preview($uri)
 
 function render_catalogue()
 {
-    global $site_name, $categories, $last_edited, $newly_added, $stable_ids, $metadata, $collection_ids, $collections;
+    global $site_name, $categories, $tags, $last_edited, $newly_added, $stable_ids, $metadata, $collection_ids, $collections;
     $links = get_compiled_links();
     // Articles or collections shown above the cards, by label
     $spotlight = [];
