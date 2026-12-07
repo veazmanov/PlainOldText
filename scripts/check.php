@@ -2,7 +2,7 @@
 // ./scripts/check.php
 // Checks the articles before they are published; ./deploy runs it after building and stops if it finds an error.
 // Errors: a data.json that doesn't parse, a missing, malformed or duplicate id, an unknown category, status,
-// collection, tag, person or archive, a malformed date, a scan that isn't in the local scans folder, a Markdown table run together onto
+// collection, tag or person, a malformed date, a scan that isn't in the local scans folder, a Markdown table run together onto
 // one line, and the editor's notes and translations (scripts/check-notes.php, scripts/check-translations.php).
 // Warnings (printed, but not stopping a deploy): collections without a source or copyright, letters in a dated
 // collection without a date_sort, articles whose scans folder isn't on this computer.
@@ -41,7 +41,6 @@ $statuses = $m[1];
 $collections = $read_json("$articles/collections.json", 'collections.json') ?? [];
 $tags = $read_json("$articles/tags.json", 'tags.json') ?? [];
 $people = $read_json("$articles/people.json", 'people.json') ?? [];
-$archives = $read_json("$articles/archives.json", 'archives.json') ?? [];
 
 // Ids: five characters from assign-ids.php's alphabet, never used twice (articles, collections, commentary)
 $id_pattern = '/^[0-9a-hjkmnp-tv-z]{5}$/';
@@ -70,21 +69,6 @@ foreach ($collections as $key => $c) {
     foreach ((array) ($c['tags'] ?? []) as $tag) {
         if (!isset($tags[$tag])) {
             $error($where, "tag '$tag' is not in tags.json");
-        }
-    }
-    if (isset($c['archive'])) {
-        if (!isset($archives[$c['archive']])) {
-            $error($where, "archive '{$c['archive']}' is not in archives.json");
-        }
-        if (trim((string) ($c['inventory'] ?? '')) === '') {
-            $warn($where, 'an archive but no "inventory" number');
-        }
-    }
-}
-foreach ($archives as $key => $a) {
-    foreach (['repository', 'title', 'toegang'] as $field) {
-        if (trim((string) ($a[$field] ?? '')) === '') {
-            $error("archives.json $key", "no \"$field\"");
         }
     }
 }

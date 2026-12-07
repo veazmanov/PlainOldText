@@ -1318,8 +1318,8 @@ body:where(.page-article) > article {
 }
 
 /* An article's writer and addressee and its tags under its dateline (people_line() in people.php, tag_line() in
-   tags.php), after "Part of" when there is one; a collection's archive (archive_line() in archives.php) */
-:where(.page-article) :is(p.tag-line, p.people-line, p.status-line, p.archive-line) {
+   tags.php), after "Part of" when there is one */
+:where(.page-article) :is(p.tag-line, p.people-line, p.status-line) {
     max-width: 500px;
     margin: -0.75rem 0 1.25rem;
     text-align: center;
@@ -2155,21 +2155,4 @@ footer.site-footer svg {
 /* A draft transcription says so under its dateline (status_line() in index.php) */
 :where(.page-article) p.status-draft {
     font-style: italic;
-}
-
-/* /archives: each fonds under its repository, its collections by inventory number (archives.php) */
-.page-archives .archive-fonds {
-    margin-bottom: 2.5rem;
-}
-
-.page-archives .archive-title {
-    margin-top: -0.5rem;
-    font-size: 0.85rem;
-    color: var(--tufte-muted);
-}
-
-.page-archives .archive-inventory {
-    font-size: 0.8rem;
-    color: var(--tufte-muted);
-    margin-right: 0.35rem;
 }

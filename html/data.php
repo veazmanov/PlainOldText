@@ -328,10 +328,6 @@ foreach ($sources['collections'] ?: [] as $key => $c) {
         'map'     => $c['map'] ?? '',
         // Tags every part of the collection takes (see tags.php)
         'tags'    => array_values(array_filter(array_map('strval', (array) ($c['tags'] ?? [])))),
-        // For a collection transcribed from one archival unit: the key of its archive (fonds) in archives.json, and
-        // its inventory number there, listed at /archives (archives.php)
-        'archive'   => isset($c['archive']) ? (string) $c['archive'] : null,
-        'inventory' => isset($c['inventory']) ? (string) $c['inventory'] : null,
         'members' => [],
     ];
 }
@@ -456,41 +452,6 @@ foreach ($collections as $key => $c) {
         'category'  => array_key_first($part_categories),
     ];
 }
-
-// Archives: the fonds the archival collections were transcribed from. articles/archives.json gives each a key, its
-// "repository" and "place", its "title", a "short_title", its "toegang" (the archive's number at the repository) and a
-// "summary"; a collection names it in "archive", with its "inventory" number (inv.nr.). /archives lists them by
-// repository and toegang, each with its collections by inventory number (archives.php). Keyed by key, with 'members',
-// a list of collection keys.
-$archives = [];
-foreach ($sources['archives'] ?? [] as $key => $a) {
-    $archives[$key] = [
-        'key'         => (string) $key,
-        'repository'  => $a['repository'] ?? '',
-        'place'       => $a['place'] ?? '',
-        'title'       => $a['title'] ?? $key,
-        'short_title' => $a['short_title'] ?? ($a['title'] ?? $key),
-        'toegang'     => (string) ($a['toegang'] ?? ''),
-        'summary'     => $a['summary'] ?? '',
-        'members'     => [],
-    ];
-}
-foreach ($collections as $key => $c) {
-    if ($c['archive'] === null) {
-        continue;
-    }
-    if (!isset($archives[$c['archive']])) {
-        error_log("Plain Old Text: collection '$key' names archive '{$c['archive']}', which is not in archives.json");
-        $collections[$key]['archive'] = null;
-        continue;
-    }
-    $archives[$c['archive']]['members'][] = $key;
-}
-foreach ($archives as $key => $a) {
-    usort($a['members'], fn($x, $y) => strnatcmp((string) $collections[$x]['inventory'], (string) $collections[$y]['inventory']));
-    $archives[$key]['members'] = $a['members'];
-}
-uasort($archives, fn($a, $b) => [$a['repository'], (int) $a['toegang']] <=> [$b['repository'], (int) $b['toegang']]);
 
 // "Newly added", unless set above: the article or collection added last, by the times in added.json, which
 // build-articles.sh takes from git (the commit that added each data.json; for one not yet committed, its
