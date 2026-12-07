@@ -66,6 +66,9 @@ foreach ($collections as $key => $c) {
             $warn($where, "no \"$field\"");
         }
     }
+    if (isset($c['category']) && !in_array($c['category'], $categories, true)) {
+        $error($where, "category '{$c['category']}' is not one of " . implode(', ', $categories));
+    }
     foreach ((array) ($c['tags'] ?? []) as $tag) {
         if (!isset($tags[$tag])) {
             $error($where, "tag '$tag' is not in tags.json");

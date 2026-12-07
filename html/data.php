@@ -130,6 +130,9 @@ $article_files = [];
 // Values for "category" in data.json, with their labels in the catalogue filter.
 $categories = [
     'newspaper'    => 'Newspapers',
+    // For a collection only, set in collections.json: letters and papers transcribed from an archive's inventory
+    // number. Its parts keep their own category (letter), which citations and the date order go by.
+    'archive'      => 'Archives',
     'letter'       => 'Letters',
     'book-chapter' => 'Book chapters',
     'journal'      => 'Journals',
@@ -317,6 +320,8 @@ foreach ($sources['collections'] ?: [] as $key => $c) {
         'order'       => $c['order'] ?? null,
         // How a citation names the edition, before a part's page: "NK 4, p. 97"
         'short_title' => $c['short_title'] ?? null,
+        // Optional: the collection's catalogue category, instead of the one most of its parts have (see below)
+        'own_category' => $c['category'] ?? null,
         // Optional, for a collection whose first part isn't by its main author: the byline and the citation's author
         'main_author' => $c['author'] ?? null,
         // True when that author edited the book rather than wrote it, cited as "Jacob Bartsch, ed., <em>…</em>"
@@ -440,7 +445,7 @@ foreach ($collections as $key => $c) {
     }
     $collections[$key]['edition_members'] = $c['edition_members'];
     // The byline and date are the first part's; the category is the one most of its parts have (a collection of
-    // letters whose first part is its folder cover is still letters)
+    // letters whose first part is its folder cover is still letters), unless collections.json gives its own
     $first = $metadata[$c['members'][0]];
     $part_categories = array_count_values(array_map(fn($slug) => $metadata[$slug]['category'], $c['members']));
     arsort($part_categories);
@@ -449,7 +454,7 @@ foreach ($collections as $key => $c) {
         'author'    => $c['main_author'] ?: $first['author'],
         'date'      => $first['date'],
         'sort_date' => $first['sort_date'],
-        'category'  => array_key_first($part_categories),
+        'category'  => $c['own_category'] ?? array_key_first($part_categories),
     ];
 }
 
