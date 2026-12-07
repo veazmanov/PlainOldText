@@ -322,6 +322,12 @@ foreach ($sources['collections'] ?: [] as $key => $c) {
         'short_title' => $c['short_title'] ?? null,
         // Optional: the collection's catalogue category, instead of the one most of its parts have (see below)
         'own_category' => $c['category'] ?? null,
+        // Optional, for a collection from an archive: its toegang (access number) and inventory number, shown in
+        // place of the author on its card and contents page ("Toegang 64 · inv.nr. 246")
+        'toegang'     => trim((string) ($c['toegang'] ?? '')),
+        'inventory'   => trim((string) ($c['inventory'] ?? '')),
+        // Optional: how many scans the whole archival unit has, to show "19 of 252 scans transcribed"
+        'scans_total' => isset($c['scans_total']) ? (int) $c['scans_total'] : null,
         // Optional, for a collection whose first part isn't by its main author: the byline and the citation's author
         'main_author' => $c['author'] ?? null,
         // True when that author edited the book rather than wrote it, cited as "Jacob Bartsch, ed., <em>…</em>"
@@ -450,6 +456,11 @@ foreach ($collections as $key => $c) {
     $part_categories = array_count_values(array_map(fn($slug) => $metadata[$slug]['category'], $c['members']));
     arsort($part_categories);
     $collections[$key] += [
+        // The archival reference, or '' (see "toegang" above)
+        'archive_ref' => $c['toegang'] !== '' && $c['inventory'] !== ''
+            ? 'Toegang ' . $c['toegang'] . ' · inv.nr. ' . $c['inventory'] : '',
+        // The distinct scan files its parts were transcribed from, against scans_total
+        'scans_transcribed' => count(array_unique(array_merge(...array_map(fn($slug) => (array) $metadata[$slug]['scans'], $c['members'])))),
         'pub'       => $first['pub'],
         'author'    => $c['main_author'] ?: $first['author'],
         'date'      => $first['date'],

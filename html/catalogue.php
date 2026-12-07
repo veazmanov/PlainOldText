@@ -147,7 +147,8 @@ include __DIR__ . '/partials/head.php';
                         data-tags="<?= htmlspecialchars(implode('|', $article['tags'] ?? [])) ?>">
                         <div class="clip">
                             <p class="clip-byline sans">
-                                <span class="clip-pub"><?= htmlspecialchars($article['pub']) ?></span>
+                                <?php // An archive collection's card is headed by its archival reference, not its authors ?>
+                                <span class="clip-pub"><?= htmlspecialchars(($article['archive_ref'] ?? '') ?: $article['pub']) ?></span>
                                 <span class="clip-date"><?= htmlspecialchars($article['date']) ?></span>
                             </p>
 
@@ -185,7 +186,7 @@ include __DIR__ . '/partials/head.php';
 
                             <p class="clip-foot sans">
                                 <?php if (!empty($article['is_collection'])): ?>
-                                    <span><?= $article['parts'] ?> parts &middot; <?= $minutes ?> min read</span>
+                                    <span><?= $article['parts'] ?> parts &middot; <?php if ($article['scans_total']): ?><?= scans_transcribed($article) ?> &middot; <?php endif; ?><?= $minutes ?> min read</span>
                                 <?php elseif ($article['words'] > 0): ?>
                                     <span><?= $minutes ?> min read</span>
                                 <?php else: ?>

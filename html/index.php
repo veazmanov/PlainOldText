@@ -356,7 +356,11 @@ function render_collection($key)
     $content = info_panel([
         'title'       => '<h1>' . h($c['title']) . '</h1>'
             . ($c['subtitle'] ? '<p class="subtitle">' . h($c['subtitle']) . '</p>' : ''),
-        'dateline'    => dateline(['<span class="dateline-pub">' . h($c['author'] ?: $c['pub']) . '</span>', '<span>' . h($c['date']) . '</span>']),
+        'dateline'    => dateline([
+            '<span class="dateline-pub">' . h($c['archive_ref'] ?: ($c['author'] ?: $c['pub'])) . '</span>',
+            '<span>' . h($c['date']) . '</span>',
+            $c['scans_total'] ? '<span>' . scans_transcribed($c) . '</span>' : '',
+        ]),
         'summary'     => $c['summary'],
         'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'conventions', 'copyright', 'method']) . status_summary($c) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
@@ -365,6 +369,12 @@ function render_collection($key)
     ]) . '<h2>Contents</h2>' . $order_switch . '<ol class="collection-contents">' . $items . '</ol>';
 
     include(__DIR__ . '/layout.php');
+}
+
+// For a collection with scans_total: "19 of 252 scans transcribed"
+function scans_transcribed($c)
+{
+    return number_format($c['scans_transcribed']) . ' of ' . number_format($c['scans_total']) . ' scans transcribed';
 }
 
 // In a collection's panel: the letters whose dates are still to be checked, each with its question

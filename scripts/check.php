@@ -69,6 +69,9 @@ foreach ($collections as $key => $c) {
     if (isset($c['category']) && !in_array($c['category'], $categories, true)) {
         $error($where, "category '{$c['category']}' is not one of " . implode(', ', $categories));
     }
+    if (($c['category'] ?? null) === 'archive' && (trim((string) ($c['toegang'] ?? '')) === '' || trim((string) ($c['inventory'] ?? '')) === '')) {
+        $warn($where, 'an archive collection without "toegang" and "inventory"');
+    }
     foreach ((array) ($c['tags'] ?? []) as $tag) {
         if (!isset($tags[$tag])) {
             $error($where, "tag '$tag' is not in tags.json");
@@ -90,6 +93,8 @@ foreach ($people as $key => $p) {
 }
 
 $checked = 0;
+// The distinct scans of each collection's parts, against its scans_total
+$collection_scans = [];
 foreach (glob("$articles/*", GLOB_ONLYDIR) as $dir) {
     $slug = basename($dir);
     $mds = glob("$dir/*.md");
@@ -115,6 +120,11 @@ foreach (glob("$articles/*", GLOB_ONLYDIR) as $dir) {
     $key = $data['collection'] ?? null;
     if ($key !== null && !isset($collections[$key])) {
         $error($slug, "collection '$key' is not in collections.json");
+    }
+    if ($key !== null) {
+        foreach ((array) ($data['scans'] ?? []) as $scan) {
+            $collection_scans[$key][$scan] = true;
+        }
     }
     foreach ((array) ($data['tags'] ?? []) as $tag) {
         if (!isset($tags[$tag])) {
@@ -171,6 +181,12 @@ foreach (glob("$articles/*", GLOB_ONLYDIR) as $dir) {
                 $error($slug, basename($md) . ' line ' . ($n + 1) . ': a Markdown table run together onto one line');
             }
         }
+    }
+}
+foreach ($collections as $key => $c) {
+    $n = count($collection_scans[$key] ?? []);
+    if (isset($c['scans_total']) && (int) $c['scans_total'] < $n) {
+        $warn("collection $key", "scans_total is {$c['scans_total']}, but its parts list $n scans");
     }
 }
 if (!is_dir($scans_dir)) {
