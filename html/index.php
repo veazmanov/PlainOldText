@@ -281,7 +281,8 @@ function inline_markdown($s)
 // "english_translation": what the translation here is, and the published one (collections.json);
 // "copyright": why the text is free to reproduce (data.json, collections.json); "method": how a collection's
 // parts were ordered and dated; "date_note": how a letter's sort date was arrived at; "date_to_check": what is unsure.
-function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'])
+// $url: the page's stable URL, if any, put after the "Cite as" entry as "Available online: <url>" (and copied with it).
+function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'], $url = null)
 {
     $labels = ['source' => 'Cite as', 'transcribed_from' => 'Transcribed from', 'conventions' => 'Conventions', 'copyright' => 'Copyright',
         'english_translation' => 'English translation', 'method' => 'Method', 'date_note' => 'Method', 'date_to_check' => 'To check'];
@@ -290,8 +291,13 @@ function source_note($record, $fields = ['source', 'transcribed_from', 'copyrigh
         if (trim((string) ($record[$field] ?? '')) !== '') {
             if ($field === 'source') {
                 // The entry on its own, for the "Copy" button after it (toggles.js), which copies it without the label
+                $entry = rtrim($record[$field]);
+                $online = '';
+                if ($url !== null) {
+                    $online = (preg_match('/[.!?]$/', $entry) ? '' : '.') . ' Available online: <a href="' . h($url) . '">' . h($url) . '</a>';
+                }
                 $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> <span id="source-citation">'
-                    . inline_markdown($record[$field]) . '</span></p>'
+                    . inline_markdown($entry) . $online . '</span></p>'
                     . '<button type="button" class="cite-copy" data-target="source-citation" hidden>Copy</button>';
             } else {
                 $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> ' . inline_markdown($record[$field]) . '</p>';
@@ -369,7 +375,7 @@ function render_collection($key)
             $c['scans_total'] ? '<span>' . scans_transcribed($c) . '</span>' : '',
         ]),
         'summary'     => $c['summary'],
-        'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'conventions', 'copyright', 'method']) . status_summary($c) . date_checks($c)),
+        'source_note' => gemini_links(source_note($c, ['source', 'english_translation', 'transcribed_from', 'conventions', 'copyright', 'method'], $site_url . '/stable/' . $c['id']) . status_summary($c) . date_checks($c)),
         'citation'    => chicago_book_citation(['author' => $c['author'], 'author_is_editor' => $c['author_is_editor'], 'source_url' => $c['source_url'] ?: $metadata[$c['members'][0]]['source_url']] + $metadata[$c['members'][0]], $c['title'], $site_url . '/stable/' . $c['id']),
         'github_url'  => $github_repo . '/blob/main/articles/collections.json',
         'map_url'     => $c['map'],
@@ -557,7 +563,7 @@ function render_article($uri, $scans_open = false)
         // One note: the source (from data.json), then how the text was transcribed and the editorial
         // notes of the files shown. The translation alone leaves out the text's, which are about the transcription.
         [$file_note, $content] = split_editorial_note($content);
-        $source_note = source_note($meta, $translation_only ? ['source', 'date_note', 'date_to_check'] : ['source', 'transcribed_from', 'date_note', 'date_to_check'])
+        $source_note = source_note($meta, $translation_only ? ['source', 'date_note', 'date_to_check'] : ['source', 'transcribed_from', 'date_note', 'date_to_check'], $site_url . $slug_url)
             // The collection's transcription conventions, about the text (so not beside a translation alone)
             . ($meta['collection'] !== null && !$translation_only ? source_note($collections[$meta['collection']], ['conventions']) : '')
             . $file_note;
