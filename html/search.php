@@ -6,7 +6,8 @@
 // links into the article with a text fragment (#:~:text=), which scrolls to it and highlights it.
 
 // A word reduced for matching: lower case, no accents, long s as s, u/v, i/j and i/y alike, doubled letters single
-// and a final e dropped ("Milke", "milk" and "milkes" all begin "milk"; "verie" and "very" are both "ueri").
+// and a final e dropped ("Milke", "milk" and "milkes" all begin "milk"; "verie" and "very" are both "ueri"). A gh before
+// a vowel is a g, so Huyghens, Huijgens and Huygens are one name.
 function search_norm(string $word): string
 {
     $w = mb_strtolower($word);
@@ -17,6 +18,7 @@ function search_norm(string $word): string
     $w = preg_replace('/[^a-z0-9]/', '', $w);
     $w = strtr($w, 'vjy', 'uii');
     $w = preg_replace('/(.)\1+/', '$1', $w);
+    $w = preg_replace('/gh(?=[aeiou])/', 'g', $w); // Huyghens, Huygens; Ghent, Gent
     $w = preg_replace('/gue(s?)$/', 'ge$1', $w); // plague, plage; tongue, tonge
     return strlen($w) > 3 ? preg_replace('/e$/', '', $w) : $w;
 }
