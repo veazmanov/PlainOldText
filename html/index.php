@@ -281,7 +281,7 @@ function inline_markdown($s)
 // "english_translation": what the translation here is, and the published one (collections.json);
 // "copyright": why the text is free to reproduce (data.json, collections.json); "method": how a collection's
 // parts were ordered and dated; "date_note": how a letter's sort date was arrived at; "date_to_check": what is unsure.
-// $url: the page's stable URL, if any, put after the "Cite as" entry as "Available online: <url>" (and copied with it).
+// $url: the page's stable URL, if any, put after the "Cite as" entry as "Transcription available at: <url>" (and copied with it).
 function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'], $url = null)
 {
     $labels = ['source' => 'Cite as', 'transcribed_from' => 'Transcribed from', 'conventions' => 'Conventions', 'copyright' => 'Copyright',
@@ -294,7 +294,7 @@ function source_note($record, $fields = ['source', 'transcribed_from', 'copyrigh
                 $entry = rtrim($record[$field]);
                 $online = '';
                 if ($url !== null) {
-                    $online = (preg_match('/[.!?]$/', $entry) ? '' : '.') . ' Available online: <a href="' . h($url) . '">' . h($url) . '</a>';
+                    $online = (preg_match('/[.!?]$/', $entry) ? '' : '.') . ' Transcription available at: <a href="' . h($url) . '">' . h($url) . '</a>';
                 }
                 $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> <span id="source-citation">'
                     . inline_markdown($entry) . $online . '</span></p>'
