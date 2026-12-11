@@ -1,9 +1,10 @@
 <?php // ./html/partials/info_panel.php
 // The top of a page about a text, rendered by info_panel() in index.php from $info: the title, with an "i" beside it
 // (then a quotation mark, which opens the citation, and a map icon, when there is a map), then the dateline and a line
-// of context, such as the collection, a click away. The "i" opens a panel about the text: the summary and source note,
-// then the page tools in two groups: Source (source link) and Text (markdown, GitHub, corrections). Kept out of the way
-// so that the eye goes from the title to the text. toggles.js opens the panel and the citation; without JS, :target does.
+// of context, such as the collection, a click away. The "i" opens a panel about the text: the source note, then the
+// generated summary, labelled "Description (AI-generated)", then the page tools in two groups: Source (source link)
+// and Text (markdown, GitHub, corrections). Kept out of the way so that the eye goes from the title to the text.
+// toggles.js opens the panel and the citation; without JS, :target does.
 ?>
 <div class="article-top" style="--title-icons: <?= 1 + (bool) $info['citation'] + (bool) $info['map_url'] ?>">
     <?= trim($info['title']) ?>
@@ -49,12 +50,12 @@
 <?php endif; ?>
 
 <div class="info-panel" id="info">
-    <?php if ($info['summary']): ?>
-        <p class="info-summary"><?= h($info['summary']) ?><?= summary_note() ?></p>
-    <?php endif; ?>
-
     <?php if ($info['source_note']): ?>
         <div class="editorial-note"><?= $info['source_note'] ?></div>
+    <?php endif; ?>
+
+    <?php if ($info['summary']): ?>
+        <p class="info-summary"><span class="info-summary-label sans">Description (AI-generated):</span> <?= h($info['summary']) ?></p>
     <?php endif; ?>
 
     <div class="info-tools sans">

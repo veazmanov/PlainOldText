@@ -276,19 +276,26 @@ function inline_markdown($s)
     return preg_replace('/\[([^\]]+)\]\((https?:[^)\s]+)\)/', '<a href="$2">$1</a>', $s);
 }
 
-// The note about where a text comes from, in the panel behind the "i": labelled paragraphs ("Source: …") for those
+// The note about where a text comes from, in the panel behind the "i": labelled paragraphs ("Cite as: …") for those
 // of $fields that $record has. "source": the original edition; "transcribed_from": the copy actually transcribed;
 // "english_translation": what the translation here is, and the published one (collections.json);
 // "copyright": why the text is free to reproduce (data.json, collections.json); "method": how a collection's
 // parts were ordered and dated; "date_note": how a letter's sort date was arrived at; "date_to_check": what is unsure.
 function source_note($record, $fields = ['source', 'transcribed_from', 'copyright'])
 {
-    $labels = ['source' => 'Source', 'transcribed_from' => 'Transcribed from', 'conventions' => 'Conventions', 'copyright' => 'Copyright',
+    $labels = ['source' => 'Cite as', 'transcribed_from' => 'Transcribed from', 'conventions' => 'Conventions', 'copyright' => 'Copyright',
         'english_translation' => 'English translation', 'method' => 'Method', 'date_note' => 'Method', 'date_to_check' => 'To check'];
     $paras = '';
     foreach ($fields as $field) {
         if (trim((string) ($record[$field] ?? '')) !== '') {
-            $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> ' . inline_markdown($record[$field]) . '</p>';
+            if ($field === 'source') {
+                // The entry on its own, for the "Copy" button after it (toggles.js), which copies it without the label
+                $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> <span id="source-citation">'
+                    . inline_markdown($record[$field]) . '</span></p>'
+                    . '<button type="button" class="cite-copy" data-target="source-citation" hidden>Copy</button>';
+            } else {
+                $paras .= '<p><span class="sans">' . $labels[$field] . ':</span> ' . inline_markdown($record[$field]) . '</p>';
+            }
         }
     }
     return $paras;

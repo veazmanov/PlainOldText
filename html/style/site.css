@@ -961,13 +961,18 @@ body:where(.page-article) > article {
 
 :where(.page-article) .info-panel p.info-summary {
     width: auto;
-    margin: 0 0 1rem;
+    margin: 0.6rem 0 1rem;
     text-indent: 0;
     text-align: left;
     font-size: 1rem;
     font-style: italic;
     line-height: 1.5;
     color: var(--tufte-ink-soft);
+}
+
+/* "Description (AI-generated):" before the summary, upright like the "Source:" labels of the source note above it */
+:where(.page-article) .info-panel .info-summary-label {
+    font-style: normal;
 }
 
 :where(.page-article) .info-panel .editorial-note {
@@ -1151,7 +1156,8 @@ body:where(.page-article) > article {
     text-shadow: none;
 }
 
-:where(.page-article) .title-citation .cite-copy {
+:where(.page-article) .title-citation .cite-copy,
+:where(.page-article) .info-panel .cite-copy {
     display: block;
     margin: 0.5rem 0 0 auto;
     font: inherit;
@@ -1164,11 +1170,13 @@ body:where(.page-article) > article {
     cursor: pointer;
 }
 
-:where(.page-article) .title-citation .cite-copy:hover {
+:where(.page-article) .title-citation .cite-copy:hover,
+:where(.page-article) .info-panel .cite-copy:hover {
     border-color: var(--tufte-muted);
 }
 
-:where(.page-article) .title-citation .cite-copy[hidden] {
+:where(.page-article) .title-citation .cite-copy[hidden],
+:where(.page-article) .info-panel .cite-copy[hidden] {
     display: none;
 }
 
