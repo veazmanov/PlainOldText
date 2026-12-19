@@ -8,7 +8,7 @@ This repo holds both the transcriptions (`articles/`) and the PHP site that serv
 
 - PHP 8 (the GD extension is optional; without it, catalogue cards link to the full scan instead of a cropped one)
 - [pandoc](https://pandoc.org), to build the articles
-- bash at `/opt/homebrew/bin/bash` for `deploy` and `build-articles.sh`
+- Bash 4+ on `PATH` for `deploy` and `build-articles.sh`
 
 ## Layout
 
@@ -86,4 +86,5 @@ Images are hosted elsewhere, e.g. on drive.vjbe.net, and linked as usual: `![Cap
 - The site is always running at <http://lib.localhost/>, served by Caddy (`/opt/homebrew/etc/Caddyfile`) through Homebrew's php-fpm; `./dev` opens it.
 - `php scripts/check.php` checks the articles: ids, categories, collections, tags, people, dates, that each scan is in `~/Nextcloud/oldnews-photos` (or `$SCANS_DIR`), Markdown tables run together onto one line, and the editor's notes and translations. Errors exit 1; warnings are only printed.
 - `./scripts/deploy-scans.sh` uploads `~/Nextcloud/oldnews-photos` to oldnews-photos.vjbe.net (new and changed files only; nothing is removed).
+- `bash tests/build.sh` tests deployment safeguards in a temporary archive with a fake uploader and Pandoc stub.
 - `./deploy` builds the articles, checks them (stopping on an error) and uploads the site and the built articles. It relies on a separate `deploy` command on your `PATH`; scans are uploaded separately, with `deploy-scans.sh`.
