@@ -24,7 +24,10 @@ Buitenlandsche Zaken \
 1e Afdeeling \
 No 2466.          's Gravenhage 19 Maart 1887
 
-Ten vervolge op zijn schrijven van 5 Februari ll., No 1063, heeft de Minister van Buitenlandsche Zaken de eer ter kennis te brengen van het Bestuur van het Provinciaal Genootschap van Kunsten en Wetenschappen in Noord-Brabant dat, blijkens mededeeling van den Spaanschen Minister van Staat aan Zr. Ms. Minister Resident te Madrid, het verzoek om de in de Koninklijke Bibliotheek aldaar bewaarde platte gronden van Nederlandsche Steden en Vestingen, in 1560 op last van Koning Filips II door Jacobus van Deventer vervaardigd, ter leen te bekomen, niet voor inwilliging vatbaar is, vermits slechts één exemplaar van dat werk bestaat, en het alzoo, volgens het Reglement van gemelde Bibliotheek, die inrichting niet mag verlaten; doch dat de Regeering van Zijne Majesteit den Koning van Spanje zich zal beijveren alle mogelijke faciliteiten te verleenen aan een Nederlandsch of Spaansch deskundige, die door de Nederlandsche Regeering mocht worden aangewezen om bedoeld werk in zijn geheel of gedeeltelijk, af te teekenen. De Minister voornoemd get.) van Karnebeek
+Ten vervolge op zijn schrijven van 5 Februari ll., No 1063, heeft de Minister van Buitenlandsche Zaken de eer ter kennis te brengen van het Bestuur van het Provinciaal Genootschap van Kunsten en Wetenschappen in Noord-Brabant dat, blijkens mededeeling van den Spaanschen Minister van Staat aan Zr. Ms. Minister Resident te Madrid, het verzoek om de in de Koninklijke Bibliotheek aldaar bewaarde platte gronden van Nederlandsche Steden en Vestingen, in 1560 op last van Koning Filips II door Jacobus van Deventer vervaardigd, ter leen te bekomen, niet voor inwilliging vatbaar is, vermits slechts één exemplaar van dat werk bestaat, en het alzoo, volgens het Reglement van gemelde Bibliotheek, die inrichting niet mag verlaten; doch dat de Regeering van Zijne Majesteit den Koning van Spanje zich zal beijveren alle mogelijke faciliteiten te verleenen aan een Nederlandsch of Spaansch deskundige, die door de Nederlandsche Regeering mocht worden aangewezen om bedoeld werk in zijn geheel of gedeeltelijk, af te teekenen.
+
+De Minister voornoemd \
+get.) van Karnebeek
 
 Aan het \
 Bestuur van het Provinciaal Genootschap \

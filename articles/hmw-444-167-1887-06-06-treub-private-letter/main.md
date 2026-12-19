@@ -28,7 +28,8 @@ hadden gevonden" om „aan
 Teyler's genootschap de \
 steunende hand pleegt \
 te bieden (!) de ondervol- \
-gelijke toe te voegen"! \
+gelijke toe te voegen"!
+
 Op dit antwoord heeft men \
 mij ruim drie weken laten \
 wachten en mij intusschen \
@@ -52,7 +53,8 @@ goed begin heb ik echter \
 volle vertrouwen op \
 succes, wanneer ik slechts \
 voldoende medewerking \
-krijg. \
+krijg.
+
 Ik neem dan ook de \
 vrijheid met aandrang \
 Uwe hulp en voorlichting \
@@ -60,7 +62,8 @@ te vragen om eenigen \
 finantieelen steun van \
 de Hollandsche Maatschap- \
 pij van Wetensch. te ver- \
-krijgen. \
+krijgen.
+
 Mondeling heb ik te geheel [?] \
 op de hoogte mijner \
 plannen gebracht. Rekent \
@@ -72,7 +75,8 @@ van mij te ontvangen, om
 voorleggen, dan ben ik \
 natuurlijk gaarne bereid \
 U dit onverwijld toe \
-te zenden. \
+te zenden.
+
 Mijn streven ten zeerste \
 in Uwen welwillenden \
 steun aanbevelend, \

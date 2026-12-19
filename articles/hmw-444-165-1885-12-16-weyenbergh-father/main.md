@@ -22,7 +22,8 @@ met mijne dochter de geheele \
 bibliotheek van mijnen \
 zoon doorgezocht, doch tot \
 mijn spijt de bedoelde \
-boeken niet gevonden.— \
+boeken niet gevonden.—
+
 Mijne dochter trok reeds \
 dadelijk uw vermoeden, als \
 zouden deze boeken zich nog
@@ -35,15 +36,18 @@ en bestemd voor de Academia \
 Nacional, juist om alle \
 verwarring te voorkomen, \
 onmiddellijk door den bediende \
-daarheen werden gebracht. \
+daarheen werden gebracht.
+
 Zij gelooft echter dat in \
 deze zaak de Heer Conil \
 aldaar, u eenig licht zal \
 kunnen geven, en zal het \
 't beste zijn dat ge u tot \
-hem wendt.— \
+hem wendt.—
+
 Met de meeste achting \
-heb ik de eer te zijn \
+heb ik de eer te zijn
+
 WelEdelhooggel. Heer! \
 UEdw. dienaar \
 H. Weyenbergh

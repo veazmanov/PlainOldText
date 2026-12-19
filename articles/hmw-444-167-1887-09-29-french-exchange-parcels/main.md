@@ -8,7 +8,13 @@ No [...] Afdeeling KW.    beantwoord 30 October [?] n° 269 met bericht van ontv
 
 Ent. 30 Sept. 1887 n° 268.
 
-Ik heb de eer U hierbij te doen toekomen negen pakketten met boeken met die bestemming ontvangen van de Fransche Commissie voor Internationale ruilingen te Parijs. De Minister van Staat Minister van Binnenlandsche Zaken, Voor den Minister De Secretaris-Generaal, [signature illegible]
+Ik heb de eer U hierbij te doen toekomen negen pakketten met boeken met die bestemming ontvangen van de Fransche Commissie voor Internationale ruilingen te Parijs.
+
+De Minister van Staat \
+Minister van Binnenlandsche Zaken, \
+Voor den Minister \
+De Secretaris-Generaal, \
+[signature illegible]
 
 Aan \
 den Secretaris der \

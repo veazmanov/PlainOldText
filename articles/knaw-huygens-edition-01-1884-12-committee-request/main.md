@@ -16,7 +16,7 @@ These copies were evidently made by Bosscha for the KNAW in 1886, to document th
 
 De Commissie, welke ten vorige jare door de Natuurkundige Afdeeling der Koninklijke Akademie van Wetenschappen benoemd werd, ten einde te overwegen op welke wijze men zou kunnen geraken tot eene waardige uitgave der werken en briefwisseling van Christiaan Huygens, bracht den 26sten [?] Januari j.l. een eerste en den 29sten November een tweede Verslag uit over hare werkzaamheden, van welke rapporten zij de eer heeft U hiernevens een exemplaar te doen toekomen. Uit het laatste daarvan blijkt, hoe de Commissie thans in staat is, den omvang te ramen van het uit te geven werk.
 
-De uitgave zelve ligt uit den aard der zaak niet op den weg der Akademie van Wetenschappen en liet dan ook deze bij besluit van 29 November jl. aan de Commissie de keus van daartoe strekkende middelen over, onder dien verstande, dat de wetenschappelijke bewerking aan de Akademie verblijve en dat dit, wanneer de werken het licht zien erkend worde.
+De uitgave zelve ligt uit den aard der zaak niet op den weg der Akademie van Wetenschappen en deze liet dan ook bij besluit van 29 November jl. aan de Commissie de keus van daartoe strekkende middelen over, onder dien verstande, dat de wetenschappelijke bewerking aan de Akademie verblijve en dat dit, wanneer de werken het licht zien erkend worde.
 
 De Commissie meent, dat geen Genootschap beter dan de Hollandsche Maatschappij van Wetenschappen in staat is voor eene Uitgaaf te zorgen, die een gedenkteeken zou zijn van onzen grooten Landgenoot en zij heeft derhalve de eer, Uwe Maatschappij te verzoeken de Uitgave voor hare rekening te nemen.
 

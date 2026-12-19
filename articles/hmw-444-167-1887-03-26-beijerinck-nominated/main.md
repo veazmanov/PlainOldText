@@ -8,7 +8,15 @@ Pages: p. 1 = photo 1; p. 2 = photo 2; p. 3 = photo 2.
 
 Hooggeachte Heer,
 
-Naar aanleiding van de Circulaire aan de leden der Hollandsche Maatschappij der Wetenschappen ben ik zoo vrij, ter vervulling der vacature ontstaan door het overlijden van Dr. Van der Sande Lacoste aan te bevelen: Dr. M. W. Beyerinck een onzer beste jongere botanici, die zich door zijn onderzoekingen reeds en goeden naam in het buitenland heeft verworven. De volgende wetenschappelijke bijdragen verdienen vooral vermelding: In de werken der Kon. Akademie 1/ Beobachtungen über die erste Entwickelungsphasen einiger Cynipiden 1882 2/ Onderzoekingen over de besmet-
+Naar aanleiding van de Circulaire aan de leden der Hollandsche Maatschappij der Wetenschappen ben ik zoo vrij, ter vervulling der vacature ontstaan door het overlijden van Dr. Van der Sande Lacoste aan te bevelen:
+
+Dr. M. W. Beyerinck een onzer beste jongere botanici, die zich door zijn onderzoekingen reeds en goeden naam in het buitenland heeft verworven.
+
+De volgende wetenschappelijke bijdragen verdienen vooral vermelding:
+
+In de werken der Kon. Akademie \
+1/ Beobachtungen über die erste Entwickelungsphasen einiger Cynipiden 1882 \
+2/ Onderzoekingen over de besmet-
 
 Hoogwelgeboren Heer Jhr. Mr. J. W. M. Schorer Voorzitter van de Holl. Maatschappij der Wet.
 
@@ -40,7 +48,8 @@ Over Tarwebastaarden 1884 \
 []{.page .unprinted n=3}In meer praktischen geest \
 is „de Verbetering der Cultuurplan- \
 ten." een zijner lievelingsdenk- \
-beelden. \
+beelden.
+
 De Heer Beyerinck \
 heeft te Haarlem zijne eerste op- \
 leiding genoten. Hij is later werk- \
@@ -49,14 +58,16 @@ Rijks Landbouwschool te \
 Wageningen en thans sedert een \
 jaar of drie aan de fabriek van \
 den Heer van Marken te Delft \
-als physiologisch adviseur. \
+als physiologisch adviseur.
+
 De Heer Beyerinck is \
 Lid der Koninkl. Akademie \
 der Wetenschappen, van het Prov. \
 Utrechtsch Genootschap, van het \
 Bataafsch Genootschap en van \
 het Genootschap voor Natuur- \
-en Geneeskunde te Amsterdam. \
+en Geneeskunde te Amsterdam.
+
 Met bijzondere hoog- \
 achting noem ik mij \
 Uw[...] \
